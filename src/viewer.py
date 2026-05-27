@@ -250,7 +250,7 @@ def build_viewer_html(output_dir: Path, viewer_file: Path) -> Path:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Build static HTML viewer from output files.")
     parser.add_argument("--output-dir", default="outputs", help="Directory containing pipeline outputs")
-    parser.add_argument("--viewer-file", default="outputs/viewer.html", help="Output viewer HTML path")
+    parser.add_argument("--viewer-file", default="outputs/index.html", help="Output viewer HTML path")
     args = parser.parse_args()
 
     output_dir = Path(args.output_dir).resolve()

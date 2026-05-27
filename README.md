@@ -1,175 +1,80 @@
 # Document Heading Structure Ingestor
 
-This project provides a **full document-ingestion system** that processes mixed DOCX/PDF corpora and infers document structure:
+This project is a runnable document-ingestion system for real-world `.docx` and
+`.pdf` files. It reads a directory of documents, extracts likely headings, assigns
+heading levels, classifies each heading by document role, and writes reviewable
+JSON/CSV/HTML outputs.
 
-- heading levels: `H1`, `H2`, `H3`, `H4+`
-- section roles: `front_matter`, `main_spine`, `back_matter`
-- per-document review output + cross-document comparison
+The goal is to infer document structure without manually editing the source files,
+without hardcoding answers for specific documents, and without manual tuning per
+file.
 
-It includes **two pipelines**:
+## Problem Being Solved
 
-1. `heuristic` (no AI model)
-2. `ai_local` (local CPU AI role classification with an open-source sentence embedding model, no paid API)
+Given a mixed dataset of DOCX and PDF documents, the system needs to determine:
 
----
+- how many `H1` headings exist
+- how many `H2` headings exist
+- how many `H3` headings exist
+- how many `H4+` headings exist
+- which headings belong to `front_matter`
+- which headings belong to the main document spine, called `main_spine`
+- which headings belong to `back_matter`
 
-## 1) What the system does
+The result must be inspectable document by document, because real documents are
+messy: DOCX files may or may not use proper heading styles, PDFs often do not
+contain semantic heading tags, and some files rely only on visual formatting.
 
-- Scans an input folder for supported files (`.docx`, `.pdf`)
-- Extracts normalized text blocks and typography/layout signals
-- Scores each block as heading vs non-heading
-- Assigns heading level (`H1` to `H4+`)
-- Assigns heading role (`front_matter`, `main_spine`, `back_matter`)
-- Writes document-level JSON outputs and aggregate CSV reports
-- Builds a browser-based viewer for side-by-side comparison and search
+## High-Level Flow
 
-The source files are read-only: **documents are never modified**.
+The pipeline works in five stages:
 
----
-
-## 2) Architecture and files
-
-- `src/parsers.py`
-  - DOCX parsing (`python-docx`)
-  - PDF parsing (`PyMuPDF`)
-  - Outputs unified `Block` objects (`text`, `page`, `order`, `style_name`, `font_size`, `is_bold`)
-
-- `src/pipeline.py`
-  - heading candidate scoring
-  - heading level assignment
-  - role classification (heuristic and AI-local)
-  - export to JSON/CSV
-
-- `src/run.py`
-  - executes both pipelines on full input set
-  - builds comparison CSV
-  - builds `viewer.html`
-
-- `src/viewer.py`
-  - generates static interactive HTML viewer from output files
-
----
-
-## 3) Detailed approach
-
-### 3.1 Unified parsing layer
-
-The core design is to normalize DOCX/PDF into a shared block representation so downstream logic remains format-agnostic.
-
-#### DOCX flow
-
-- Reads each paragraph from the document.
-- For each paragraph:
-  - extracts cleaned text
-  - tracks paragraph style name (for example: `Heading 1`, `Heading 2`)
-  - aggregates run-level font size (average)
-  - estimates boldness from run-level bold ratio
-- Produces ordered blocks with `order` index preserving document sequence.
-
-Why this works:
-- DOCX often carries semantic hints in style names.
-- Run-level typography is usually reliable for relative heading strength.
-
-#### PDF flow
-
-- Reads each page as structured text dictionary.
-- Iterates text blocks and spans.
-- Aggregates:
-  - block text
-  - average span font size
-  - approximate bold signal from font metadata/flags
-  - page number and global order
-
-Why this works:
-- PDF has no native paragraph styles, so typography and shape become primary cues.
-
----
-
-### 3.2 Heading candidate detection
-
-Each block gets a heading-likelihood score based on multiple weak signals:
-
-- length constraints (shorter lines favored)
-- font-size contrast above estimated body size
-- boldness signal
-- numbering patterns (e.g., `1`, `1.2`, `1.2.3`)
-- title-case tendency
-- penalties for noisy/body-like lines:
-  - very long lines
-  - punctuation-heavy endings (`.`, `;`, `,`)
-  - low alphabetic ratio
-
-Candidates above an adaptive threshold are retained as headings.
-
----
-
-### 3.3 Heading level assignment (`H1/H2/H3/H4+`)
-
-The leveler now combines explicit and inferred cues:
-
-1. **DOCX style override (highest confidence)**
-   - If style matches `Heading N`, map directly:
-     - `Heading 1` -> `H1`
-     - `Heading 2` -> `H2`
-     - `Heading 3` -> `H3`
-     - `Heading 4+` -> `H4+`
-
-2. **Numbering-depth override**
-   - `1 Title` -> `H1`
-   - `1.2 Title` -> `H2`
-   - `1.2.3 Title` -> `H3`
-   - deeper -> `H4+`
-
-3. **Font-band fallback**
-   - Remaining unresolved headings are grouped by rounded font-size bands.
-   - Largest band -> `H1`, second -> `H2`, third -> `H3`, rest -> `H4+`.
-
-This change directly addresses earlier low `H2` counts caused by percentile collapse when many headings shared similar sizes.
-
----
-
-### 3.4 Front vs Main vs Back matter classification
-
-#### Heuristic pipeline (`heuristic`)
-
-Role is assigned using:
-
-1. keyword hints
-   - front-matter terms: `preface`, `contents`, `foreword`, `introduction`, etc.
-   - back-matter terms: `appendix`, `references`, `index`, `glossary`, etc.
-2. position fallback in document
-   - early section -> likely `front_matter`
-   - middle section -> `main_spine`
-   - late section -> likely `back_matter`
-
-#### Local AI pipeline (`ai_local`)
-
-- Reuses the same heading detection and heading-level assignment.
-- Builds contextual text for each heading:
-  - heading text
-  - inferred heading level
-  - relative position in the document
-  - previous and next headings
-- Uses `sentence-transformers/all-MiniLM-L6-v2` on CPU by default to embed heading contexts and role descriptions.
-- Blends semantic similarity with structural priors from the detected main-spine heading sequence.
-- If `sentence-transformers` or the model is unavailable, automatically falls back to a local scikit-learn character n-gram TF-IDF embedder. This keeps the project runnable without paid APIs or manual tuning.
-
-You can choose another local sentence-transformer model with:
-
-```bash
-DOCUMENT_LAYOUT_EMBED_MODEL=BAAI/bge-small-en-v1.5 python src/run.py --input-dir . --output-dir outputs
+```text
+input DOCX/PDF files
+        |
+        v
+parse into normalized text blocks
+        |
+        v
+score blocks as heading candidates
+        |
+        v
+assign H1/H2/H3/H4+ levels
+        |
+        v
+classify heading roles as front/main/back matter
+        |
+        v
+write JSON, CSV, and HTML review outputs
 ```
 
-Good CPU-friendly options include:
-- `sentence-transformers/all-MiniLM-L6-v2`
-- `BAAI/bge-small-en-v1.5`
-- `intfloat/e5-small-v2`
+The source documents are only read. They are never modified.
 
-This gives a second perspective that is not tied to per-file answers and does not require manual document-specific tuning.
+## Project Structure
 
----
+```text
+src/
+  config.py       shared constants and heuristic role hints
+  parsers.py      DOCX/PDF parsers that produce normalized blocks
+  pipeline.py     heading detection, level assignment, role classification, exports
+  run.py          command-line entrypoint that runs the full dataset
+  viewer.py       static HTML viewer generator
 
-## 4) Setup
+outputs/
+  *.headings.json       per-document heading details
+  *.summary.json        per-document count summaries
+  *.results.csv         pipeline-level aggregate counts
+  pipeline_comparison.csv
+  run_report.json
+  index.html
+
+requirements.txt
+README.md
+```
+
+## Setup
+
+Create and activate a Python environment:
 
 ```bash
 python3 -m venv .venv
@@ -177,82 +82,445 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-The first `ai_local` run may download the configured open-source embedding model if it is not already cached. After that, it runs locally on CPU. If the download is not possible, the fallback classifier still runs.
+Main dependencies:
 
----
+- `python-docx` for DOCX parsing
+- `PyMuPDF` for PDF parsing
+- `pandas` for CSV output
+- `numpy` and `scikit-learn` for scoring and fallback local NLP
+- `sentence-transformers` for local CPU embedding-based role classification
 
-## 5) Run
+The default local embedding model is:
 
-Run from folder containing documents:
+```text
+sentence-transformers/all-MiniLM-L6-v2
+```
+
+It runs on CPU. On the first run, it may be downloaded if it is not already cached.
+If the model cannot load, the system falls back to a local scikit-learn TF-IDF
+embedder so the run still completes.
+
+## Running The Full Dataset
+
+From the repository root:
 
 ```bash
 python src/run.py --input-dir . --output-dir outputs
 ```
 
-This runs both pipelines and builds the viewer.
+This does the following:
 
----
+1. Finds every `.docx` and `.pdf` file in `--input-dir`.
+2. Runs the `heuristic` pipeline.
+3. Runs the `ai_local` pipeline.
+4. Writes per-document heading files.
+5. Writes per-document summary files.
+6. Writes aggregate CSV reports.
+7. Builds `outputs/pipeline_comparison.csv`.
+8. Builds `outputs/index.html`.
+9. Writes `outputs/run_report.json`.
 
-## 6) Review results
+You can also point it at another dataset folder:
 
-### Static files
+```bash
+python src/run.py --input-dir /path/to/documents --output-dir outputs
+```
 
-Per document and per pipeline:
-- `outputs/<doc>.heuristic.headings.json`
-- `outputs/<doc>.heuristic.summary.json`
-- `outputs/<doc>.ai_local.headings.json`
-- `outputs/<doc>.ai_local.summary.json`
+To use a different local embedding model:
 
-Aggregates:
+```bash
+DOCUMENT_LAYOUT_EMBED_MODEL=BAAI/bge-small-en-v1.5 python src/run.py --input-dir . --output-dir outputs
+```
+
+Other CPU-friendly model options include:
+
+- `sentence-transformers/all-MiniLM-L6-v2`
+- `BAAI/bge-small-en-v1.5`
+- `intfloat/e5-small-v2`
+
+## Output Files
+
+For each document and each pipeline, the system writes two files.
+
+Detailed heading file:
+
+```text
+outputs/<document>.<pipeline>.headings.json
+```
+
+Example item:
+
+```json
+{
+  "text": "Chapter One",
+  "level": "H1",
+  "role": "main_spine",
+  "page": 12,
+  "order": 48,
+  "score": 0.61
+}
+```
+
+Fields:
+
+- `text`: heading text extracted from the document
+- `level`: inferred heading level, one of `H1`, `H2`, `H3`, `H4+`
+- `role`: inferred section role, one of `front_matter`, `main_spine`, `back_matter`
+- `page`: page number for PDFs; DOCX currently uses `0` because DOCX does not expose stable rendered pages
+- `order`: original block order in the parsed document
+- `score`: heading-likelihood score used during candidate detection
+
+Summary file:
+
+```text
+outputs/<document>.<pipeline>.summary.json
+```
+
+Example shape:
+
+```json
+{
+  "document": "example.pdf",
+  "pipeline": "ai_local",
+  "heading_counts": {
+    "H1": 12,
+    "H2": 24,
+    "H3": 8,
+    "H4+": 3
+  },
+  "role_counts": {
+    "front_matter": 4,
+    "main_spine": 40,
+    "back_matter": 3
+  },
+  "total_headings": 47
+}
+```
+
+Aggregate files:
+
 - `outputs/heuristic.results.csv`
+  - one row per document for the heuristic pipeline
 - `outputs/ai_local.results.csv`
+  - one row per document for the local-AI pipeline
+- `outputs/heuristic.all_summaries.json`
+  - all heuristic summaries in one JSON file
+- `outputs/ai_local.all_summaries.json`
+  - all local-AI summaries in one JSON file
 - `outputs/pipeline_comparison.csv`
+  - side-by-side comparison of heuristic and local-AI counts
 - `outputs/run_report.json`
+  - short run metadata with paths to important outputs
 
-### Interactive viewer
+## Reviewing Results
 
-- Open `outputs/viewer.html` directly, or:
+The easiest way to review results is the generated HTML viewer:
 
 ```bash
 cd outputs
 python -m http.server 8000
 ```
 
-Then open [http://localhost:8000/viewer.html](http://localhost:8000/viewer.html)
+Then open:
 
-Viewer features:
-- document search
-- side-by-side pipeline comparison
-- heading text search
-- level and role filters
-- per-document heading inspection
+```text
+http://localhost:8000/index.html
+```
 
----
+The viewer lets you:
 
-## 7) Assumptions
+- search by document name
+- compare `heuristic` and `ai_local` counts
+- inspect extracted heading text
+- filter headings by level
+- filter headings by role
+- review individual heading scores, pages, and order
 
-- Most headings are shorter than paragraph bodies.
-- Heading hierarchy correlates with style/numbering/font prominence.
-- Front and back matter are often position-skewed toward beginning/end.
-- The main body usually forms the largest repeated heading sequence.
-- The local AI role classifier is used for section roles; heading detection and H-level assignment still depend mainly on layout and typography signals.
+The viewer is static HTML generated from the JSON and CSV output files. It does
+not require a backend server beyond a simple static file server.
 
----
+## How Parsing Works
 
-## 8) Known limitations
+The parser normalizes both DOCX and PDF content into a shared `Block` structure:
 
-- Image-only/scanned PDFs need OCR (not included currently).
-- Some PDFs lose reliable style/font metadata during export.
-- Wrapped or fragmented PDF extraction can split/merge headings.
-- Very creative layouts (magazines, posters, slide-like docs) may reduce precision.
+```text
+text, page, order, style_name, font_size, is_bold, source
+```
 
----
+This keeps the rest of the pipeline format-agnostic.
 
-## 9) Why two pipelines
+### DOCX Parsing
 
-The two pipelines are intentionally complementary:
+DOCX files are parsed with `python-docx`.
 
-- `heuristic`: deterministic, auditable, stable baseline
-- `ai_local`: semantic role inference for softer language cases
+For each paragraph:
 
-Comparing both helps identify disagreements and review high-ambiguity documents faster.
+- empty paragraphs are skipped
+- whitespace is normalized
+- paragraph style name is captured when present
+- run-level font sizes are averaged
+- boldness is estimated from how many runs are bold
+- document order is preserved
+
+DOCX files often contain useful semantic information, especially style names like
+`Heading 1`, `Heading 2`, or `Heading 3`. When those styles exist, the level
+assignment step uses them as high-confidence evidence.
+
+### PDF Parsing
+
+PDF files are parsed with `PyMuPDF`.
+
+For each page:
+
+- text blocks are read from the PDF text dictionary
+- spans are combined into a block of text
+- font sizes are averaged across spans
+- boldness is estimated from font names and font flags
+- page number and block order are preserved
+
+PDFs usually do not contain true heading semantics. For PDFs, typography and
+position are the main evidence: larger text, bold text, shorter lines, numbering,
+and repeated visual patterns.
+
+## How Heading Detection Works
+
+Every parsed block receives a heading-likelihood score.
+
+The scoring logic favors blocks that look like headings:
+
+- short text
+- one to sixteen words
+- very short title-like lines
+- font size larger than the estimated body text size
+- bold formatting
+- numbering patterns such as `1 Title`, `1.2 Title`, or Roman numerals
+- high title-case ratio
+
+The scoring logic penalizes blocks that look less like headings:
+
+- very long text
+- extremely short text
+- punctuation-only text
+- numeric-only text
+- low alphabetic character ratio
+- body-like lines ending with `.`, `;`, or `,`
+
+The body font size is estimated from the median of usable font sizes in the
+document. This makes the system relative to each document instead of relying on a
+single global font-size threshold.
+
+After scoring, the pipeline uses an adaptive threshold:
+
+```text
+max(0.42, 75th_percentile(candidate_scores) * 0.9)
+```
+
+That means a block must pass a minimum quality bar, but the threshold still adapts
+to each document's formatting.
+
+## How Heading Levels Are Assigned
+
+After headings are detected, each heading is assigned one of:
+
+```text
+H1, H2, H3, H4+
+```
+
+The level assignment uses three layers of evidence.
+
+### 1. DOCX Style Names
+
+If a DOCX paragraph style looks like `Heading N`, it is mapped directly:
+
+```text
+Heading 1 -> H1
+Heading 2 -> H2
+Heading 3 -> H3
+Heading 4 or deeper -> H4+
+```
+
+This is the strongest signal when present.
+
+### 2. Numbering Depth
+
+If the heading starts with a numbered pattern, the number depth is used:
+
+```text
+1 Title       -> H1
+1.2 Title     -> H2
+1.2.3 Title   -> H3
+1.2.3.4 Title -> H4+
+```
+
+This helps with documents where styles are missing but headings are logically
+numbered.
+
+### 3. Font-Size Bands
+
+If style and numbering do not decide the level, the remaining headings are grouped
+by rounded font-size bands:
+
+```text
+largest font band      -> H1
+second-largest band    -> H2
+third-largest band     -> H3
+all smaller/deeper     -> H4+
+```
+
+This is especially important for PDFs and visually formatted DOCX files.
+
+## How Role Classification Works
+
+The project runs two pipelines so results can be compared.
+
+### Heuristic Pipeline
+
+The `heuristic` pipeline classifies roles with:
+
+- strict front-matter and back-matter hint matching from `src/config.py`
+- document position fallback
+
+The hint matching is intentionally strict. It checks whole heading text, prefix
+matches, or standalone phrase matches instead of arbitrary substring matches. This
+reduces false positives where a word appears inside normal body content.
+
+Position fallback:
+
+```text
+first 10% of blocks -> likely front_matter
+last 12% of blocks  -> likely back_matter
+middle              -> main_spine
+```
+
+Back-matter hints also require the heading to appear after 60% of the document,
+because a word like "references" or "appendix" can appear earlier as a normal
+section reference.
+
+### Local-AI Pipeline
+
+The `ai_local` pipeline keeps the same detected headings and heading levels, but
+replaces role assignment with local semantic classification.
+
+For each heading, it builds context like:
+
+```text
+heading: Chapter One
+level: H1
+position: 0.236
+previous heading: Contents
+next heading: The Arrival
+```
+
+That context is embedded with a local sentence-transformer model on CPU. The
+default is:
+
+```text
+sentence-transformers/all-MiniLM-L6-v2
+```
+
+The heading context is compared against reusable descriptions of:
+
+- `front_matter`
+- `main_spine`
+- `back_matter`
+
+The semantic score is then blended with structure priors. The structure prior tries
+to find the broadest repeated heading level, because the main body of a book or
+report usually forms a repeated sequence of chapters, parts, sections, or similar
+major headings.
+
+This means `ai_local` uses:
+
+- heading meaning
+- nearby heading context
+- relative document position
+- inferred heading level
+- repeated main-spine structure
+
+If the sentence-transformer model cannot be imported or loaded, the code falls
+back to a local character n-gram TF-IDF similarity model. That fallback is weaker
+than sentence embeddings, but it keeps the system fully runnable.
+
+## How Counts Are Computed
+
+After headings are detected and classified, counting is straightforward:
+
+- `heading_counts` is a count of heading levels
+- `role_counts` is a count of heading roles
+- `total_headings` is the total number of extracted headings
+
+The count logic lives in `summarize()` in `src/pipeline.py`.
+
+The pipeline writes these counts for every document and then combines them into
+CSV files so the full dataset can be reviewed quickly.
+
+## Why There Are Two Pipelines
+
+The two pipelines serve different purposes:
+
+- `heuristic` is deterministic and easy to audit.
+- `ai_local` is more flexible for ambiguous wording and softer section labels.
+
+Both pipelines share the same extraction and heading-level logic. They differ only
+in role classification. This makes disagreements useful: when the two pipelines
+disagree, that document or heading is often worth reviewing in the viewer.
+
+## Generalization Strategy
+
+The system avoids file-specific rules. It generalizes by using document-relative
+signals:
+
+- median font size instead of fixed font size
+- adaptive score threshold instead of a single static cutoff
+- style names when available, but not required
+- numbering depth when available, but not required
+- font-size bands when styles and numbering are absent
+- local AI role classification from reusable role descriptions
+- structural priors based on repeated heading sequences
+
+This is intended to work on documents outside the provided dataset as long as the
+document contains extractable text and some heading-like layout or numbering cues.
+
+## Assumptions
+
+- Source files contain extractable text.
+- Most headings are shorter than body paragraphs.
+- Headings often use larger fonts, bold styling, numbering, or title-case patterns.
+- DOCX heading styles are useful when present but cannot be assumed.
+- PDF files usually need typography-based inference because semantic tags are often absent.
+- Front matter is usually near the beginning.
+- Back matter is usually near the end.
+- The main body usually appears as the largest repeated heading sequence.
+
+## Known Limitations
+
+- OCR is not included. Scanned/image-only PDFs may produce little or no usable text.
+- Some PDFs fragment lines or merge unrelated text blocks.
+- Some PDFs lose font information during export.
+- Decorative layouts, tables, magazines, slide decks, and heavily designed pages can reduce accuracy.
+- Running headers, footers, and page artifacts may sometimes look like headings.
+- DOCX page numbers are reported as `0` because DOCX does not provide stable rendered pages without layout/rendering.
+- Role classification is probabilistic, especially in the `ai_local` pipeline.
+
+## Verified Command
+
+The project has been run across the provided dataset with:
+
+```bash
+python src/run.py --input-dir . --output-dir outputs
+```
+
+The run report is written to:
+
+```text
+outputs/run_report.json
+```
+
+The main files to inspect are:
+
+```text
+outputs/pipeline_comparison.csv
+outputs/ai_local.results.csv
+outputs/heuristic.results.csv
+outputs/index.html
+```

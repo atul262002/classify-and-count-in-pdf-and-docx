@@ -35,7 +35,7 @@ def main() -> None:
     heur = run_pipeline(input_dir=input_dir, output_dir=output_dir, pipeline_name="heuristic")
     ai = run_pipeline(input_dir=input_dir, output_dir=output_dir, pipeline_name="ai_local")
     comp = build_comparison(output_dir)
-    viewer_path = build_viewer_html(output_dir, output_dir / "viewer.html")
+    viewer_path = build_viewer_html(output_dir, output_dir / "index.html")
     report = {
         "runs": [heur, ai],
         "comparison_csv": str(comp),
