@@ -10,7 +10,7 @@
   {
     "text": "Dedication",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 8,
     "score": 0.98
@@ -18,7 +18,7 @@
   {
     "text": "My forever Shero, Lisa Jones",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 10,
     "score": 0.63
@@ -26,7 +26,7 @@
   {
     "text": "My lifetime warrior woman, Gwennette Murphy",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 12,
     "score": 0.7167
@@ -34,7 +34,7 @@
   {
     "text": "Introduction",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 13,
     "score": 0.98
@@ -42,7 +42,7 @@
   {
     "text": "CONTENTS",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 32,
     "score": 0.98
@@ -50,7 +50,7 @@
   {
     "text": "BossUp: From Identity to Impact in Leadership",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 33,
     "score": 0.43
@@ -58,7 +58,7 @@
   {
     "text": "Introduction",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 34,
     "score": 0.43
@@ -66,7 +66,7 @@
   {
     "text": "The Call to Boss Up",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 35,
     "score": 0.43
@@ -74,7 +74,7 @@
   {
     "text": "PART I \u2014 AWAKENING",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 36,
     "score": 0.43
@@ -82,7 +82,7 @@
   {
     "text": "Reclaiming Vision When You\u2019ve Lost Momentum",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 38,
     "score": 0.43
@@ -90,7 +90,7 @@
   {
     "text": "2. The Invisible You",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 39,
     "score": 0.43
@@ -98,7 +98,7 @@
   {
     "text": "Breaking Free From Overlooked and Undervalued",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 40,
     "score": 0.43
@@ -106,7 +106,7 @@
   {
     "text": "PART II \u2014 INNER WORK",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 41,
     "score": 0.43
@@ -114,7 +114,7 @@
   {
     "text": "3. Prioritizing Growth",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 42,
     "score": 0.43
@@ -122,7 +122,7 @@
   {
     "text": "Choosing Development Over Comfort",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 43,
     "score": 0.43
@@ -130,7 +130,7 @@
   {
     "text": "4. Personal Development",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 44,
     "score": 0.43
@@ -938,7 +938,7 @@
   {
     "text": "Timing Doesn\u2019t Determine Your Worth",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 621,
     "score": 0.43
@@ -946,7 +946,7 @@
   {
     "text": "Everything You\u2019re Doing Is Making YOU READY",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 627,
     "score": 0.43
@@ -954,7 +954,7 @@
   {
     "text": "Honor Your Current Season",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 632,
     "score": 0.43
@@ -962,7 +962,7 @@
   {
     "text": "Keep Showing Up",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 643,
     "score": 0.43
@@ -970,7 +970,7 @@
   {
     "text": "KEEP SHOWING UP!",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 645,
     "score": 0.43
@@ -978,7 +978,7 @@
   {
     "text": "Alignment Will ALWAYS Beat \u201cHustling Hard\u201d",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 649,
     "score": 0.43
@@ -986,7 +986,7 @@
   {
     "text": "Boss-Up Reflection:",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 659,
     "score": 0.43
@@ -994,7 +994,7 @@
   {
     "text": "Purposeful Paycheck:",
     "level": "H2",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 679,
     "score": 0.98
@@ -1002,7 +1002,7 @@
   {
     "text": "Aligning Income With Identity",
     "level": "H2",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 680,
     "score": 0.98
@@ -1010,7 +1010,7 @@
   {
     "text": "Your Gift Will Make Room for You",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 682,
     "score": 0.43
@@ -1018,7 +1018,7 @@
   {
     "text": "A Seat at The Table",
     "level": "H2",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 685,
     "score": 0.98
@@ -1026,7 +1026,7 @@
   {
     "text": "Owning Your Authority Without Permission",
     "level": "H2",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 686,
     "score": 0.98
@@ -1034,7 +1034,7 @@
   {
     "text": "STEPHON JOHNSON",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 688,
     "score": 0.43
@@ -1042,7 +1042,7 @@
   {
     "text": "Let\u2019s Talk About the Table\u2026",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 689,
     "score": 0.43
@@ -1050,7 +1050,7 @@
   {
     "text": "3. SPEAK LIFE EVEN WHEN YOU\u2019RE AFRAID",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 754,
     "score": 0.43
@@ -1058,7 +1058,7 @@
   {
     "text": "4. USE YOUR POSITION FOR PURPOSE",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 760,
     "score": 0.43
@@ -1066,7 +1066,7 @@
   {
     "text": "5. START YOUR OWN TABLE",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 768,
     "score": 0.43
@@ -1074,7 +1074,7 @@
   {
     "text": "Boss-Up Exercise:",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 776,
     "score": 0.43
@@ -1082,7 +1082,7 @@
   {
     "text": "Boss Up. Step Up. Lead On",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 788,
     "score": 0.43
@@ -1090,7 +1090,7 @@
   {
     "text": "THE WORLD NEEDS YOU!",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 810,
     "score": 0.43
@@ -1098,7 +1098,7 @@
   {
     "text": "Here\u2019s Your Invitation:",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 812,
     "score": 0.43
@@ -1106,7 +1106,7 @@
   {
     "text": "The Boss Never \u201cClocked Out\u201d",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 821,
     "score": 0.43
@@ -1114,7 +1114,7 @@
   {
     "text": "What Bossing UP REALLY Means:",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 841,
     "score": 0.43
@@ -1122,7 +1122,7 @@
   {
     "text": "LET THIS BE YOUR \u201cLEGACY\u201d MOMENT:",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 846,
     "score": 0.43
@@ -1130,7 +1130,7 @@
   {
     "text": "Named For This",
     "level": "H2",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 861,
     "score": 0.98
@@ -1138,7 +1138,7 @@
   {
     "text": "When Identity and Leadership Finally Align",
     "level": "H2",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 862,
     "score": 0.98
@@ -1146,7 +1146,7 @@
   {
     "text": "The Bridge to Book 2",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 871,
     "score": 0.43
@@ -1154,7 +1154,7 @@
   {
     "text": "MANIFESTO CTA PAGE",
     "level": "H3",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 875,
     "score": 0.43
@@ -1162,7 +1162,7 @@
   {
     "text": "The BossUp Declaration",
     "level": "H4+",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 876,
     "score": 0.43

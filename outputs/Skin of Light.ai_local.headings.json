@@ -2,7 +2,7 @@
   {
     "text": "Skin of Light",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 1,
     "score": 0.43
@@ -10,7 +10,7 @@
   {
     "text": "A Novel",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2,
     "score": 0.43
@@ -18,7 +18,7 @@
   {
     "text": "Leo Cormier",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 4,
     "score": 0.43
@@ -26,7 +26,7 @@
   {
     "text": "Cormier Press, 2026",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 6,
     "score": 0.43
@@ -58,7 +58,7 @@
   {
     "text": "Dedication",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 21,
     "score": 0.43
@@ -74,7 +74,7 @@
   {
     "text": "Prologue",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 28,
     "score": 0.43
@@ -226,7 +226,7 @@
   {
     "text": "Epilogue",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 4535,
     "score": 0.43
@@ -234,7 +234,7 @@
   {
     "text": "Acknowledgments",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 4591,
     "score": 0.43
@@ -242,7 +242,7 @@
   {
     "text": "Author's Note",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 4596,
     "score": 0.43
@@ -250,7 +250,7 @@
   {
     "text": "Author's Bio",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 4600,
     "score": 0.43

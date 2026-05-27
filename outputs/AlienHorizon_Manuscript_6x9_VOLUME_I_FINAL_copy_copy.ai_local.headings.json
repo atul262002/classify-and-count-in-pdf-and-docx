@@ -114,7 +114,7 @@
   {
     "text": "CHAPTER THREE",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 445,
     "score": 0.43
@@ -122,7 +122,7 @@
   {
     "text": "The Grand Directive",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 446,
     "score": 0.43
@@ -130,7 +130,7 @@
   {
     "text": "(10:11 - Thebes Military Outpost)",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 569,
     "score": 0.43
@@ -138,7 +138,7 @@
   {
     "text": "\u224b Pattern Keeper Acknowledged \u224b Correction Pending \u224b",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 626,
     "score": 0.43
@@ -146,7 +146,7 @@
   {
     "text": "Hours Later",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 728,
     "score": 0.43
@@ -154,7 +154,7 @@
   {
     "text": "Elsewhere \u2014 Recovery Ward Omega",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 888,
     "score": 0.43
@@ -162,7 +162,7 @@
   {
     "text": "ULRIK JOHANNES ANKERFELDT",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 1168,
     "score": 0.43
@@ -170,7 +170,7 @@
   {
     "text": "\u201cTell Mama I\u2014\u201d",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 1342,
     "score": 0.43
@@ -178,7 +178,7 @@
   {
     "text": "CHAPTER FOUR",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 1557,
     "score": 0.43
@@ -186,7 +186,7 @@
   {
     "text": "The Citidel Directive",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 1558,
     "score": 0.43
@@ -194,7 +194,7 @@
   {
     "text": "CHAPTER FIVE",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 1764,
     "score": 0.43
@@ -202,7 +202,7 @@
   {
     "text": "Silent Summit at Tam S\u01a1n",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 1765,
     "score": 0.43
@@ -210,7 +210,7 @@
   {
     "text": "CHAPTER SIX",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 1917,
     "score": 0.43
@@ -218,7 +218,7 @@
   {
     "text": "First Contact, First Doubts",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 1918,
     "score": 0.43
@@ -226,7 +226,7 @@
   {
     "text": "CHAPTER SEVEN",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2161,
     "score": 0.43
@@ -234,7 +234,7 @@
   {
     "text": "The British Accord",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2162,
     "score": 0.43
@@ -242,7 +242,7 @@
   {
     "text": "PART II: CATAPULT\u2019S FOUNDATIONS",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2353,
     "score": 0.43
@@ -250,7 +250,7 @@
   {
     "text": "CHAPTER EIGHT",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2354,
     "score": 0.43
@@ -258,7 +258,7 @@
   {
     "text": "The Manhattan Misuse",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2355,
     "score": 0.43
@@ -266,7 +266,7 @@
   {
     "text": "\u201cIn English, Doctor.\u201d",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2586,
     "score": 0.43
@@ -274,7 +274,7 @@
   {
     "text": "1. Mission Objective",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2697,
     "score": 0.63
@@ -290,7 +290,7 @@
   {
     "text": "Squadron: Ghost Wing / Arc Wing One.",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2700,
     "score": 0.48
@@ -298,7 +298,7 @@
   {
     "text": "Aircraft: 10 \u00d7 XF5U-XB (matte blue)",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2702,
     "score": 0.55
@@ -306,7 +306,7 @@
   {
     "text": "Flight Lead: Lt. Cmdr. Isaiah \u201cHawk\u201d Merrin, USN.",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2703,
     "score": 0.48
@@ -314,7 +314,7 @@
   {
     "text": "Wing/Section Pilots:",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2704,
     "score": 0.63
@@ -322,7 +322,7 @@
   {
     "text": "Lt. Wallace \u201cPreach\u201d Coltrane",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2705,
     "score": 0.43
@@ -330,7 +330,7 @@
   {
     "text": "Lt. Clive \u201cSticks\u201d Bradley",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2706,
     "score": 0.43
@@ -338,7 +338,7 @@
   {
     "text": "Lt. Nathaniel \u201cPulse\u201d Green",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2707,
     "score": 0.43
@@ -346,7 +346,7 @@
   {
     "text": "Lt. James \u201cVapor\u201d Hines",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2708,
     "score": 0.43
@@ -354,7 +354,7 @@
   {
     "text": "Lt. Robert \u201cRhino\u201d Ward",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2709,
     "score": 0.43
@@ -362,7 +362,7 @@
   {
     "text": "Lt. Franklin \u201cTorch\u201d Ellery",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2710,
     "score": 0.43
@@ -370,7 +370,7 @@
   {
     "text": "Lt. Fable Raines",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2711,
     "score": 0.43
@@ -378,7 +378,7 @@
   {
     "text": "Ens. Daniel \u201cDrift\u201d Coleman",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2712,
     "score": 0.43
@@ -386,7 +386,7 @@
   {
     "text": "Ens. Henry Porter",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2713,
     "score": 0.43
@@ -394,7 +394,7 @@
   {
     "text": "3. Area, Weather, and Timeline",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2714,
     "score": 0.63
@@ -402,7 +402,7 @@
   {
     "text": "4. Summary of Action",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2721,
     "score": 0.55
@@ -410,7 +410,7 @@
   {
     "text": "5. Technical Observations (Operational)",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2731,
     "score": 0.55
@@ -418,7 +418,7 @@
   {
     "text": "Gravitic Field / \u201cHalo\u201d",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2732,
     "score": 0.55
@@ -426,7 +426,7 @@
   {
     "text": "Propulsion/Converters",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2735,
     "score": 0.63
@@ -434,7 +434,7 @@
   {
     "text": "Avionics/Comms",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2737,
     "score": 0.63
@@ -442,7 +442,7 @@
   {
     "text": "Weapons Effects",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2739,
     "score": 0.63
@@ -450,7 +450,7 @@
   {
     "text": "Pilot Physiology",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2741,
     "score": 0.63
@@ -458,7 +458,7 @@
   {
     "text": "6. Casualties",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2744,
     "score": 0.55
@@ -466,7 +466,7 @@
   {
     "text": "7. Commanding Officer\u2019s Remarks (Excerpt) \u2014 Capt. Elias Thorne, USN",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2745,
     "score": 0.53
@@ -474,7 +474,7 @@
   {
     "text": "8. Conclusions and Directives",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2748,
     "score": 0.55
@@ -482,7 +482,7 @@
   {
     "text": "Filed and sealed, E. THORNE, CDR USN",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2752,
     "score": 0.63
@@ -490,7 +490,7 @@
   {
     "text": "Countersigned: W. F. MICHAELS, GEN (Joint Operations Command)",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2753,
     "score": 0.63
@@ -498,7 +498,7 @@
   {
     "text": "WARTIME VOCATIONAL NURSING PROGRAM \u2014 LIMITED SEATS.",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 2894,
     "score": 0.48
@@ -506,7 +506,7 @@
   {
     "text": "Recommendations:",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 3275,
     "score": 0.43
@@ -514,7 +514,7 @@
   {
     "text": "CHAPTER NINE",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 3284,
     "score": 0.43
@@ -522,7 +522,7 @@
   {
     "text": "Stalin\u2019s Bargain",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 3285,
     "score": 0.43
@@ -530,7 +530,7 @@
   {
     "text": "CHAPTER TEN",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 3475,
     "score": 0.43
@@ -538,7 +538,7 @@
   {
     "text": "The Eye Emerges",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 3476,
     "score": 0.43
@@ -546,7 +546,7 @@
   {
     "text": "CHAPTER ELEVEN",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 3483,
     "score": 0.43
@@ -554,7 +554,7 @@
   {
     "text": "The Echo of Fire",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 3484,
     "score": 0.43
@@ -562,7 +562,7 @@
   {
     "text": "Today\u2019s Experiments",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 4524,
     "score": 0.43
@@ -570,7 +570,7 @@
   {
     "text": "Don\u2019t Explode",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 4525,
     "score": 0.43
@@ -578,7 +578,7 @@
   {
     "text": "See Above",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 4526,
     "score": 0.43
@@ -586,7 +586,7 @@
   {
     "text": "Then:",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 4622,
     "score": 0.43
@@ -594,7 +594,7 @@
   {
     "text": "Then\u2014",
     "level": "H3",
-    "role": "main_spine",
+    "role": "front_matter",
     "page": 0,
     "order": 4651,
     "score": 0.43
@@ -770,7 +770,7 @@
   {
     "text": "\u201cSo did I, Mr. Prescott.\u201d",
     "level": "H3",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 6449,
     "score": 0.43
@@ -778,7 +778,7 @@
   {
     "text": "CHAPTER SEVENTEEN",
     "level": "H3",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 6539,
     "score": 0.43
@@ -786,7 +786,7 @@
   {
     "text": "The Winter Directive",
     "level": "H3",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 6540,
     "score": 0.43
@@ -794,7 +794,7 @@
   {
     "text": "CHAPTER EIGHTEEN",
     "level": "H3",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 6764,
     "score": 0.43
@@ -802,7 +802,7 @@
   {
     "text": "The Humming Earth",
     "level": "H3",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 6765,
     "score": 0.43
@@ -810,7 +810,7 @@
   {
     "text": "(The Present Meeting)",
     "level": "H3",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 7067,
     "score": 0.43
@@ -818,7 +818,7 @@
   {
     "text": "CHAPTER NINETEEN",
     "level": "H3",
-    "role": "main_spine",
+    "role": "back_matter",
     "page": 0,
     "order": 7118,
     "score": 0.43

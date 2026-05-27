@@ -9,7 +9,7 @@ This project provides a **full document-ingestion system** that processes mixed 
 It includes **two pipelines**:
 
 1. `heuristic` (no AI model)
-2. `ai_local` (local NLP with `TF-IDF + cosine similarity`, no paid API)
+2. `ai_local` (local CPU AI role classification with an open-source sentence embedding model, no paid API)
 
 ---
 
@@ -144,14 +144,28 @@ Role is assigned using:
 
 #### Local AI pipeline (`ai_local`)
 
-- Uses local `TfidfVectorizer` over:
-  - role prototype phrases
-  - heading texts
-- Computes cosine similarity heading-to-role prototypes.
-- Blends similarity with position priors for robustness.
-- Falls back to position-only routing when lexical evidence is weak.
+- Reuses the same heading detection and heading-level assignment.
+- Builds contextual text for each heading:
+  - heading text
+  - inferred heading level
+  - relative position in the document
+  - previous and next headings
+- Uses `sentence-transformers/all-MiniLM-L6-v2` on CPU by default to embed heading contexts and role descriptions.
+- Blends semantic similarity with structural priors from the detected main-spine heading sequence.
+- If `sentence-transformers` or the model is unavailable, automatically falls back to a local scikit-learn character n-gram TF-IDF embedder. This keeps the project runnable without paid APIs or manual tuning.
 
-This gives a second perspective that often differs from strict keyword logic.
+You can choose another local sentence-transformer model with:
+
+```bash
+DOCUMENT_LAYOUT_EMBED_MODEL=BAAI/bge-small-en-v1.5 python src/run.py --input-dir . --output-dir outputs
+```
+
+Good CPU-friendly options include:
+- `sentence-transformers/all-MiniLM-L6-v2`
+- `BAAI/bge-small-en-v1.5`
+- `intfloat/e5-small-v2`
+
+This gives a second perspective that is not tied to per-file answers and does not require manual document-specific tuning.
 
 ---
 
@@ -162,6 +176,8 @@ python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
 ```
+
+The first `ai_local` run may download the configured open-source embedding model if it is not already cached. After that, it runs locally on CPU. If the download is not possible, the fallback classifier still runs.
 
 ---
 
@@ -218,7 +234,8 @@ Viewer features:
 - Most headings are shorter than paragraph bodies.
 - Heading hierarchy correlates with style/numbering/font prominence.
 - Front and back matter are often position-skewed toward beginning/end.
-- Role wording shares enough lexical overlap with prototype labels.
+- The main body usually forms the largest repeated heading sequence.
+- The local AI role classifier is used for section roles; heading detection and H-level assignment still depend mainly on layout and typography signals.
 
 ---
 

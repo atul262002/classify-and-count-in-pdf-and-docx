@@ -2,7 +2,7 @@
   {
     "text": "Preface: Weaving the Webs for Tribulation.",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 0,
     "score": 0.7657
@@ -10,7 +10,7 @@
   {
     "text": "Chapter 1:",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 35,
     "score": 0.8357
@@ -18,7 +18,7 @@
   {
     "text": "The Multitudes Begin to Hear",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 36,
     "score": 0.9157
@@ -26,7 +26,7 @@
   {
     "text": "The Beats of the Drum.",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 37,
     "score": 0.7657
@@ -34,7 +34,7 @@
   {
     "text": "Chapter 2:",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 142,
     "score": 0.8357
@@ -42,7 +42,7 @@
   {
     "text": "Jasmine Mathews: An Uncertain Path.",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 143,
     "score": 0.7657
@@ -50,7 +50,7 @@
   {
     "text": "Chapter 3:",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 243,
     "score": 0.8357
@@ -58,7 +58,7 @@
   {
     "text": "Callen Paul Hastemont:",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 244,
     "score": 0.9157
@@ -66,7 +66,7 @@
   {
     "text": "A Path of Unknown",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 245,
     "score": 0.9157
@@ -570,7 +570,7 @@
   {
     "text": "\u201cThey figured out\u2026 what? The day and time? Or close to that?\u201d",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 1788,
     "score": 0.45
@@ -578,7 +578,7 @@
   {
     "text": "\u201cThis is where it starts\u2026 and this is where the ending begins.\u201d",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 1802,
     "score": 0.45
@@ -586,7 +586,7 @@
   {
     "text": "Chapter 16 The Architects",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 1803,
     "score": 0.9157

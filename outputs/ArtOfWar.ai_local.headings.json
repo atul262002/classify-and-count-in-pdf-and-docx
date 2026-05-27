@@ -10,7 +10,7 @@
   {
     "text": "Contents",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 3,
     "score": 0.98
@@ -18,7 +18,7 @@
   {
     "text": "2 LAYING PLANS 28",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 5,
     "score": 0.7
@@ -26,7 +26,7 @@
   {
     "text": "3 WAGING WAR 32",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 6,
     "score": 0.7
@@ -34,7 +34,7 @@
   {
     "text": "4 ATTACK BY STRATAGEM 36",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 7,
     "score": 0.78
@@ -42,7 +42,7 @@
   {
     "text": "5 TACTICAL DISPOSITIONS 42",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 8,
     "score": 0.7
@@ -50,7 +50,7 @@
   {
     "text": "6 ENERGY 46",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 9,
     "score": 0.7
@@ -58,7 +58,7 @@
   {
     "text": "7 WEAK POINTS AND STRONG 52",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 10,
     "score": 0.78
@@ -66,7 +66,7 @@
   {
     "text": "8 MANEUVERING 59",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 11,
     "score": 0.7
@@ -74,7 +74,7 @@
   {
     "text": "9 VARIATION IN TACTICS 68",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 12,
     "score": 0.78
@@ -82,7 +82,7 @@
   {
     "text": "10 THE ARMY ON THE MARCH 74",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 13,
     "score": 0.78
@@ -90,7 +90,7 @@
   {
     "text": "11 TERRAIN 85",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 14,
     "score": 0.7
@@ -114,7 +114,7 @@
   {
     "text": "14 THE USE OF SPIES 120",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 17,
     "score": 0.78
@@ -138,7 +138,7 @@
   {
     "text": "INTRODUCTION",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 6,
     "order": 29,
     "score": 0.98
@@ -194,7 +194,7 @@
   {
     "text": "Bibliography",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 27,
     "order": 176,
     "score": 0.98
@@ -842,7 +842,7 @@
   {
     "text": "CHAPTER 13. THE ATTACK BY FIRE 116",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 117,
     "order": 1182,
     "score": 0.43
@@ -850,7 +850,7 @@
   {
     "text": "CHAPTER 13. THE ATTACK BY FIRE 117",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 118,
     "order": 1196,
     "score": 0.43
@@ -858,7 +858,7 @@
   {
     "text": "CHAPTER 13. THE ATTACK BY FIRE 118",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 119,
     "order": 1209,
     "score": 0.43
@@ -866,7 +866,7 @@
   {
     "text": "CHAPTER 13. THE ATTACK BY FIRE 119",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 120,
     "order": 1218,
     "score": 0.43
@@ -874,7 +874,7 @@
   {
     "text": "CHAPTER 13. THE ATTACK BY FIRE 120",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 121,
     "order": 1228,
     "score": 0.43
@@ -882,7 +882,7 @@
   {
     "text": "Chapter 14",
     "level": "H2",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 122,
     "order": 1236,
     "score": 0.9
@@ -890,7 +890,7 @@
   {
     "text": "THE USE OF SPIES",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 122,
     "order": 1237,
     "score": 0.98

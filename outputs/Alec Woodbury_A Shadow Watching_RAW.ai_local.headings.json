@@ -42,7 +42,7 @@
   {
     "text": "Layton, Utah",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 7,
     "score": 0.43
@@ -50,7 +50,7 @@
   {
     "text": "Published by Stillight Books",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 8,
     "score": 0.43
@@ -58,7 +58,7 @@
   {
     "text": "Website & QR Code:",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 9,
     "score": 0.43
@@ -66,7 +66,7 @@
   {
     "text": "Exclusive FREE novella featuring a main character from the \u2018A Fractured Balance\u2019 series.",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 10,
     "score": 0.45
@@ -74,7 +74,7 @@
   {
     "text": "For Alex",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 11,
     "score": 0.43
@@ -82,7 +82,7 @@
   {
     "text": "Prologue",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 12,
     "score": 0.78
@@ -90,7 +90,7 @@
   {
     "text": "Chapter 1",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 186,
     "score": 0.7
@@ -98,7 +98,7 @@
   {
     "text": "Nineteen-Hundred Years Later",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 187,
     "score": 0.43
@@ -106,7 +106,7 @@
   {
     "text": "-Lay Delegate Jordone",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 245,
     "score": 0.43
@@ -114,7 +114,7 @@
   {
     "text": "Chapter 2",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 298,
     "score": 0.7
@@ -386,7 +386,7 @@
   {
     "text": "Epilogue",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3665,
     "score": 0.78
@@ -1042,7 +1042,7 @@
   {
     "text": "Grand Shrines - grand SHRINES",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3830,
     "score": 0.63
@@ -1050,7 +1050,7 @@
   {
     "text": "Ley lines - LAY lines",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3832,
     "score": 0.55
@@ -1058,7 +1058,7 @@
   {
     "text": "SECONDARY CHARACTERS",
     "level": "H2",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3834,
     "score": 0.98
@@ -1066,7 +1066,7 @@
   {
     "text": "Elias Trimane - ee-LYE-us trih-MANE",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3835,
     "score": 0.55
@@ -1074,7 +1074,7 @@
   {
     "text": "Sara Blackwood - SAIR-uh BLACK-wood",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3838,
     "score": 0.63
@@ -1082,7 +1082,7 @@
   {
     "text": "Colter - COAL-ter",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3840,
     "score": 0.63
@@ -1090,7 +1090,7 @@
   {
     "text": "COAL-ter",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3841,
     "score": 0.43
@@ -1098,7 +1098,7 @@
   {
     "text": "Ruskell - RUSS-kell",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3842,
     "score": 0.63
@@ -1106,7 +1106,7 @@
   {
     "text": "Zek - ZEK (rhymes with \"deck\")",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3843,
     "score": 0.55
@@ -1114,7 +1114,7 @@
   {
     "text": "DIFFICULT WORDS THAT APPEAR FREQUENTLY",
     "level": "H2",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3844,
     "score": 0.98
@@ -1122,7 +1122,7 @@
   {
     "text": "Concord - KON-kord",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3845,
     "score": 0.63
@@ -1130,7 +1130,7 @@
   {
     "text": "Dominion - doh-MINN-ee-on",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3847,
     "score": 0.55
@@ -1138,7 +1138,7 @@
   {
     "text": "Synod - SIN-od",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3849,
     "score": 0.63
@@ -1146,7 +1146,7 @@
   {
     "text": "Archivist - AR-kih-vist",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3851,
     "score": 0.63
@@ -1154,7 +1154,7 @@
   {
     "text": "Gods-blessed - gods-BLESSD",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3853,
     "score": 0.55
@@ -1162,7 +1162,7 @@
   {
     "text": "PRONUNCIATION TIPS",
     "level": "H2",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3855,
     "score": 0.98
@@ -1170,7 +1170,7 @@
   {
     "text": "Common patterns in this world:",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3856,
     "score": 0.55
@@ -1178,7 +1178,7 @@
   {
     "text": "Acknowledgements",
     "level": "H1",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3861,
     "score": 0.98

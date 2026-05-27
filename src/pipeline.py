@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from collections import Counter
 from dataclasses import asdict, dataclass
@@ -12,6 +13,7 @@ import numpy as np
 import pandas as pd
 from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
+from sklearn.preprocessing import normalize
 
 from config import BACK_MATTER_HINTS, FRONT_MATTER_HINTS, SUPPORTED_EXTENSIONS
 from parsers import Block, parse_docx, parse_pdf
@@ -176,51 +178,127 @@ def _role_by_heuristic(text: str, position: float) -> Role:
     return "main_spine"
 
 
-def _role_by_ai(headings: List[Heading]) -> List[Role]:
-    labels = {
-        "front_matter": (
-            "preface foreword contents table of contents acknowledgments dedication "
-            "introduction note to reader prologue"
-        ),
-        "main_spine": (
-            "chapter section part unit lesson concept topic analysis methods "
-            "results discussion core content"
-        ),
-        "back_matter": (
-            "appendix appendices references bibliography notes endnotes index "
-            "glossary afterword epilogue"
-        ),
-    }
-    label_names = list(labels.keys())
-    vectorizer = TfidfVectorizer(ngram_range=(1, 2), lowercase=True)
-    corpus = list(labels.values()) + [h.text for h in headings]
-    matrix = vectorizer.fit_transform(corpus)
-    label_vectors = matrix[: len(label_names)]
-    heading_vectors = matrix[len(label_names) :]
-    sims = cosine_similarity(heading_vectors, label_vectors)
-    result = []
+_ROLE_NAMES: List[Role] = ["front_matter", "main_spine", "back_matter"]
+
+_ROLE_DESCRIPTIONS = {
+    "front_matter": (
+        "Opening material before the main body of a book or report. It prepares, "
+        "introduces, credits, or lists navigational material and appears before "
+        "the sustained numbered or repeated main sections."
+    ),
+    "main_spine": (
+        "The central body of the document. These headings form the repeated "
+        "chapter, part, unit, or section sequence that carries the primary content."
+    ),
+    "back_matter": (
+        "Closing material after the main body. It supplements, documents, indexes, "
+        "or concludes the work and appears after the sustained main section sequence."
+    ),
+}
+
+_SENTENCE_MODEL = None
+_SENTENCE_MODEL_NAME = None
+_SENTENCE_MODEL_FAILED = False
+
+
+def _heading_contexts(headings: List[Heading]) -> List[str]:
     total = max(1, len(headings) - 1)
-    for idx, row in enumerate(sims):
+    contexts = []
+    for idx, h in enumerate(headings):
+        prev_text = headings[idx - 1].text if idx else ""
+        next_text = headings[idx + 1].text if idx + 1 < len(headings) else ""
         pos = idx / total
-        priors = np.array(
-            [
-                0.20 if pos < 0.12 else 0.0,   # front prior — first 12%
-                0.15 if 0.10 <= pos <= 0.88 else 0.0,  # main prior
-                0.20 if pos > 0.88 else 0.0,   # back prior — last 12%
-            ]
+        contexts.append(
+            "heading: {text}\nlevel: {level}\nposition: {pos:.3f}\n"
+            "previous heading: {prev_text}\nnext heading: {next_text}".format(
+                text=h.text,
+                level=h.level,
+                pos=pos,
+                prev_text=prev_text,
+                next_text=next_text,
+            )
         )
-        blended = row + priors
-        if float(np.max(row)) < 0.03:
-            # When lexical evidence is weak, use heuristic position fallback.
-            if pos < 0.10:
-                result.append("front_matter")
-            elif pos > 0.88:
-                result.append("back_matter")
-            else:
-                result.append("main_spine")
-            continue
-        result.append(label_names[int(np.argmax(blended))])
-    return result
+    return contexts
+
+
+def _semantic_role_similarity(contexts: List[str]) -> np.ndarray:
+    """
+    Prefer a small open-source sentence-transformer on CPU. If it is unavailable
+    or the model is not already cached, fall back to a local TF-IDF embedder so
+    the ingestor still runs independently.
+    """
+    role_texts = [_ROLE_DESCRIPTIONS[name] for name in _ROLE_NAMES]
+    model_name = os.environ.get("DOCUMENT_LAYOUT_EMBED_MODEL", "sentence-transformers/all-MiniLM-L6-v2")
+    global _SENTENCE_MODEL, _SENTENCE_MODEL_NAME, _SENTENCE_MODEL_FAILED
+    try:
+        if _SENTENCE_MODEL_FAILED:
+            raise RuntimeError("sentence-transformer load failed earlier in this process")
+        if _SENTENCE_MODEL is None or _SENTENCE_MODEL_NAME != model_name:
+            from sentence_transformers import SentenceTransformer
+
+            _SENTENCE_MODEL = SentenceTransformer(model_name, device="cpu")
+            _SENTENCE_MODEL_NAME = model_name
+        role_vecs = _SENTENCE_MODEL.encode(role_texts, normalize_embeddings=True, show_progress_bar=False)
+        heading_vecs = _SENTENCE_MODEL.encode(contexts, normalize_embeddings=True, show_progress_bar=False)
+        return np.asarray(heading_vecs) @ np.asarray(role_vecs).T
+    except Exception:
+        _SENTENCE_MODEL_FAILED = True
+        vectorizer = TfidfVectorizer(analyzer="char_wb", ngram_range=(3, 5), lowercase=True)
+        matrix = vectorizer.fit_transform(role_texts + contexts)
+        role_vecs = normalize(matrix[: len(_ROLE_NAMES)])
+        heading_vecs = normalize(matrix[len(_ROLE_NAMES) :])
+        return cosine_similarity(heading_vecs, role_vecs)
+
+
+def _main_spine_priors(headings: List[Heading]) -> np.ndarray:
+    """
+    Estimate document roles from structure rather than fixed front/back keywords.
+    The broadest repeated heading level is treated as the main spine anchor; the
+    AI similarity scores then decide borderline cases using heading context.
+    """
+    total = max(1, len(headings) - 1)
+    priors = np.zeros((len(headings), len(_ROLE_NAMES)), dtype=float)
+    level_counts = Counter(h.level for h in headings)
+    spine_levels = [level for level, count in level_counts.items() if count >= 3]
+    spine_level = None
+    for level in ("H1", "H2", "H3", "H4+"):
+        if level in spine_levels:
+            spine_level = level
+            break
+
+    if spine_level:
+        spine_indexes = [idx for idx, h in enumerate(headings) if h.level == spine_level]
+        start = spine_indexes[0]
+        end = spine_indexes[-1]
+    else:
+        start = max(0, int(round(len(headings) * 0.10)))
+        end = min(len(headings) - 1, int(round(len(headings) * 0.88)))
+
+    for idx in range(len(headings)):
+        pos = idx / total
+        if idx < start:
+            priors[idx, 0] += 0.30
+        elif idx > end:
+            priors[idx, 2] += 0.30
+        else:
+            priors[idx, 1] += 0.24
+
+        if pos < 0.08:
+            priors[idx, 0] += 0.18
+        elif pos > 0.92:
+            priors[idx, 2] += 0.18
+        elif 0.12 <= pos <= 0.88:
+            priors[idx, 1] += 0.10
+    return priors
+
+
+def _role_by_ai(headings: List[Heading]) -> List[Role]:
+    if not headings:
+        return []
+    contexts = _heading_contexts(headings)
+    semantic_scores = _semantic_role_similarity(contexts)
+    blended = semantic_scores + _main_spine_priors(headings)
+    return [_ROLE_NAMES[int(np.argmax(row))] for row in blended]
 
 
 def load_blocks(path: Path) -> List[Block]:

@@ -26,7 +26,7 @@
   {
     "text": "Legal Notice & Disclaimer",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 5,
     "score": 0.9633
@@ -34,7 +34,7 @@
   {
     "text": "Free Digital Download PDF eBook Edition",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 10,
     "score": 0.43
@@ -74,7 +74,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 4,
     "order": 27,
     "score": 0.5167
@@ -82,7 +82,7 @@
   {
     "text": "Table Of Contents",
     "level": "H1",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 4,
     "order": 28,
     "score": 0.98
@@ -90,7 +90,7 @@
   {
     "text": "THE MEDIUM FOR INFLUENCING THE SUBCONSCIOUS MIND...........................66",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 4,
     "order": 42,
     "score": 0.43
@@ -98,7 +98,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 5,
     "order": 58,
     "score": 0.5167
@@ -106,7 +106,7 @@
   {
     "text": "THE SUSTAINED EFFORT NECESSARY TO INDUCE FAITH...................................151",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 5,
     "order": 60,
     "score": 0.43
@@ -114,7 +114,7 @@
   {
     "text": "A BROADCASTING AND RECEIVING STATION FOR THOUGHT.........................201",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 5,
     "order": 72,
     "score": 0.43
@@ -122,7 +122,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 6,
     "order": 94,
     "score": 0.5167
@@ -138,7 +138,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 7,
     "order": 103,
     "score": 0.5167
@@ -146,7 +146,7 @@
   {
     "text": "WHAT DO YOU WANT MOST?",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 7,
     "order": 104,
     "score": 0.9633
@@ -154,7 +154,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 8,
     "order": 114,
     "score": 0.5167
@@ -162,7 +162,7 @@
   {
     "text": "TRIBUTES TO THE AUTHOR From Great American Leaders",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 8,
     "order": 120,
     "score": 0.43
@@ -170,7 +170,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 125,
     "score": 0.5167
@@ -178,7 +178,7 @@
   {
     "text": "Supreme Court of the United States",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 126,
     "score": 0.7633
@@ -186,7 +186,7 @@
   {
     "text": "Washington, D. C.",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 127,
     "score": 0.6133
@@ -194,7 +194,7 @@
   {
     "text": "Dear Mr. Hill: - -",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 128,
     "score": 0.43
@@ -202,7 +202,7 @@
   {
     "text": "KING OF THE 5 AND 10 CENT STORES",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 134,
     "score": 0.43
@@ -210,7 +210,7 @@
   {
     "text": "F. W. WOOLWORTH",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 136,
     "score": 0.43
@@ -218,7 +218,7 @@
   {
     "text": "A GREAT STEAMSHIP MAGNATE",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 137,
     "score": 0.43
@@ -226,7 +226,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 142,
     "score": 0.5167
@@ -234,7 +234,7 @@
   {
     "text": "ROBERT DOLLAR",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 144,
     "score": 0.43
@@ -242,7 +242,7 @@
   {
     "text": "FAMOUS AMERICAN LABOR LEADER",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 145,
     "score": 0.43
@@ -250,7 +250,7 @@
   {
     "text": "SAMUEL GOMPERS",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 147,
     "score": 0.43
@@ -258,7 +258,7 @@
   {
     "text": "A FORMER PRESIDENT OF THE UNITED STATES",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 148,
     "score": 0.43
@@ -266,7 +266,7 @@
   {
     "text": "WOODROW WILSON",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 150,
     "score": 0.43
@@ -274,7 +274,7 @@
   {
     "text": "A MERCHANT PRINCE",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 151,
     "score": 0.43
@@ -282,7 +282,7 @@
   {
     "text": "JOHN WANAMAKER",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 153,
     "score": 0.43
@@ -290,7 +290,7 @@
   {
     "text": "WORLD'S LARGEST MAKER OF CAMERAS",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 154,
     "score": 0.43
@@ -298,7 +298,7 @@
   {
     "text": "GEORGE EASTMAN",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 156,
     "score": 0.43
@@ -306,7 +306,7 @@
   {
     "text": "A NATIONALLY KNOWN BUSINESS CHIEF",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 157,
     "score": 0.43
@@ -314,7 +314,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 11,
     "order": 163,
     "score": 0.5167
@@ -322,7 +322,7 @@
   {
     "text": "PUBLISHER'S PREFACE",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 11,
     "order": 164,
     "score": 0.9633
@@ -330,7 +330,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 12,
     "order": 178,
     "score": 0.5167
@@ -338,7 +338,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 13,
     "order": 186,
     "score": 0.5167
@@ -346,7 +346,7 @@
   {
     "text": "AUTHOR'S PREFACE",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 13,
     "order": 187,
     "score": 0.9633
@@ -354,7 +354,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 14,
     "order": 197,
     "score": 0.5167
@@ -362,7 +362,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 15,
     "order": 210,
     "score": 0.5167
@@ -370,7 +370,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 16,
     "order": 221,
     "score": 0.5167
@@ -602,7 +602,7 @@
   {
     "text": "INTRODUCTION",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 19,
     "order": 272,
     "score": 0.9633
@@ -3258,7 +3258,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 222,
     "order": 2626,
     "score": 0.5167
@@ -3266,7 +3266,7 @@
   {
     "text": "THE SIX BASIC FEARS",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 222,
     "order": 2627,
     "score": 0.5967
@@ -3274,7 +3274,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 223,
     "order": 2638,
     "score": 0.5167
@@ -3282,7 +3282,7 @@
   {
     "text": "THE FEAR OF POVERTY",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 223,
     "order": 2644,
     "score": 0.5967
@@ -3290,7 +3290,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 224,
     "order": 2650,
     "score": 0.5167
@@ -3298,7 +3298,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 225,
     "order": 2659,
     "score": 0.5167
@@ -3306,7 +3306,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 226,
     "order": 2670,
     "score": 0.5167
@@ -3314,7 +3314,7 @@
   {
     "text": "SYMPTOMS OF THE FEAR OF POVERTY",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 226,
     "order": 2671,
     "score": 0.5967
@@ -3322,7 +3322,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 227,
     "order": 2681,
     "score": 0.5167
@@ -3330,7 +3330,7 @@
   {
     "text": "MONEY TALKS!",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 227,
     "order": 2683,
     "score": 0.43
@@ -3338,7 +3338,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 228,
     "order": 2692,
     "score": 0.5167
@@ -3346,7 +3346,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 229,
     "order": 2702,
     "score": 0.5167
@@ -3354,7 +3354,7 @@
   {
     "text": "THE FEAR OF CRITICISM",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 229,
     "order": 2704,
     "score": 0.43
@@ -3362,7 +3362,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 230,
     "order": 2713,
     "score": 0.5167
@@ -3370,7 +3370,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 231,
     "order": 2723,
     "score": 0.5167
@@ -3378,7 +3378,7 @@
   {
     "text": "SYMPTOMS OF THE FEAR OF CRITICISM",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 231,
     "order": 2725,
     "score": 0.5967
@@ -3386,7 +3386,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 232,
     "order": 2737,
     "score": 0.5167
@@ -3394,7 +3394,7 @@
   {
     "text": "THE FEAR OF ILL HEALTH",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 232,
     "order": 2739,
     "score": 0.5967
@@ -3402,7 +3402,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 233,
     "order": 2749,
     "score": 0.5167
@@ -3410,7 +3410,7 @@
   {
     "text": "SYMPTOMS OF THE FEAR OF ILL HEALTH",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 233,
     "order": 2756,
     "score": 0.5967
@@ -3418,7 +3418,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 234,
     "order": 2761,
     "score": 0.5167
@@ -3426,7 +3426,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 235,
     "order": 2772,
     "score": 0.5167
@@ -3434,7 +3434,7 @@
   {
     "text": "THE FEAR OF LOSS OF LOVE",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 235,
     "order": 2774,
     "score": 0.5967
@@ -3442,7 +3442,7 @@
   {
     "text": "SYMPTOMS OF THE FEAR OF LOSS OF LOVE",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 235,
     "order": 2779,
     "score": 0.5967
@@ -3450,7 +3450,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 236,
     "order": 2786,
     "score": 0.5167
@@ -3458,7 +3458,7 @@
   {
     "text": "THE FEAR OF OLD AGE",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 236,
     "order": 2788,
     "score": 0.5967
@@ -3466,7 +3466,7 @@
   {
     "text": "SYMPTOMS OF THE FEAR OF OLD AGE",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 236,
     "order": 2794,
     "score": 0.5967
@@ -3474,7 +3474,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 237,
     "order": 2800,
     "score": 0.5167
@@ -3482,7 +3482,7 @@
   {
     "text": "THE FEAR OF DEATH",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 237,
     "order": 2804,
     "score": 0.5967
@@ -3490,7 +3490,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 238,
     "order": 2814,
     "score": 0.5167
@@ -3498,7 +3498,7 @@
   {
     "text": "SYMPTOMS OF THE FEAR OF DEATH",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 238,
     "order": 2823,
     "score": 0.5967
@@ -3506,7 +3506,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 239,
     "order": 2828,
     "score": 0.5167
@@ -3514,7 +3514,7 @@
   {
     "text": "OLD MAN WORRY",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 239,
     "order": 2830,
     "score": 0.5967
@@ -3522,7 +3522,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 240,
     "order": 2839,
     "score": 0.5167
@@ -3530,7 +3530,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 241,
     "order": 2850,
     "score": 0.5167
@@ -3538,7 +3538,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 242,
     "order": 2860,
     "score": 0.5167
@@ -3546,7 +3546,7 @@
   {
     "text": "THE DEVIL'S WORKSHOP",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 242,
     "order": 2861,
     "score": 0.5967
@@ -3554,7 +3554,7 @@
   {
     "text": "THE SEVENTH BASIC EVIL",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 242,
     "order": 2862,
     "score": 0.5967
@@ -3562,7 +3562,7 @@
   {
     "text": "How TO PROTECT YOURSELF AGAINST NEGATIVE",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 242,
     "order": 2867,
     "score": 0.5967
@@ -3570,7 +3570,7 @@
   {
     "text": "INFLUENCES",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 242,
     "order": 2868,
     "score": 0.5967
@@ -3578,7 +3578,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 243,
     "order": 2873,
     "score": 0.5167
@@ -3586,7 +3586,7 @@
   {
     "text": "SELF-ANALYSIS TEST QUESTIONS",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 243,
     "order": 2882,
     "score": 0.5967
@@ -3594,7 +3594,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 244,
     "order": 2890,
     "score": 0.5167
@@ -3602,7 +3602,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 245,
     "order": 2909,
     "score": 0.5167
@@ -3610,7 +3610,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 246,
     "order": 2929,
     "score": 0.5167
@@ -3618,7 +3618,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 247,
     "order": 2945,
     "score": 0.5167
@@ -3626,7 +3626,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 248,
     "order": 2959,
     "score": 0.5167
@@ -3634,7 +3634,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 249,
     "order": 2971,
     "score": 0.5167
@@ -3642,7 +3642,7 @@
   {
     "text": "\"FIFTY-SEVEN\" FAMOUS ALIBIS",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 249,
     "order": 2973,
     "score": 0.5967
@@ -3650,7 +3650,7 @@
   {
     "text": "By Old Man IF",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 249,
     "order": 2974,
     "score": 0.5967
@@ -3658,7 +3658,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 250,
     "order": 2982,
     "score": 0.5167
@@ -3666,7 +3666,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 251,
     "order": 2987,
     "score": 0.5167
@@ -3674,7 +3674,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 252,
     "order": 3000,
     "score": 0.5167
@@ -3682,7 +3682,7 @@
   {
     "text": "THE END",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 252,
     "order": 3002,
     "score": 0.43
@@ -3690,7 +3690,7 @@
   {
     "text": "\uf09a THINK & GROW RICH \uf09b",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 253,
     "order": 3006,
     "score": 0.5167
@@ -3698,7 +3698,7 @@
   {
     "text": "Going Beyond \u201cThink & Grow Rich\u201d",
     "level": "H2",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 253,
     "order": 3007,
     "score": 0.9633

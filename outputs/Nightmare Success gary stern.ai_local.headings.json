@@ -122,7 +122,7 @@
   {
     "text": "THE AMERICAN SENTENCE",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 6,
     "order": 68,
     "score": 0.98
@@ -130,7 +130,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 8,
     "order": 80,
     "score": 0.43
@@ -138,7 +138,7 @@
   {
     "text": "A Peek at the Epilogue",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 8,
     "order": 83,
     "score": 0.63
@@ -146,7 +146,7 @@
   {
     "text": "Chapter 1",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 86,
     "score": 0.9
@@ -154,7 +154,7 @@
   {
     "text": "FORTRESS UNDER SIEGE",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 9,
     "order": 87,
     "score": 0.98
@@ -162,7 +162,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 93,
     "score": 0.43
@@ -170,7 +170,7 @@
   {
     "text": "Fortress Under Siege",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 11,
     "order": 104,
     "score": 0.43
@@ -178,7 +178,7 @@
   {
     "text": "Chapter 2",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 12,
     "order": 109,
     "score": 0.7
@@ -186,7 +186,7 @@
   {
     "text": "A BREACH",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 12,
     "order": 110,
     "score": 0.98
@@ -194,7 +194,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 13,
     "order": 115,
     "score": 0.43
@@ -202,7 +202,7 @@
   {
     "text": "Chapter 3",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 14,
     "order": 125,
     "score": 0.7
@@ -210,7 +210,7 @@
   {
     "text": "HOW TO BE RICH AND YET",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 14,
     "order": 126,
     "score": 0.98
@@ -218,7 +218,7 @@
   {
     "text": "STILL BE POOR",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 14,
     "order": 127,
     "score": 0.98
@@ -226,7 +226,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 15,
     "order": 132,
     "score": 0.43
@@ -234,7 +234,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 17,
     "order": 146,
     "score": 0.43
@@ -242,7 +242,7 @@
   {
     "text": "Chapter 4",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 19,
     "order": 160,
     "score": 0.7
@@ -250,7 +250,7 @@
   {
     "text": "THE HAMSTER WHEEL",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 19,
     "order": 161,
     "score": 0.98
@@ -258,7 +258,7 @@
   {
     "text": "The Rhythm of Debt:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 19,
     "order": 162,
     "score": 0.63
@@ -266,7 +266,7 @@
   {
     "text": "The Hamster Wheel",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 20,
     "order": 166,
     "score": 0.43
@@ -274,7 +274,7 @@
   {
     "text": "Morning on the Wheel:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 20,
     "order": 167,
     "score": 0.55
@@ -282,7 +282,7 @@
   {
     "text": "The Office Fortress:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 20,
     "order": 172,
     "score": 0.63
@@ -290,7 +290,7 @@
   {
     "text": "The Ledger at Home:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 20,
     "order": 175,
     "score": 0.63
@@ -298,7 +298,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 21,
     "order": 178,
     "score": 0.43
@@ -306,7 +306,7 @@
   {
     "text": "The Body Betrays:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 21,
     "order": 182,
     "score": 0.63
@@ -314,7 +314,7 @@
   {
     "text": "Meredith Edits:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 21,
     "order": 185,
     "score": 0.63
@@ -322,7 +322,7 @@
   {
     "text": "The Hamster Wheel",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 22,
     "order": 188,
     "score": 0.43
@@ -330,7 +330,7 @@
   {
     "text": "The Children\u2019s Game:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 22,
     "order": 190,
     "score": 0.63
@@ -338,7 +338,7 @@
   {
     "text": "The Absurdities:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 22,
     "order": 194,
     "score": 0.63
@@ -346,7 +346,7 @@
   {
     "text": "Night on the Wheel:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 22,
     "order": 197,
     "score": 0.55
@@ -354,7 +354,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 23,
     "order": 200,
     "score": 0.43
@@ -362,7 +362,7 @@
   {
     "text": "Chapter 5",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 24,
     "order": 203,
     "score": 0.7
@@ -370,7 +370,7 @@
   {
     "text": "THE CRACKS APPEAR",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 24,
     "order": 204,
     "score": 0.98
@@ -378,7 +378,7 @@
   {
     "text": "The Habit of Judging:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 24,
     "order": 205,
     "score": 0.63
@@ -386,7 +386,7 @@
   {
     "text": "Meredith\u2019s Theater:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 24,
     "order": 208,
     "score": 0.63
@@ -394,7 +394,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 25,
     "order": 211,
     "score": 0.43
@@ -402,7 +402,7 @@
   {
     "text": "The Car in the Snow:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 25,
     "order": 215,
     "score": 0.63
@@ -410,7 +410,7 @@
   {
     "text": "The Allergic Reaction:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 25,
     "order": 219,
     "score": 0.63
@@ -418,7 +418,7 @@
   {
     "text": "The Cracks Appear",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 26,
     "order": 222,
     "score": 0.43
@@ -426,7 +426,7 @@
   {
     "text": "The Threat:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 26,
     "order": 226,
     "score": 0.63
@@ -434,7 +434,7 @@
   {
     "text": "Erosion:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 26,
     "order": 229,
     "score": 0.63
@@ -442,7 +442,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 27,
     "order": 232,
     "score": 0.43
@@ -450,7 +450,7 @@
   {
     "text": "Reflection:",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 27,
     "order": 233,
     "score": 0.63
@@ -458,7 +458,7 @@
   {
     "text": "Chapter 6",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 28,
     "order": 239,
     "score": 0.7
@@ -4058,7 +4058,7 @@
   {
     "text": "Gary Stern",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 229,
     "order": 2126,
     "score": 0.43
@@ -4066,7 +4066,7 @@
   {
     "text": "A New Kind of Ledger:",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 229,
     "order": 2129,
     "score": 0.63
@@ -4074,7 +4074,7 @@
   {
     "text": "The Children and the Notebooks:",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 229,
     "order": 2132,
     "score": 0.63
@@ -4082,7 +4082,7 @@
   {
     "text": "Writing It Down",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 230,
     "order": 2137,
     "score": 0.43
@@ -4090,7 +4090,7 @@
   {
     "text": "What Writing Gave Back:",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 230,
     "order": 2138,
     "score": 0.63
@@ -4098,7 +4098,7 @@
   {
     "text": "Closing the Notebook:",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 230,
     "order": 2141,
     "score": 0.63
@@ -4106,7 +4106,7 @@
   {
     "text": "Chapter 48",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 231,
     "order": 2145,
     "score": 0.7
@@ -4114,7 +4114,7 @@
   {
     "text": "THE MANUAL THEY",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 231,
     "order": 2146,
     "score": 0.98
@@ -4122,7 +4122,7 @@
   {
     "text": "FORGOT TO PRINT",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 231,
     "order": 2147,
     "score": 0.98

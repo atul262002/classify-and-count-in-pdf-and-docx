@@ -26,7 +26,7 @@
   {
     "text": "Note to the 1886 Edition",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 7,
     "score": 0.7
@@ -34,7 +34,7 @@
   {
     "text": "Notes of the Translator Respecting the Sheikh Nefzaoui",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 9,
     "score": 0.78
@@ -42,7 +42,7 @@
   {
     "text": "Introduction",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 4,
     "order": 31,
     "score": 0.78
@@ -50,7 +50,7 @@
   {
     "text": "General Remarks about Coition",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 4,
     "order": 32,
     "score": 0.78
@@ -458,7 +458,7 @@
   {
     "text": "Instructions with Regard to Pregnancy",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 93,
     "order": 1034,
     "score": 0.78
@@ -466,7 +466,7 @@
   {
     "text": "and How the Gender of the Child That Is To Be Born May Be Known",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 93,
     "order": 1035,
     "score": 0.68
@@ -474,7 +474,7 @@
   {
     "text": "That is to say, Knowledge of the Sex of the Foetus",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 93,
     "order": 1036,
     "score": 0.5
@@ -482,7 +482,7 @@
   {
     "text": "Chapter 20",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 94,
     "order": 1044,
     "score": 0.7
@@ -498,7 +498,7 @@
   {
     "text": "of the Deglutition of Eggs as Favourable to the Coitus",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 94,
     "order": 1046,
     "score": 0.5
@@ -506,7 +506,7 @@
   {
     "text": "Appendix To The Autograph Edition",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 101,
     "order": 1136,
     "score": 0.78

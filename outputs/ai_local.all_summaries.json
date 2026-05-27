@@ -9,9 +9,9 @@
       "H4+": 25
     },
     "role_counts": {
-      "front_matter": 7,
-      "main_spine": 50,
-      "back_matter": 8
+      "front_matter": 3,
+      "main_spine": 60,
+      "back_matter": 2
     },
     "total_headings": 65
   },
@@ -25,8 +25,8 @@
       "H4+": 0
     },
     "role_counts": {
-      "front_matter": 1,
-      "main_spine": 0,
+      "front_matter": 0,
+      "main_spine": 1,
       "back_matter": 0
     },
     "total_headings": 1
@@ -41,9 +41,9 @@
       "H4+": 0
     },
     "role_counts": {
-      "front_matter": 15,
-      "main_spine": 114,
-      "back_matter": 19
+      "front_matter": 5,
+      "main_spine": 143,
+      "back_matter": 0
     },
     "total_headings": 148
   },
@@ -57,9 +57,9 @@
       "H4+": 0
     },
     "role_counts": {
-      "front_matter": 14,
-      "main_spine": 89,
-      "back_matter": 14
+      "front_matter": 74,
+      "main_spine": 22,
+      "back_matter": 21
     },
     "total_headings": 117
   },
@@ -73,9 +73,9 @@
       "H4+": 70
     },
     "role_counts": {
-      "front_matter": 14,
-      "main_spine": 90,
-      "back_matter": 16
+      "front_matter": 1,
+      "main_spine": 111,
+      "back_matter": 8
     },
     "total_headings": 120
   },
@@ -89,9 +89,9 @@
       "H4+": 284
     },
     "role_counts": {
-      "front_matter": 29,
-      "main_spine": 227,
-      "back_matter": 35
+      "front_matter": 0,
+      "main_spine": 6,
+      "back_matter": 285
     },
     "total_headings": 291
   },
@@ -105,9 +105,9 @@
       "H4+": 64
     },
     "role_counts": {
-      "front_matter": 7,
-      "main_spine": 52,
-      "back_matter": 9
+      "front_matter": 1,
+      "main_spine": 67,
+      "back_matter": 0
     },
     "total_headings": 68
   },
@@ -121,9 +121,9 @@
       "H4+": 2
     },
     "role_counts": {
-      "front_matter": 14,
-      "main_spine": 108,
-      "back_matter": 17
+      "front_matter": 2,
+      "main_spine": 134,
+      "back_matter": 3
     },
     "total_headings": 139
   },
@@ -137,9 +137,9 @@
       "H4+": 133
     },
     "role_counts": {
-      "front_matter": 17,
-      "main_spine": 129,
-      "back_matter": 20
+      "front_matter": 1,
+      "main_spine": 116,
+      "back_matter": 49
     },
     "total_headings": 166
   },
@@ -153,9 +153,9 @@
       "H4+": 523
     },
     "role_counts": {
-      "front_matter": 58,
-      "main_spine": 449,
-      "back_matter": 69
+      "front_matter": 15,
+      "main_spine": 501,
+      "back_matter": 60
     },
     "total_headings": 576
   },
@@ -169,8 +169,8 @@
       "H4+": 0
     },
     "role_counts": {
-      "front_matter": 1,
-      "main_spine": 0,
+      "front_matter": 0,
+      "main_spine": 1,
       "back_matter": 0
     },
     "total_headings": 1
@@ -185,9 +185,9 @@
       "H4+": 0
     },
     "role_counts": {
-      "front_matter": 6,
-      "main_spine": 22,
-      "back_matter": 4
+      "front_matter": 0,
+      "main_spine": 32,
+      "back_matter": 0
     },
     "total_headings": 32
   },
@@ -201,9 +201,9 @@
       "H4+": 0
     },
     "role_counts": {
-      "front_matter": 9,
-      "main_spine": 62,
-      "back_matter": 10
+      "front_matter": 0,
+      "main_spine": 74,
+      "back_matter": 7
     },
     "total_headings": 81
   },
@@ -217,8 +217,8 @@
       "H4+": 46
     },
     "role_counts": {
-      "front_matter": 7,
-      "main_spine": 53,
+      "front_matter": 0,
+      "main_spine": 60,
       "back_matter": 9
     },
     "total_headings": 69
@@ -233,9 +233,9 @@
       "H4+": 118
     },
     "role_counts": {
-      "front_matter": 48,
-      "main_spine": 359,
-      "back_matter": 56
+      "front_matter": 8,
+      "main_spine": 455,
+      "back_matter": 0
     },
     "total_headings": 463
   },
@@ -249,9 +249,9 @@
       "H4+": 0
     },
     "role_counts": {
-      "front_matter": 1,
-      "main_spine": 0,
-      "back_matter": 1
+      "front_matter": 0,
+      "main_spine": 2,
+      "back_matter": 0
     },
     "total_headings": 2
   }

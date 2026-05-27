@@ -18,7 +18,7 @@
   {
     "text": "Arminda Eisenhardt",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 3,
     "score": 0.43
@@ -26,7 +26,7 @@
   {
     "text": "Prologue",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 15,
     "score": 0.43
@@ -34,7 +34,7 @@
   {
     "text": "Blue marks belonged to chosen ones of The First Magic\u2026",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 20,
     "score": 0.45
@@ -42,7 +42,7 @@
   {
     "text": "The First Magic had once shattered kingdoms, always summoning trouble when it awakened\u2026",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 21,
     "score": 0.45
@@ -50,7 +50,7 @@
   {
     "text": "--but then they heard something rustling behind a bush, followed by a familiar voice\u2026",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 30,
     "score": 0.45
@@ -58,7 +58,7 @@
   {
     "text": "Pip yelped. \u201cSEE!? MAP-EATING ROAD!\u201d",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 90,
     "score": 0.63
@@ -66,7 +66,7 @@
   {
     "text": "BLUE MUST WALK ALONE.",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 109,
     "score": 0.48
@@ -74,7 +74,7 @@
   {
     "text": "\u201cSTOP THAT THIEF!\u201d",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 162,
     "score": 0.63
@@ -82,7 +82,7 @@
   {
     "text": "\u201cYOU ATE HALF THE BASKET!\u201d",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 167,
     "score": 0.63
@@ -90,7 +90,7 @@
   {
     "text": "\u201cTASTE TESTING IS A SERVICE!\u201d",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 168,
     "score": 0.43
@@ -98,7 +98,7 @@
   {
     "text": "\u201cAND YOU BELIEVE YOU CAN SAVE IT?\u201d",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 213,
     "score": 0.63
@@ -106,7 +106,7 @@
   {
     "text": "Pip exclaimed, \u201cIt\u2019s laughing! Why is it laughing?!\u201d",
     "level": "H3",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 218,
     "score": 0.55
@@ -978,7 +978,7 @@
   {
     "text": "\u201cNo.\u201d Elowen countered, \u201cUnstoppable.\u201d",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2127,
     "score": 0.55
@@ -986,7 +986,7 @@
   {
     "text": "Elowen frowned. \u201cWhat?\u201d",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2134,
     "score": 0.55
@@ -994,7 +994,7 @@
   {
     "text": "\u201cIf you choose infection\u2026\u201d Vaelor raised both hands. \u201cThen I\u2019ll just remove the board.\u201d",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2138,
     "score": 0.45
@@ -1002,7 +1002,7 @@
   {
     "text": "The titan staggered--",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2163,
     "score": 0.55
@@ -1010,7 +1010,7 @@
   {
     "text": "Rowan looked back at her, eyes blazing. \u201cNOW!\u201d",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2164,
     "score": 0.55
@@ -1018,7 +1018,7 @@
   {
     "text": "Crack",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2166,
     "score": 0.63
@@ -1026,7 +1026,7 @@
   {
     "text": "\u201c\u2026HA!\u201d they yelled. \u201cTACTICAL AGRICULTURE STRIKE.\u201d",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2169,
     "score": 0.55
@@ -1034,7 +1034,7 @@
   {
     "text": "\u201cYou are!\u201d Elowen shouted. \u201cYou all are!\u201d",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2171,
     "score": 0.55
@@ -1042,7 +1042,7 @@
   {
     "text": "Then\u2014",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2184,
     "score": 0.63
@@ -1050,7 +1050,7 @@
   {
     "text": "Epilogue",
     "level": "H2",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2206,
     "score": 0.43
@@ -1082,7 +1082,7 @@
   {
     "text": "To be Continued\u2026",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2270,
     "score": 0.43
@@ -1090,7 +1090,7 @@
   {
     "text": "The Moon-marked Princess Saga: Part two\u2014Moon and Shadow",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2272,
     "score": 0.63
@@ -1098,7 +1098,7 @@
   {
     "text": "Thank you for reading!",
     "level": "H3",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2273,
     "score": 0.55
@@ -1106,7 +1106,7 @@
   {
     "text": "About author",
     "level": "H2",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 0,
     "order": 2274,
     "score": 0.55

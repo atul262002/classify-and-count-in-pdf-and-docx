@@ -10,7 +10,7 @@
   {
     "text": "JANE AUSTEN",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 1,
     "order": 2,
     "score": 0.98
@@ -18,7 +18,7 @@
   {
     "text": "E bd",
     "level": "H2",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 1,
     "order": 4,
     "score": 0.7
@@ -26,7 +26,7 @@
   {
     "text": "E-BooksDirectory.com",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 1,
     "order": 5,
     "score": 0.78
@@ -34,7 +34,7 @@
   {
     "text": "VOLUME I",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 6,
     "score": 0.9633
@@ -42,7 +42,7 @@
   {
     "text": "CHAPTER I",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 2,
     "order": 7,
     "score": 0.63
@@ -50,7 +50,7 @@
   {
     "text": "CHAPTER II",
     "level": "H4+",
-    "role": "front_matter",
+    "role": "main_spine",
     "page": 10,
     "order": 61,
     "score": 0.63
@@ -474,7 +474,7 @@
   {
     "text": "CHAPTER XIV",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 358,
     "order": 2338,
     "score": 0.63
@@ -482,7 +482,7 @@
   {
     "text": "CHAPTER XV",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 366,
     "order": 2356,
     "score": 0.63
@@ -490,7 +490,7 @@
   {
     "text": "CHAPTER XVI",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 372,
     "order": 2399,
     "score": 0.63
@@ -498,7 +498,7 @@
   {
     "text": "CHAPTER XVII",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 381,
     "order": 2464,
     "score": 0.63
@@ -506,7 +506,7 @@
   {
     "text": "CHAPTER XVIII",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 388,
     "order": 2507,
     "score": 0.63
@@ -514,7 +514,7 @@
   {
     "text": "CHAPTER XIX",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 398,
     "order": 2592,
     "score": 0.63
@@ -522,7 +522,7 @@
   {
     "text": "FINIS",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 401,
     "order": 2607,
     "score": 0.43
@@ -530,7 +530,7 @@
   {
     "text": "E bd",
     "level": "H2",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 401,
     "order": 2609,
     "score": 0.7
@@ -538,7 +538,7 @@
   {
     "text": "E-BooksDirectory.com",
     "level": "H4+",
-    "role": "back_matter",
+    "role": "main_spine",
     "page": 401,
     "order": 2610,
     "score": 0.78
