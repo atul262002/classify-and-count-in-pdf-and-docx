@@ -1,0 +1,258 @@
+[
+  {
+    "document": "1886-perfumed-garden-trans.pdf",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 1,
+      "H3": 38,
+      "H4+": 25
+    },
+    "role_counts": {
+      "front_matter": 11,
+      "main_spine": 45,
+      "back_matter": 9
+    },
+    "total_headings": 65
+  },
+  {
+    "document": "A_Passionate_Adventure_2.docx",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 0,
+      "H4+": 0
+    },
+    "role_counts": {
+      "front_matter": 1,
+      "main_spine": 0,
+      "back_matter": 0
+    },
+    "total_headings": 1
+  },
+  {
+    "document": "Alec Woodbury_A Shadow Watching_RAW.docx",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 46,
+      "H2": 9,
+      "H3": 93,
+      "H4+": 0
+    },
+    "role_counts": {
+      "front_matter": 17,
+      "main_spine": 28,
+      "back_matter": 103
+    },
+    "total_headings": 148
+  },
+  {
+    "document": "AlienHorizon_Manuscript_6x9_VOLUME_I_FINAL_copy_copy.docx",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 7,
+      "H2": 0,
+      "H3": 110,
+      "H4+": 0
+    },
+    "role_counts": {
+      "front_matter": 19,
+      "main_spine": 88,
+      "back_matter": 10
+    },
+    "total_headings": 117
+  },
+  {
+    "document": "ArtOfWar.pdf",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 30,
+      "H2": 19,
+      "H3": 1,
+      "H4+": 70
+    },
+    "role_counts": {
+      "front_matter": 21,
+      "main_spine": 81,
+      "back_matter": 18
+    },
+    "total_headings": 120
+  },
+  {
+    "document": "Bukowski_poems.pdf",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 2,
+      "H2": 1,
+      "H3": 4,
+      "H4+": 284
+    },
+    "role_counts": {
+      "front_matter": 42,
+      "main_spine": 205,
+      "back_matter": 44
+    },
+    "total_headings": 291
+  },
+  {
+    "document": "Emma_jane_austen.pdf",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 2,
+      "H3": 1,
+      "H4+": 64
+    },
+    "role_counts": {
+      "front_matter": 12,
+      "main_spine": 47,
+      "back_matter": 9
+    },
+    "total_headings": 68
+  },
+  {
+    "document": "FM partoneSUNSTARSpartone FM.docx",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 4,
+      "H3": 132,
+      "H4+": 2
+    },
+    "role_counts": {
+      "front_matter": 15,
+      "main_spine": 97,
+      "back_matter": 27
+    },
+    "total_headings": 139
+  },
+  {
+    "document": "Lititia McCoy_New_Boss Up_RAW (1).docx",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 10,
+      "H2": 20,
+      "H3": 3,
+      "H4+": 133
+    },
+    "role_counts": {
+      "front_matter": 37,
+      "main_spine": 104,
+      "back_matter": 25
+    },
+    "total_headings": 166
+  },
+  {
+    "document": "Nightmare Success gary stern.pdf",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 1,
+      "H3": 51,
+      "H4+": 523
+    },
+    "role_counts": {
+      "front_matter": 57,
+      "main_spine": 442,
+      "back_matter": 77
+    },
+    "total_headings": 576
+  },
+  {
+    "document": "STORY OF DANIEL - NOVEL.pdf",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 0,
+      "H3": 0,
+      "H4+": 0
+    },
+    "role_counts": {
+      "front_matter": 0,
+      "main_spine": 1,
+      "back_matter": 0
+    },
+    "total_headings": 1
+  },
+  {
+    "document": "Skin of Light.docx",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 32,
+      "H2": 0,
+      "H3": 0,
+      "H4+": 0
+    },
+    "role_counts": {
+      "front_matter": 14,
+      "main_spine": 14,
+      "back_matter": 4
+    },
+    "total_headings": 32
+  },
+  {
+    "document": "Stan Baker_Sacred Deceptions The Last Pope_Proofed_Final&Approved.docx",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 39,
+      "H2": 4,
+      "H3": 38,
+      "H4+": 0
+    },
+    "role_counts": {
+      "front_matter": 6,
+      "main_spine": 56,
+      "back_matter": 19
+    },
+    "total_headings": 81
+  },
+  {
+    "document": "Steve SS_Natures Architects - 6th Draft.docx",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 17,
+      "H3": 5,
+      "H4+": 46
+    },
+    "role_counts": {
+      "front_matter": 7,
+      "main_spine": 53,
+      "back_matter": 9
+    },
+    "total_headings": 69
+  },
+  {
+    "document": "Think-And-Grow-Rich_2011-06.pdf",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 39,
+      "H3": 305,
+      "H4+": 118
+    },
+    "role_counts": {
+      "front_matter": 80,
+      "main_spine": 332,
+      "back_matter": 51
+    },
+    "total_headings": 463
+  },
+  {
+    "document": "swift-modest-proposal.pdf",
+    "pipeline": "heuristic",
+    "heading_counts": {
+      "H1": 1,
+      "H2": 1,
+      "H3": 0,
+      "H4+": 0
+    },
+    "role_counts": {
+      "front_matter": 2,
+      "main_spine": 0,
+      "back_matter": 0
+    },
+    "total_headings": 2
+  }
+]

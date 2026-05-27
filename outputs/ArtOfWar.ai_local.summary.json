@@ -1,0 +1,16 @@
+{
+  "document": "ArtOfWar.pdf",
+  "pipeline": "ai_local",
+  "heading_counts": {
+    "H1": 30,
+    "H2": 19,
+    "H3": 1,
+    "H4+": 70
+  },
+  "role_counts": {
+    "front_matter": 14,
+    "main_spine": 90,
+    "back_matter": 16
+  },
+  "total_headings": 120
+}

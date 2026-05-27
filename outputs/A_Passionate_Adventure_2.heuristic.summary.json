@@ -1,0 +1,16 @@
+{
+  "document": "A_Passionate_Adventure_2.docx",
+  "pipeline": "heuristic",
+  "heading_counts": {
+    "H1": 1,
+    "H2": 0,
+    "H3": 0,
+    "H4+": 0
+  },
+  "role_counts": {
+    "front_matter": 1,
+    "main_spine": 0,
+    "back_matter": 0
+  },
+  "total_headings": 1
+}

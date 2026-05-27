@@ -1,0 +1,16 @@
+{
+  "document": "Skin of Light.docx",
+  "pipeline": "ai_local",
+  "heading_counts": {
+    "H1": 32,
+    "H2": 0,
+    "H3": 0,
+    "H4+": 0
+  },
+  "role_counts": {
+    "front_matter": 6,
+    "main_spine": 22,
+    "back_matter": 4
+  },
+  "total_headings": 32
+}

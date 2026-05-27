@@ -1,0 +1,16 @@
+{
+  "document": "Alec Woodbury_A Shadow Watching_RAW.docx",
+  "pipeline": "ai_local",
+  "heading_counts": {
+    "H1": 46,
+    "H2": 9,
+    "H3": 93,
+    "H4+": 0
+  },
+  "role_counts": {
+    "front_matter": 15,
+    "main_spine": 114,
+    "back_matter": 19
+  },
+  "total_headings": 148
+}

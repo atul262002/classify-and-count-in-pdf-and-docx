@@ -1,0 +1,16 @@
+{
+  "document": "1886-perfumed-garden-trans.pdf",
+  "pipeline": "ai_local",
+  "heading_counts": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 38,
+    "H4+": 25
+  },
+  "role_counts": {
+    "front_matter": 7,
+    "main_spine": 50,
+    "back_matter": 8
+  },
+  "total_headings": 65
+}

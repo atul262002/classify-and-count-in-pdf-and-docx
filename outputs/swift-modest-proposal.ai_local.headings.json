@@ -1,0 +1,18 @@
+[
+  {
+    "text": "A Modest Proposal",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 1,
+    "order": 0,
+    "score": 0.78
+  },
+  {
+    "text": "By Jonathan Swift",
+    "level": "H2",
+    "role": "back_matter",
+    "page": 1,
+    "order": 1,
+    "score": 0.78
+  }
+]

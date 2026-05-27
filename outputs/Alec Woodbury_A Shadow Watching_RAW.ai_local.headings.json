@@ -1,0 +1,1186 @@
+[
+  {
+    "text": "A Shadow Watching",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 0,
+    "score": 0.43
+  },
+  {
+    "text": "Book II in A Fractured Balance",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 1,
+    "score": 0.43
+  },
+  {
+    "text": "A.M. Woodbury",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 2,
+    "score": 0.43
+  },
+  {
+    "text": "Copyright \u00a9 2026 by A.M. Woodbury",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 3,
+    "score": 0.7
+  },
+  {
+    "text": "First Edition",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 6,
+    "score": 0.78
+  },
+  {
+    "text": "Layton, Utah",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 7,
+    "score": 0.43
+  },
+  {
+    "text": "Published by Stillight Books",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 8,
+    "score": 0.43
+  },
+  {
+    "text": "Website & QR Code:",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 9,
+    "score": 0.43
+  },
+  {
+    "text": "Exclusive FREE novella featuring a main character from the \u2018A Fractured Balance\u2019 series.",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 10,
+    "score": 0.45
+  },
+  {
+    "text": "For Alex",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 11,
+    "score": 0.43
+  },
+  {
+    "text": "Prologue",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 12,
+    "score": 0.78
+  },
+  {
+    "text": "Chapter 1",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 186,
+    "score": 0.7
+  },
+  {
+    "text": "Nineteen-Hundred Years Later",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 187,
+    "score": 0.43
+  },
+  {
+    "text": "-Lay Delegate Jordone",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 245,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 2",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 298,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 3",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 372,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 4",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 447,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 5",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 505,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 6",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 584,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 7",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 778,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 8",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 859,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 9",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 964,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 10",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1055,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 11",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1082,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 13",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1307,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 14",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1361,
+    "score": 0.7
+  },
+  {
+    "text": "\u201cAlyse. Alyse. Alyse.\u201d",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1524,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 15",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1544,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 16",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1734,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 17",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1773,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 18",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1879,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 19",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1980,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 20",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2099,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 21",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2230,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 22",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2335,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 23",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2520,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 24",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2726,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 25",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2866,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 26",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2954,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 27",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3002,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 28",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3139,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 29",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3198,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 30",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3252,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 32",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3394,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 33",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3428,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 34",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3479,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 35",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3498,
+    "score": 0.7
+  },
+  {
+    "text": "Chapter 36",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3625,
+    "score": 0.7
+  },
+  {
+    "text": "Epilogue",
+    "level": "H1",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3665,
+    "score": 0.78
+  },
+  {
+    "text": "The End of Book Two",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3683,
+    "score": 0.43
+  },
+  {
+    "text": "Stillight Books Website",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3686,
+    "score": 0.78
+  },
+  {
+    "text": "The Celestial Concord",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3689,
+    "score": 0.43
+  },
+  {
+    "text": "The Celestial Concord",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3690,
+    "score": 0.98
+  },
+  {
+    "text": "1. Aldren the Wise (Human male \u2013 Leader of the Concord)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3691,
+    "score": 0.45
+  },
+  {
+    "text": "Domain: Wisdom, Memory, Leadership",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3692,
+    "score": 0.63
+  },
+  {
+    "text": "2. Vyrae the Twilight Queen (Human female \u2013 Governs transition and change)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3694,
+    "score": 0.45
+  },
+  {
+    "text": "Domain: Change, Dusk, Duality",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3695,
+    "score": 0.63
+  },
+  {
+    "text": "3. Naehorn the Unyielding (Human male \u2013 Master of justice and war)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3697,
+    "score": 0.45
+  },
+  {
+    "text": "Domain: Justice, Resolve, War",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3698,
+    "score": 0.63
+  },
+  {
+    "text": "4. Lysara the Luminous (Sylphar female \u2013 Keeper of knowledge and healing)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3700,
+    "score": 0.45
+  },
+  {
+    "text": "Domain: Knowledge, Healing, Light",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3701,
+    "score": 0.63
+  },
+  {
+    "text": "5. Zephyr the Swift (Sylphar female \u2013 Guardian of nature and secrets)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3703,
+    "score": 0.45
+  },
+  {
+    "text": "Domain: Nature, Secrets, Wind",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3704,
+    "score": 0.63
+  },
+  {
+    "text": "6. Celarion the Wanderer (Human male \u2013 Keeper of balance through chaos)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3706,
+    "score": 0.45
+  },
+  {
+    "text": "Domain: Chaos, Balance, Motion",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3707,
+    "score": 0.63
+  },
+  {
+    "text": "Shared Traits of the Concord",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3709,
+    "score": 0.63
+  },
+  {
+    "text": "The Gods-blessed of the Grand Shrines",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3712,
+    "score": 0.98
+  },
+  {
+    "text": "1. Shrine of Aldren the Wise",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3713,
+    "score": 0.55
+  },
+  {
+    "text": "Domain: Memory, Wisdom, Leadership Blessing: Mindvault",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3714,
+    "score": 0.63
+  },
+  {
+    "text": "Location: Currently unknown.",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3718,
+    "score": 0.48
+  },
+  {
+    "text": "2. Shrine of Vyrae the Twilight Queen",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3719,
+    "score": 0.55
+  },
+  {
+    "text": "Domain: Transition, Change, Duality Blessing: Veilborne",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3720,
+    "score": 0.63
+  },
+  {
+    "text": "3. Shrine of Naehorn the Unyielding",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3725,
+    "score": 0.55
+  },
+  {
+    "text": "Domain: Justice, Resolve, War Blessing: Oathbound",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3726,
+    "score": 0.63
+  },
+  {
+    "text": "4. Shrine of Lysara the Luminous",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3731,
+    "score": 0.55
+  },
+  {
+    "text": "Domain: Healing, Knowledge, Light Blessing: Soulweaver",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3732,
+    "score": 0.63
+  },
+  {
+    "text": "5. Shrine of Zephyr the Swift",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3737,
+    "score": 0.55
+  },
+  {
+    "text": "Domain: Nature, Secrets, Wind Blessing: Whispershade",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3738,
+    "score": 0.63
+  },
+  {
+    "text": "6. Shrine of Celarion the Wanderer",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3743,
+    "score": 0.55
+  },
+  {
+    "text": "Domain: Chaos, Balance, Motion Blessing: Fluxborn",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3744,
+    "score": 0.63
+  },
+  {
+    "text": "Location: Redan Pass, deep within the mountain",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3748,
+    "score": 0.55
+  },
+  {
+    "text": "Shared Traits of the Gods-Blessed",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3749,
+    "score": 0.63
+  },
+  {
+    "text": "PRONUNCIATION GUIDE - A SHADOW WATCHING",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3754,
+    "score": 0.98
+  },
+  {
+    "text": "A Fractured Balance, Book Two",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3755,
+    "score": 0.98
+  },
+  {
+    "text": "MAIN CHARACTERS",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3756,
+    "score": 0.98
+  },
+  {
+    "text": "Theron / Celarion - THAIR-on / kell-AIR-ee-on",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3757,
+    "score": 0.55
+  },
+  {
+    "text": "Hylie Caenon - HY-lee KAY-non",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3760,
+    "score": 0.63
+  },
+  {
+    "text": "Caenon: KAY-nin",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3762,
+    "score": 0.43
+  },
+  {
+    "text": "Annea Caenon - uh-NAY-uh KAY-nin",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3763,
+    "score": 0.63
+  },
+  {
+    "text": "Nyra Draeven - NYE-ruh DRAY-ven",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3765,
+    "score": 0.63
+  },
+  {
+    "text": "Draeven: DRAY-ven",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3767,
+    "score": 0.43
+  },
+  {
+    "text": "Rook - ROOK (rhymes with \"book\")",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3768,
+    "score": 0.55
+  },
+  {
+    "text": "Caulin - KAW-lin",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3769,
+    "score": 0.63
+  },
+  {
+    "text": "Jarmo / Jamayre - JAR-moh / jah-MARE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3770,
+    "score": 0.55
+  },
+  {
+    "text": "Jarmo: JAR-moh",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3771,
+    "score": 0.43
+  },
+  {
+    "text": "Jarkeb - JAR-keb",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3773,
+    "score": 0.63
+  },
+  {
+    "text": "Ivaryn - eye-VAIR-in",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3774,
+    "score": 0.55
+  },
+  {
+    "text": "Jodara - joh-DARR-uh",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3776,
+    "score": 0.55
+  },
+  {
+    "text": "Skot - SKOT (rhymes with \"cot\")",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3777,
+    "score": 0.55
+  },
+  {
+    "text": "Rian - RYE-in (like \"Ryan\")",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3778,
+    "score": 0.55
+  },
+  {
+    "text": "Hentil - HEN-til (rhymes with \"pencil\")",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3779,
+    "score": 0.55
+  },
+  {
+    "text": "Nath - NATH (rhymes with \"math\")",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3780,
+    "score": 0.55
+  },
+  {
+    "text": "THE GODS (CELESTIAL CONCORD)",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3781,
+    "score": 0.98
+  },
+  {
+    "text": "Aldren - ALL-dren",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3782,
+    "score": 0.63
+  },
+  {
+    "text": "Alyse - uh-LEESE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3784,
+    "score": 0.55
+  },
+  {
+    "text": "Naehorn - NAY-horn",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3786,
+    "score": 0.63
+  },
+  {
+    "text": "Vyrae - VYE-ray",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3788,
+    "score": 0.63
+  },
+  {
+    "text": "Lysara - lye-SARR-uh",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3790,
+    "score": 0.55
+  },
+  {
+    "text": "Zephyr - ZEFF-er",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3792,
+    "score": 0.63
+  },
+  {
+    "text": "PLACES",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3793,
+    "score": 0.98
+  },
+  {
+    "text": "Luminarch City - LOO-min-ark",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3794,
+    "score": 0.63
+  },
+  {
+    "text": "Auralith - OR-uh-lith",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3796,
+    "score": 0.63
+  },
+  {
+    "text": "Farostane - FAIR-oh-stane",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3798,
+    "score": 0.63
+  },
+  {
+    "text": "Greenhill - GREEN-hill",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3800,
+    "score": 0.63
+  },
+  {
+    "text": "Haelmont - HALE-mont",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3802,
+    "score": 0.63
+  },
+  {
+    "text": "Montave - mon-TAHV",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3804,
+    "score": 0.55
+  },
+  {
+    "text": "Brackfen - BRAK-fen",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3806,
+    "score": 0.63
+  },
+  {
+    "text": "Duskweld - DUSK-weld",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3807,
+    "score": 0.63
+  },
+  {
+    "text": "Starveln Glen - STAR-veln glen",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3808,
+    "score": 0.63
+  },
+  {
+    "text": "Lake Vylmerith - vill-MARE-ith",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3810,
+    "score": 0.55
+  },
+  {
+    "text": "Redan Pass - reh-DAHN pass",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3812,
+    "score": 0.55
+  },
+  {
+    "text": "CREATURES & ENTITIES",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3814,
+    "score": 0.98
+  },
+  {
+    "text": "Veydran - VAY-drinn",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3815,
+    "score": 0.63
+  },
+  {
+    "text": "Haethan - HAY-thin",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3817,
+    "score": 0.63
+  },
+  {
+    "text": "Elyvari - ell-ih-VARR-ee",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3819,
+    "score": 0.55
+  },
+  {
+    "text": "Sylphar - SILL-far",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3821,
+    "score": 0.63
+  },
+  {
+    "text": "MAGICAL/WORLD TERMS",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3823,
+    "score": 0.98
+  },
+  {
+    "text": "Stillight - STILL-light",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3824,
+    "score": 0.63
+  },
+  {
+    "text": "Influence - IN-floo-ence",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3826,
+    "score": 0.63
+  },
+  {
+    "text": "Hallowmeet - HAL-oh-meet",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3828,
+    "score": 0.63
+  },
+  {
+    "text": "Grand Shrines - grand SHRINES",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3830,
+    "score": 0.63
+  },
+  {
+    "text": "Ley lines - LAY lines",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3832,
+    "score": 0.55
+  },
+  {
+    "text": "SECONDARY CHARACTERS",
+    "level": "H2",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3834,
+    "score": 0.98
+  },
+  {
+    "text": "Elias Trimane - ee-LYE-us trih-MANE",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3835,
+    "score": 0.55
+  },
+  {
+    "text": "Sara Blackwood - SAIR-uh BLACK-wood",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3838,
+    "score": 0.63
+  },
+  {
+    "text": "Colter - COAL-ter",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3840,
+    "score": 0.63
+  },
+  {
+    "text": "COAL-ter",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3841,
+    "score": 0.43
+  },
+  {
+    "text": "Ruskell - RUSS-kell",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3842,
+    "score": 0.63
+  },
+  {
+    "text": "Zek - ZEK (rhymes with \"deck\")",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3843,
+    "score": 0.55
+  },
+  {
+    "text": "DIFFICULT WORDS THAT APPEAR FREQUENTLY",
+    "level": "H2",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3844,
+    "score": 0.98
+  },
+  {
+    "text": "Concord - KON-kord",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3845,
+    "score": 0.63
+  },
+  {
+    "text": "Dominion - doh-MINN-ee-on",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3847,
+    "score": 0.55
+  },
+  {
+    "text": "Synod - SIN-od",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3849,
+    "score": 0.63
+  },
+  {
+    "text": "Archivist - AR-kih-vist",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3851,
+    "score": 0.63
+  },
+  {
+    "text": "Gods-blessed - gods-BLESSD",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3853,
+    "score": 0.55
+  },
+  {
+    "text": "PRONUNCIATION TIPS",
+    "level": "H2",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3855,
+    "score": 0.98
+  },
+  {
+    "text": "Common patterns in this world:",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3856,
+    "score": 0.55
+  },
+  {
+    "text": "Acknowledgements",
+    "level": "H1",
+    "role": "back_matter",
+    "page": 0,
+    "order": 3861,
+    "score": 0.98
+  }
+]

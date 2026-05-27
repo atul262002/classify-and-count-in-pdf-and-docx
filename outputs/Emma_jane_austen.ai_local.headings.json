@@ -1,0 +1,546 @@
+[
+  {
+    "text": "EMMA",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 1,
+    "order": 0,
+    "score": 0.98
+  },
+  {
+    "text": "JANE AUSTEN",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 1,
+    "order": 2,
+    "score": 0.98
+  },
+  {
+    "text": "E bd",
+    "level": "H2",
+    "role": "front_matter",
+    "page": 1,
+    "order": 4,
+    "score": 0.7
+  },
+  {
+    "text": "E-BooksDirectory.com",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 1,
+    "order": 5,
+    "score": 0.78
+  },
+  {
+    "text": "VOLUME I",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 2,
+    "order": 6,
+    "score": 0.9633
+  },
+  {
+    "text": "CHAPTER I",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 2,
+    "order": 7,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER II",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 10,
+    "order": 61,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER III",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 14,
+    "order": 79,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER IV",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 19,
+    "order": 98,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER V",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 27,
+    "order": 150,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VI",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 32,
+    "order": 186,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 39,
+    "order": 236,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VIII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 45,
+    "order": 287,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER IX",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 56,
+    "order": 352,
+    "score": 0.63
+  },
+  {
+    "text": "To Miss\u2014",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 58,
+    "order": 370,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER X",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 69,
+    "order": 469,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XI",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 76,
+    "order": 513,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 81,
+    "order": 547,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XIII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 89,
+    "order": 615,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XIV",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 97,
+    "order": 666,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XV",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 103,
+    "order": 698,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVI",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 111,
+    "order": 744,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 115,
+    "order": 767,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVIII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 118,
+    "order": 785,
+    "score": 0.63
+  },
+  {
+    "text": "VOLUME II",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 125,
+    "order": 824,
+    "score": 0.9633
+  },
+  {
+    "text": "CHAPTER I",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 125,
+    "order": 825,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER II",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 132,
+    "order": 865,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER III",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 137,
+    "order": 887,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER IV",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 147,
+    "order": 952,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER V",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 151,
+    "order": 969,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VI",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 159,
+    "order": 1025,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 167,
+    "order": 1073,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VIII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 172,
+    "order": 1099,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER IX",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 188,
+    "order": 1210,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER X",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 196,
+    "order": 1269,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XI",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 202,
+    "order": 1325,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 211,
+    "order": 1392,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XIII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 217,
+    "order": 1437,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XIV",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 221,
+    "order": 1456,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XV",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 231,
+    "order": 1522,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVI",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 238,
+    "order": 1571,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 246,
+    "order": 1634,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVIII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 252,
+    "order": 1671,
+    "score": 0.63
+  },
+  {
+    "text": "E bd",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 259,
+    "order": 1726,
+    "score": 0.7
+  },
+  {
+    "text": "E-BooksDirectory.com",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 259,
+    "order": 1727,
+    "score": 0.78
+  },
+  {
+    "text": "VOLUME III",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 260,
+    "order": 1728,
+    "score": 0.9633
+  },
+  {
+    "text": "CHAPTER I",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 260,
+    "order": 1729,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER II",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 263,
+    "order": 1745,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER III",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 274,
+    "order": 1812,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER IV",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 278,
+    "order": 1827,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER V",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 283,
+    "order": 1869,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VI",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 290,
+    "order": 1913,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 303,
+    "order": 1999,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER VIII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 312,
+    "order": 2068,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER IX",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 319,
+    "order": 2106,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER X",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 324,
+    "order": 2131,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XI",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 333,
+    "order": 2204,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 343,
+    "order": 2262,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XIII",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 350,
+    "order": 2290,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XIV",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 358,
+    "order": 2338,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XV",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 366,
+    "order": 2356,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVI",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 372,
+    "order": 2399,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVII",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 381,
+    "order": 2464,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XVIII",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 388,
+    "order": 2507,
+    "score": 0.63
+  },
+  {
+    "text": "CHAPTER XIX",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 398,
+    "order": 2592,
+    "score": 0.63
+  },
+  {
+    "text": "FINIS",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 401,
+    "order": 2607,
+    "score": 0.43
+  },
+  {
+    "text": "E bd",
+    "level": "H2",
+    "role": "back_matter",
+    "page": 401,
+    "order": 2609,
+    "score": 0.7
+  },
+  {
+    "text": "E-BooksDirectory.com",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 401,
+    "order": 2610,
+    "score": 0.78
+  }
+]

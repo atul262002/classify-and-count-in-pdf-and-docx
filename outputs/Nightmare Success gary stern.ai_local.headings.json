@@ -1,0 +1,4610 @@
+[
+  {
+    "text": "THE NIGHTMARE",
+    "level": "H2",
+    "role": "front_matter",
+    "page": 1,
+    "order": 0,
+    "score": 0.78
+  },
+  {
+    "text": "OF SUCCESS",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 1,
+    "order": 1,
+    "score": 0.78
+  },
+  {
+    "text": "and What Died to Get You There",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 1,
+    "order": 2,
+    "score": 0.5967
+  },
+  {
+    "text": "Gary E. Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 1,
+    "order": 3,
+    "score": 0.78
+  },
+  {
+    "text": "Cover design: Gary E. Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 2,
+    "order": 6,
+    "score": 0.43
+  },
+  {
+    "text": "Interior design: Gary E. Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 2,
+    "order": 7,
+    "score": 0.43
+  },
+  {
+    "text": "First Edition",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 2,
+    "order": 9,
+    "score": 0.43
+  },
+  {
+    "text": "Contents",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 3,
+    "order": 12,
+    "score": 0.98
+  },
+  {
+    "text": "Chapter 12: The Confrontation That Never Was\b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd48",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 3,
+    "order": 25,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 4,
+    "order": 34,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 29: What Legal Warfare Looks Like\b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd112",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 4,
+    "order": 44,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 32: The Employability Question\b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd134",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 4,
+    "order": 47,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 41: Unaddressed Collateral Damage\b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd181",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 4,
+    "order": 56,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 47: The Manual They Forgot to Print\b\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd\ufffd220",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 5,
+    "order": 64,
+    "score": 0.43
+  },
+  {
+    "text": "Prologue",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 6,
+    "order": 67,
+    "score": 0.98
+  },
+  {
+    "text": "THE AMERICAN SENTENCE",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 6,
+    "order": 68,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 8,
+    "order": 80,
+    "score": 0.43
+  },
+  {
+    "text": "A Peek at the Epilogue",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 8,
+    "order": 83,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 1",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 9,
+    "order": 86,
+    "score": 0.9
+  },
+  {
+    "text": "FORTRESS UNDER SIEGE",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 9,
+    "order": 87,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 10,
+    "order": 93,
+    "score": 0.43
+  },
+  {
+    "text": "Fortress Under Siege",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 11,
+    "order": 104,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 2",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 12,
+    "order": 109,
+    "score": 0.7
+  },
+  {
+    "text": "A BREACH",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 12,
+    "order": 110,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 13,
+    "order": 115,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 3",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 14,
+    "order": 125,
+    "score": 0.7
+  },
+  {
+    "text": "HOW TO BE RICH AND YET",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 14,
+    "order": 126,
+    "score": 0.98
+  },
+  {
+    "text": "STILL BE POOR",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 14,
+    "order": 127,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 15,
+    "order": 132,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 17,
+    "order": 146,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 4",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 19,
+    "order": 160,
+    "score": 0.7
+  },
+  {
+    "text": "THE HAMSTER WHEEL",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 19,
+    "order": 161,
+    "score": 0.98
+  },
+  {
+    "text": "The Rhythm of Debt:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 19,
+    "order": 162,
+    "score": 0.63
+  },
+  {
+    "text": "The Hamster Wheel",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 20,
+    "order": 166,
+    "score": 0.43
+  },
+  {
+    "text": "Morning on the Wheel:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 20,
+    "order": 167,
+    "score": 0.55
+  },
+  {
+    "text": "The Office Fortress:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 20,
+    "order": 172,
+    "score": 0.63
+  },
+  {
+    "text": "The Ledger at Home:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 20,
+    "order": 175,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 21,
+    "order": 178,
+    "score": 0.43
+  },
+  {
+    "text": "The Body Betrays:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 21,
+    "order": 182,
+    "score": 0.63
+  },
+  {
+    "text": "Meredith Edits:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 21,
+    "order": 185,
+    "score": 0.63
+  },
+  {
+    "text": "The Hamster Wheel",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 22,
+    "order": 188,
+    "score": 0.43
+  },
+  {
+    "text": "The Children\u2019s Game:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 22,
+    "order": 190,
+    "score": 0.63
+  },
+  {
+    "text": "The Absurdities:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 22,
+    "order": 194,
+    "score": 0.63
+  },
+  {
+    "text": "Night on the Wheel:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 22,
+    "order": 197,
+    "score": 0.55
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 23,
+    "order": 200,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 5",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 24,
+    "order": 203,
+    "score": 0.7
+  },
+  {
+    "text": "THE CRACKS APPEAR",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 24,
+    "order": 204,
+    "score": 0.98
+  },
+  {
+    "text": "The Habit of Judging:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 24,
+    "order": 205,
+    "score": 0.63
+  },
+  {
+    "text": "Meredith\u2019s Theater:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 24,
+    "order": 208,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 25,
+    "order": 211,
+    "score": 0.43
+  },
+  {
+    "text": "The Car in the Snow:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 25,
+    "order": 215,
+    "score": 0.63
+  },
+  {
+    "text": "The Allergic Reaction:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 25,
+    "order": 219,
+    "score": 0.63
+  },
+  {
+    "text": "The Cracks Appear",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 26,
+    "order": 222,
+    "score": 0.43
+  },
+  {
+    "text": "The Threat:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 26,
+    "order": 226,
+    "score": 0.63
+  },
+  {
+    "text": "Erosion:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 26,
+    "order": 229,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 27,
+    "order": 232,
+    "score": 0.43
+  },
+  {
+    "text": "Reflection:",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 27,
+    "order": 233,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 6",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 28,
+    "order": 239,
+    "score": 0.7
+  },
+  {
+    "text": "PAUL\u2019S LEDGER",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 28,
+    "order": 240,
+    "score": 0.98
+  },
+  {
+    "text": "Different Ledgers:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 28,
+    "order": 241,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 29,
+    "order": 246,
+    "score": 0.43
+  },
+  {
+    "text": "The Roots of Enough:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 29,
+    "order": 248,
+    "score": 0.63
+  },
+  {
+    "text": "Journeys That Stuck:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 29,
+    "order": 252,
+    "score": 0.63
+  },
+  {
+    "text": "Two Kinds of Strength:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 29,
+    "order": 254,
+    "score": 0.63
+  },
+  {
+    "text": "Paul\u2019s Ledger",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 30,
+    "order": 257,
+    "score": 0.43
+  },
+  {
+    "text": "The Hole in James\u2019s Ledger:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 30,
+    "order": 261,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 31,
+    "order": 266,
+    "score": 0.43
+  },
+  {
+    "text": "The Reckoning:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 31,
+    "order": 268,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 7",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 32,
+    "order": 272,
+    "score": 0.7
+  },
+  {
+    "text": "THE MIRROR OF ENOUGH",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 32,
+    "order": 273,
+    "score": 0.98
+  },
+  {
+    "text": "A Picture Worth More Than a Bonus:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 32,
+    "order": 274,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 33,
+    "order": 280,
+    "score": 0.43
+  },
+  {
+    "text": "The Silent Audit:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 33,
+    "order": 281,
+    "score": 0.63
+  },
+  {
+    "text": "Flashback: The Vacation That Never Was:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 33,
+    "order": 285,
+    "score": 0.63
+  },
+  {
+    "text": "The Mirror of Enough",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 34,
+    "order": 289,
+    "score": 0.43
+  },
+  {
+    "text": "The Shadow of Paul:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 34,
+    "order": 290,
+    "score": 0.63
+  },
+  {
+    "text": "The Phone Call:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 34,
+    "order": 293,
+    "score": 0.63
+  },
+  {
+    "text": "The Mirror Cracks:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 34,
+    "order": 297,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 35,
+    "order": 301,
+    "score": 0.43
+  },
+  {
+    "text": "The Final Audit:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 35,
+    "order": 303,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 8",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 36,
+    "order": 308,
+    "score": 0.7
+  },
+  {
+    "text": "THE OPENING BID",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 36,
+    "order": 309,
+    "score": 0.98
+  },
+  {
+    "text": "The Bicycle Club:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 36,
+    "order": 310,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 37,
+    "order": 315,
+    "score": 0.43
+  },
+  {
+    "text": "The Jersey Diner:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 37,
+    "order": 320,
+    "score": 0.63
+  },
+  {
+    "text": "The Opening Bid",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 38,
+    "order": 326,
+    "score": 0.43
+  },
+  {
+    "text": "Meeting the Family:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 38,
+    "order": 327,
+    "score": 0.63
+  },
+  {
+    "text": "The Ring:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 38,
+    "order": 333,
+    "score": 0.63
+  },
+  {
+    "text": "Negotiations in Disguise:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 38,
+    "order": 335,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 39,
+    "order": 338,
+    "score": 0.43
+  },
+  {
+    "text": "Blindness:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 39,
+    "order": 343,
+    "score": 0.63
+  },
+  {
+    "text": "The Auction Revealed:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 39,
+    "order": 346,
+    "score": 0.63
+  },
+  {
+    "text": "The Opening Bid",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 40,
+    "order": 349,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 9",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 41,
+    "order": 352,
+    "score": 0.7
+  },
+  {
+    "text": "NIGHTMARE DAY",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 41,
+    "order": 353,
+    "score": 0.98
+  },
+  {
+    "text": "The First of the Month:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 41,
+    "order": 354,
+    "score": 0.63
+  },
+  {
+    "text": "Nightmare Day",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 42,
+    "order": 358,
+    "score": 0.43
+  },
+  {
+    "text": "The Body Betrays:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 42,
+    "order": 365,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 43,
+    "order": 368,
+    "score": 0.43
+  },
+  {
+    "text": "The Cross-Examination:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 43,
+    "order": 369,
+    "score": 0.63
+  },
+  {
+    "text": "The Collapse:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 43,
+    "order": 375,
+    "score": 0.63
+  },
+  {
+    "text": "Nightmare Day",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 44,
+    "order": 379,
+    "score": 0.43
+  },
+  {
+    "text": "The Doctor\u2019s Office:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 44,
+    "order": 381,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 45,
+    "order": 388,
+    "score": 0.43
+  },
+  {
+    "text": "The Realization:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 45,
+    "order": 389,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 10",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 46,
+    "order": 394,
+    "score": 0.7
+  },
+  {
+    "text": "LOSING THE ABILITY TO WONDER",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 46,
+    "order": 395,
+    "score": 0.98
+  },
+  {
+    "text": "The Balcony Experiment:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 46,
+    "order": 396,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 47,
+    "order": 400,
+    "score": 0.43
+  },
+  {
+    "text": "Childhood Echoes:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 47,
+    "order": 403,
+    "score": 0.63
+  },
+  {
+    "text": "The Contrast:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 47,
+    "order": 406,
+    "score": 0.63
+  },
+  {
+    "text": "Losing the Ability to Wonder",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 48,
+    "order": 409,
+    "score": 0.43
+  },
+  {
+    "text": "Central Park:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 48,
+    "order": 414,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 49,
+    "order": 418,
+    "score": 0.43
+  },
+  {
+    "text": "Meredith\u2019s World:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 49,
+    "order": 419,
+    "score": 0.63
+  },
+  {
+    "text": "The Bankruptcy of Awe:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 49,
+    "order": 425,
+    "score": 0.63
+  },
+  {
+    "text": "Losing the Ability to Wonder",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 50,
+    "order": 430,
+    "score": 0.43
+  },
+  {
+    "text": "The Reckoning:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 50,
+    "order": 432,
+    "score": 0.63
+  },
+  {
+    "text": "The Card on the Nightstand:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 50,
+    "order": 437,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 51,
+    "order": 442,
+    "score": 0.43
+  },
+  {
+    "text": "The Waiting Room:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 51,
+    "order": 444,
+    "score": 0.63
+  },
+  {
+    "text": "Enter Keller:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 51,
+    "order": 448,
+    "score": 0.63
+  },
+  {
+    "text": "Losing the Ability to Wonder",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 52,
+    "order": 453,
+    "score": 0.43
+  },
+  {
+    "text": "The Opening Silence:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 52,
+    "order": 455,
+    "score": 0.63
+  },
+  {
+    "text": "The Ledger of Pain:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 52,
+    "order": 460,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 53,
+    "order": 465,
+    "score": 0.43
+  },
+  {
+    "text": "The Father\u2019s Shadow:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 53,
+    "order": 466,
+    "score": 0.63
+  },
+  {
+    "text": "The First Crack:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 53,
+    "order": 472,
+    "score": 0.63
+  },
+  {
+    "text": "The Homework:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 53,
+    "order": 476,
+    "score": 0.63
+  },
+  {
+    "text": "Losing the Ability to Wonder",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 54,
+    "order": 479,
+    "score": 0.43
+  },
+  {
+    "text": "The Walk Home:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 54,
+    "order": 483,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 11",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 55,
+    "order": 486,
+    "score": 0.7
+  },
+  {
+    "text": "THE SECOND SESSION",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 55,
+    "order": 487,
+    "score": 0.98
+  },
+  {
+    "text": "The Card on the Nightstand:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 55,
+    "order": 488,
+    "score": 0.63
+  },
+  {
+    "text": "The Waiting Room:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 55,
+    "order": 490,
+    "score": 0.63
+  },
+  {
+    "text": "The Second Session",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 56,
+    "order": 493,
+    "score": 0.43
+  },
+  {
+    "text": "Enter Keller:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 56,
+    "order": 496,
+    "score": 0.63
+  },
+  {
+    "text": "The Opening Silence:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 56,
+    "order": 498,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 57,
+    "order": 502,
+    "score": 0.43
+  },
+  {
+    "text": "The Ledger of Pain:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 57,
+    "order": 503,
+    "score": 0.63
+  },
+  {
+    "text": "The Father\u2019s Shadow:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 57,
+    "order": 507,
+    "score": 0.63
+  },
+  {
+    "text": "The First Crack:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 57,
+    "order": 510,
+    "score": 0.63
+  },
+  {
+    "text": "The Second Session",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 58,
+    "order": 513,
+    "score": 0.43
+  },
+  {
+    "text": "The Homework:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 58,
+    "order": 516,
+    "score": 0.63
+  },
+  {
+    "text": "The Walk Home:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 58,
+    "order": 519,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 12",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 59,
+    "order": 523,
+    "score": 0.7
+  },
+  {
+    "text": "THE CONFRONTATION",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 59,
+    "order": 524,
+    "score": 0.98
+  },
+  {
+    "text": "THAT NEVER WAS",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 59,
+    "order": 525,
+    "score": 0.98
+  },
+  {
+    "text": "Rehearsals in the Mirror:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 59,
+    "order": 526,
+    "score": 0.55
+  },
+  {
+    "text": "The Confrontation That Never Was",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 60,
+    "order": 531,
+    "score": 0.43
+  },
+  {
+    "text": "Imagined Verdicts:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 60,
+    "order": 532,
+    "score": 0.63
+  },
+  {
+    "text": "Keller\u2019s Push:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 60,
+    "order": 537,
+    "score": 0.63
+  },
+  {
+    "text": "The Kitchen Island Trial:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 60,
+    "order": 541,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 61,
+    "order": 544,
+    "score": 0.43
+  },
+  {
+    "text": "Letters Never Sent:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 61,
+    "order": 548,
+    "score": 0.63
+  },
+  {
+    "text": "The Illusion of Peace:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 61,
+    "order": 551,
+    "score": 0.63
+  },
+  {
+    "text": "The Confrontation That Never Was",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 62,
+    "order": 554,
+    "score": 0.43
+  },
+  {
+    "text": "The Cost of Cowardice:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 62,
+    "order": 557,
+    "score": 0.63
+  },
+  {
+    "text": "The Confrontation That Never Was:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 62,
+    "order": 561,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 13",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 63,
+    "order": 564,
+    "score": 0.7
+  },
+  {
+    "text": "BOUNDARIES IN BLOOD",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 63,
+    "order": 565,
+    "score": 0.98
+  },
+  {
+    "text": "A Foreign Word:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 63,
+    "order": 566,
+    "score": 0.63
+  },
+  {
+    "text": "Boundaries in Blood",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 64,
+    "order": 571,
+    "score": 0.43
+  },
+  {
+    "text": "Inherited Scripts:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 64,
+    "order": 572,
+    "score": 0.63
+  },
+  {
+    "text": "The Therapy Ledger:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 64,
+    "order": 577,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 65,
+    "order": 583,
+    "score": 0.43
+  },
+  {
+    "text": "First Attempt:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 65,
+    "order": 584,
+    "score": 0.63
+  },
+  {
+    "text": "The Blood Price:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 65,
+    "order": 590,
+    "score": 0.63
+  },
+  {
+    "text": "Boundaries in Blood",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 66,
+    "order": 594,
+    "score": 0.43
+  },
+  {
+    "text": "The second attempt\u2013a $10,000 table at a gala fundraiser:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 66,
+    "order": 595,
+    "score": 0.45
+  },
+  {
+    "text": "Lessons in Blood:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 66,
+    "order": 602,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 67,
+    "order": 607,
+    "score": 0.43
+  },
+  {
+    "text": "The Reckoning:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 67,
+    "order": 608,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 14",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 68,
+    "order": 612,
+    "score": 0.7
+  },
+  {
+    "text": "THE FINAL LEDGER",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 68,
+    "order": 613,
+    "score": 0.98
+  },
+  {
+    "text": "Numbers as First Language:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 68,
+    "order": 614,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 69,
+    "order": 618,
+    "score": 0.43
+  },
+  {
+    "text": "The Ledger of Life:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 69,
+    "order": 619,
+    "score": 0.63
+  },
+  {
+    "text": "The Household Deficit:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 69,
+    "order": 623,
+    "score": 0.63
+  },
+  {
+    "text": "The Ritual at Midnight:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 69,
+    "order": 626,
+    "score": 0.63
+  },
+  {
+    "text": "The Final Ledger",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 70,
+    "order": 629,
+    "score": 0.43
+  },
+  {
+    "text": "The Drawer of Ledgers:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 70,
+    "order": 633,
+    "score": 0.63
+  },
+  {
+    "text": "The page was simple, brutal:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 70,
+    "order": 636,
+    "score": 0.55
+  },
+  {
+    "text": "Assets:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 70,
+    "order": 637,
+    "score": 0.63
+  },
+  {
+    "text": "Liabilities:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 70,
+    "order": 639,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 71,
+    "order": 642,
+    "score": 0.43
+  },
+  {
+    "text": "The Word That Haunted Him:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 71,
+    "order": 644,
+    "score": 0.63
+  },
+  {
+    "text": "The Reckoning:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 71,
+    "order": 651,
+    "score": 0.63
+  },
+  {
+    "text": "The Final Ledger",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 72,
+    "order": 654,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 15",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 73,
+    "order": 659,
+    "score": 0.7
+  },
+  {
+    "text": "THE NEXT SESSION",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 73,
+    "order": 660,
+    "score": 0.98
+  },
+  {
+    "text": "The Next Session",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 74,
+    "order": 665,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 75,
+    "order": 677,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 16",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 76,
+    "order": 682,
+    "score": 0.7
+  },
+  {
+    "text": "PRESSURE WITHOUT WARNING",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 76,
+    "order": 683,
+    "score": 0.98
+  },
+  {
+    "text": "The Week After Therapy:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 76,
+    "order": 684,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 77,
+    "order": 692,
+    "score": 0.43
+  },
+  {
+    "text": "A Call From Home:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 77,
+    "order": 696,
+    "score": 0.63
+  },
+  {
+    "text": "The Pulse Returns:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 77,
+    "order": 702,
+    "score": 0.63
+  },
+  {
+    "text": "Pressure Without Warning",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 78,
+    "order": 706,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 17",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 79,
+    "order": 709,
+    "score": 0.7
+  },
+  {
+    "text": "THE SHATTERING POINT",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 79,
+    "order": 710,
+    "score": 0.98
+  },
+  {
+    "text": "Warnings Ignored:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 79,
+    "order": 711,
+    "score": 0.63
+  },
+  {
+    "text": "The Collapse:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 79,
+    "order": 713,
+    "score": 0.63
+  },
+  {
+    "text": "The Shattering Point",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 80,
+    "order": 716,
+    "score": 0.43
+  },
+  {
+    "text": "The Hospital:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 80,
+    "order": 721,
+    "score": 0.63
+  },
+  {
+    "text": "Reflection:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 80,
+    "order": 727,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 81,
+    "order": 730,
+    "score": 0.43
+  },
+  {
+    "text": "Recovery:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 81,
+    "order": 735,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 18",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 82,
+    "order": 741,
+    "score": 0.7
+  },
+  {
+    "text": "THE AFTERMATH LEDGER",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 82,
+    "order": 742,
+    "score": 0.98
+  },
+  {
+    "text": "The Morning After:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 82,
+    "order": 743,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 83,
+    "order": 748,
+    "score": 0.43
+  },
+  {
+    "text": "Aftermath.",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 83,
+    "order": 751,
+    "score": 0.48
+  },
+  {
+    "text": "Credits:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 83,
+    "order": 753,
+    "score": 0.63
+  },
+  {
+    "text": "A Visit from Paul:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 83,
+    "order": 756,
+    "score": 0.63
+  },
+  {
+    "text": "The Aftermath Ledger",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 84,
+    "order": 760,
+    "score": 0.43
+  },
+  {
+    "text": "The Quiet Inventory:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 84,
+    "order": 765,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 19",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 85,
+    "order": 772,
+    "score": 0.7
+  },
+  {
+    "text": "THE BEGINNING OF ENOUGH",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 85,
+    "order": 773,
+    "score": 0.98
+  },
+  {
+    "text": "The Word That Wouldn\u2019t Leave:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 85,
+    "order": 774,
+    "score": 0.63
+  },
+  {
+    "text": "The Beginning of Enough",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 86,
+    "order": 778,
+    "score": 0.43
+  },
+  {
+    "text": "The Quiet Practice:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 86,
+    "order": 779,
+    "score": 0.63
+  },
+  {
+    "text": "Paul\u2019s Counsel Revisited:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 86,
+    "order": 783,
+    "score": 0.63
+  },
+  {
+    "text": "Learning Enough:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 86,
+    "order": 787,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 87,
+    "order": 790,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 20",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 88,
+    "order": 796,
+    "score": 0.7
+  },
+  {
+    "text": "THE COST OF ENOUGH",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 88,
+    "order": 797,
+    "score": 0.98
+  },
+  {
+    "text": "Speaking It Aloud:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 88,
+    "order": 798,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 89,
+    "order": 804,
+    "score": 0.43
+  },
+  {
+    "text": "The Aftertaste of Defiance:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 89,
+    "order": 812,
+    "score": 0.63
+  },
+  {
+    "text": "The Cost of Enough",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 90,
+    "order": 817,
+    "score": 0.43
+  },
+  {
+    "text": "The Price of Peace:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 90,
+    "order": 819,
+    "score": 0.63
+  },
+  {
+    "text": "The New Ledger:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 90,
+    "order": 823,
+    "score": 0.63
+  },
+  {
+    "text": "Credits:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 90,
+    "order": 826,
+    "score": 0.63
+  },
+  {
+    "text": "Peace.",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 90,
+    "order": 827,
+    "score": 0.48
+  },
+  {
+    "text": "Chapter 21",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 91,
+    "order": 831,
+    "score": 0.7
+  },
+  {
+    "text": "THE THERAPY LEDGER",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 91,
+    "order": 832,
+    "score": 0.98
+  },
+  {
+    "text": "A New Ledger Emerges:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 91,
+    "order": 833,
+    "score": 0.63
+  },
+  {
+    "text": "The Therapy Ledger",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 92,
+    "order": 839,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 93,
+    "order": 852,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 22",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 94,
+    "order": 857,
+    "score": 0.7
+  },
+  {
+    "text": "THE BREAKING OF SILENCE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 94,
+    "order": 858,
+    "score": 0.98
+  },
+  {
+    "text": "Silence as Survival:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 94,
+    "order": 859,
+    "score": 0.63
+  },
+  {
+    "text": "The Rehearsal Room:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 94,
+    "order": 863,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 95,
+    "order": 866,
+    "score": 0.43
+  },
+  {
+    "text": "At the Table:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 95,
+    "order": 870,
+    "score": 0.63
+  },
+  {
+    "text": "The Breaking of Silence",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 96,
+    "order": 878,
+    "score": 0.43
+  },
+  {
+    "text": "The Fallout:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 96,
+    "order": 879,
+    "score": 0.63
+  },
+  {
+    "text": "The Panic Without Collapse:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 96,
+    "order": 885,
+    "score": 0.63
+  },
+  {
+    "text": "Keller\u2019s Verdict:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 96,
+    "order": 889,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 97,
+    "order": 893,
+    "score": 0.43
+  },
+  {
+    "text": "The First Breath:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 97,
+    "order": 895,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 23",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 98,
+    "order": 901,
+    "score": 0.7
+  },
+  {
+    "text": "THE UMPTEENTH SESSION",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 98,
+    "order": 902,
+    "score": 0.98
+  },
+  {
+    "text": "Entering the Room:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 98,
+    "order": 903,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 99,
+    "order": 909,
+    "score": 0.43
+  },
+  {
+    "text": "The Ledger of Consequence:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 99,
+    "order": 910,
+    "score": 0.63
+  },
+  {
+    "text": "The Counterattack:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 99,
+    "order": 914,
+    "score": 0.63
+  },
+  {
+    "text": "The Umpteenth Session",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 100,
+    "order": 919,
+    "score": 0.43
+  },
+  {
+    "text": "The Quiet Realization:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 100,
+    "order": 921,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 24",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 101,
+    "order": 927,
+    "score": 0.7
+  },
+  {
+    "text": "THE TRIAL AT HOME",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 101,
+    "order": 928,
+    "score": 0.98
+  },
+  {
+    "text": "Service of Papers:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 101,
+    "order": 929,
+    "score": 0.63
+  },
+  {
+    "text": "The Trial at Home",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 102,
+    "order": 934,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 103,
+    "order": 942,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 25",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 104,
+    "order": 945,
+    "score": 0.7
+  },
+  {
+    "text": "NOW WHAT?",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 104,
+    "order": 946,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 105,
+    "order": 951,
+    "score": 0.43
+  },
+  {
+    "text": "Now What?",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 106,
+    "order": 959,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 26",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 107,
+    "order": 962,
+    "score": 0.7
+  },
+  {
+    "text": "THE FALL OF MEREDITH",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 107,
+    "order": 963,
+    "score": 0.98
+  },
+  {
+    "text": "The Cracks Appear:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 107,
+    "order": 964,
+    "score": 0.63
+  },
+  {
+    "text": "The Fall of Meredith",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 108,
+    "order": 970,
+    "score": 0.43
+  },
+  {
+    "text": "The Unraveling:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 108,
+    "order": 971,
+    "score": 0.63
+  },
+  {
+    "text": "An Unpleasant Chat:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 108,
+    "order": 976,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 109,
+    "order": 982,
+    "score": 0.43
+  },
+  {
+    "text": "What Remains:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 109,
+    "order": 983,
+    "score": 0.63
+  },
+  {
+    "text": "Debits:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 109,
+    "order": 988,
+    "score": 0.63
+  },
+  {
+    "text": "Credits:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 109,
+    "order": 990,
+    "score": 0.63
+  },
+  {
+    "text": "Aftermath:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 109,
+    "order": 992,
+    "score": 0.63
+  },
+  {
+    "text": "The Fall of Meredith",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 110,
+    "order": 996,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 27",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 111,
+    "order": 999,
+    "score": 0.7
+  },
+  {
+    "text": "THE MIRROR KELLER HOLDS",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 111,
+    "order": 1000,
+    "score": 0.98
+  },
+  {
+    "text": "The Return:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 111,
+    "order": 1001,
+    "score": 0.63
+  },
+  {
+    "text": "The Mirror Keller Holds",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 112,
+    "order": 1008,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 113,
+    "order": 1018,
+    "score": 0.43
+  },
+  {
+    "text": "The Mirror Keller Holds",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 114,
+    "order": 1028,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 115,
+    "order": 1039,
+    "score": 0.43
+  },
+  {
+    "text": "The Mirror Keller Holds",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 116,
+    "order": 1048,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 117,
+    "order": 1058,
+    "score": 0.43
+  },
+  {
+    "text": "The Mirror Keller Holds",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 118,
+    "order": 1068,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 28",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 119,
+    "order": 1077,
+    "score": 0.7
+  },
+  {
+    "text": "THE TUITION GAMBIT",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 119,
+    "order": 1078,
+    "score": 0.98
+  },
+  {
+    "text": "The Opening Move:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 119,
+    "order": 1079,
+    "score": 0.63
+  },
+  {
+    "text": "The Tuition Gambit",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 120,
+    "order": 1084,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 121,
+    "order": 1092,
+    "score": 0.43
+  },
+  {
+    "text": "The Tuition Gambit",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 122,
+    "order": 1103,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 29",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 123,
+    "order": 1113,
+    "score": 0.7
+  },
+  {
+    "text": "WHAT LEGAL WARFARE LOOKS LIKE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 123,
+    "order": 1114,
+    "score": 0.98
+  },
+  {
+    "text": "Discovery as a Weapon:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 123,
+    "order": 1115,
+    "score": 0.55
+  },
+  {
+    "text": "What Legal Warfare Looks Like",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 124,
+    "order": 1121,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 125,
+    "order": 1131,
+    "score": 0.43
+  },
+  {
+    "text": "Collateral Damage:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 125,
+    "order": 1132,
+    "score": 0.63
+  },
+  {
+    "text": "The Manufactured Narrative:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 125,
+    "order": 1138,
+    "score": 0.63
+  },
+  {
+    "text": "What Legal Warfare Looks Like",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 126,
+    "order": 1142,
+    "score": 0.43
+  },
+  {
+    "text": "Counsel Fees:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 126,
+    "order": 1147,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 127,
+    "order": 1154,
+    "score": 0.43
+  },
+  {
+    "text": "The Courtroom Circus:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 127,
+    "order": 1155,
+    "score": 0.63
+  },
+  {
+    "text": "What Legal Warfare Looks Like",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 128,
+    "order": 1165,
+    "score": 0.43
+  },
+  {
+    "text": "The Lawyer\u2019s Lesson:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 128,
+    "order": 1170,
+    "score": 0.63
+  },
+  {
+    "text": "Reflection: Truth as Secret Weapon",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 128,
+    "order": 1173,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 129,
+    "order": 1176,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 30",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 130,
+    "order": 1183,
+    "score": 0.7
+  },
+  {
+    "text": "THE DIVORCE WAR",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 130,
+    "order": 1184,
+    "score": 0.98
+  },
+  {
+    "text": "Discovery as Punishment:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 130,
+    "order": 1188,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 131,
+    "order": 1191,
+    "score": 0.43
+  },
+  {
+    "text": "The Cost of Defense:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 131,
+    "order": 1200,
+    "score": 0.63
+  },
+  {
+    "text": "The Divorce War",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 132,
+    "order": 1205,
+    "score": 0.43
+  },
+  {
+    "text": "James on Trial:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 132,
+    "order": 1210,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 133,
+    "order": 1216,
+    "score": 0.43
+  },
+  {
+    "text": "Collateral Damage:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 133,
+    "order": 1218,
+    "score": 0.63
+  },
+  {
+    "text": "The Court Appearance:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 133,
+    "order": 1223,
+    "score": 0.63
+  },
+  {
+    "text": "The Divorce War",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 134,
+    "order": 1229,
+    "score": 0.43
+  },
+  {
+    "text": "The War Within:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 134,
+    "order": 1235,
+    "score": 0.63
+  },
+  {
+    "text": "He opened his notebook and wrote:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 134,
+    "order": 1238,
+    "score": 0.55
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 135,
+    "order": 1241,
+    "score": 0.43
+  },
+  {
+    "text": "The Lesson:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 135,
+    "order": 1244,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 31",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 136,
+    "order": 1249,
+    "score": 0.7
+  },
+  {
+    "text": "THE COURTROOM THEATER",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 136,
+    "order": 1250,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 137,
+    "order": 1254,
+    "score": 0.43
+  },
+  {
+    "text": "The Courtroom Theater",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 138,
+    "order": 1264,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 139,
+    "order": 1273,
+    "score": 0.43
+  },
+  {
+    "text": "The Courtroom Theater",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 140,
+    "order": 1284,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 141,
+    "order": 1296,
+    "score": 0.43
+  },
+  {
+    "text": "The Courtroom Theater",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 142,
+    "order": 1304,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 143,
+    "order": 1315,
+    "score": 0.43
+  },
+  {
+    "text": "The Courtroom Theater",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 144,
+    "order": 1324,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 32",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 145,
+    "order": 1327,
+    "score": 0.7
+  },
+  {
+    "text": "THE EMPLOYABILITY QUESTION",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 145,
+    "order": 1328,
+    "score": 0.98
+  },
+  {
+    "text": "The Employability Question",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 146,
+    "order": 1332,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 147,
+    "order": 1341,
+    "score": 0.43
+  },
+  {
+    "text": "The Employability Question",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 148,
+    "order": 1351,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 149,
+    "order": 1362,
+    "score": 0.43
+  },
+  {
+    "text": "The Employability Question",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 150,
+    "order": 1372,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 33",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 151,
+    "order": 1378,
+    "score": 0.7
+  },
+  {
+    "text": "THE CASH FLOW MIRAGE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 151,
+    "order": 1379,
+    "score": 0.98
+  },
+  {
+    "text": "The Cash Flow Mirage",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 152,
+    "order": 1384,
+    "score": 0.43
+  },
+  {
+    "text": "The Illusion of Wealth:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 152,
+    "order": 1385,
+    "score": 0.63
+  },
+  {
+    "text": "Cross-Examination:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 152,
+    "order": 1390,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 153,
+    "order": 1394,
+    "score": 0.43
+  },
+  {
+    "text": "His Accountant:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 153,
+    "order": 1401,
+    "score": 0.63
+  },
+  {
+    "text": "The Cash Flow Mirage",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 154,
+    "order": 1405,
+    "score": 0.43
+  },
+  {
+    "text": "Opposing Counsel\u2019s Attack:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 154,
+    "order": 1410,
+    "score": 0.63
+  },
+  {
+    "text": "The Judge Weighs In:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 154,
+    "order": 1416,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 155,
+    "order": 1419,
+    "score": 0.43
+  },
+  {
+    "text": "James\u2019s Thoughts:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 155,
+    "order": 1422,
+    "score": 0.63
+  },
+  {
+    "text": "The Cash Flow Mirage",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 156,
+    "order": 1429,
+    "score": 0.43
+  },
+  {
+    "text": "The Collapse of the Mirage:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 156,
+    "order": 1430,
+    "score": 0.63
+  },
+  {
+    "text": "Aftermath:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 156,
+    "order": 1436,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 34",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 157,
+    "order": 1441,
+    "score": 0.7
+  },
+  {
+    "text": "THE JUDGE\u2019S HAND",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 157,
+    "order": 1442,
+    "score": 0.98
+  },
+  {
+    "text": "The Judge\u2019s Hand",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 158,
+    "order": 1448,
+    "score": 0.43
+  },
+  {
+    "text": "The Aftermath:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 158,
+    "order": 1458,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 159,
+    "order": 1462,
+    "score": 0.43
+  },
+  {
+    "text": "The Weight of Paper:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 159,
+    "order": 1465,
+    "score": 0.63
+  },
+  {
+    "text": "The Judge\u2019s Hand",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 160,
+    "order": 1472,
+    "score": 0.43
+  },
+  {
+    "text": "The Real Verdict:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 160,
+    "order": 1474,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 35",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 161,
+    "order": 1480,
+    "score": 0.7
+  },
+  {
+    "text": "THE RECKONING",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 161,
+    "order": 1481,
+    "score": 0.98
+  },
+  {
+    "text": "The Reckoning",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 162,
+    "order": 1486,
+    "score": 0.43
+  },
+  {
+    "text": "The Mask:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 162,
+    "order": 1487,
+    "score": 0.63
+  },
+  {
+    "text": "The Mirror Test:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 162,
+    "order": 1492,
+    "score": 0.63
+  },
+  {
+    "text": "The Call:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 162,
+    "order": 1497,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 163,
+    "order": 1500,
+    "score": 0.43
+  },
+  {
+    "text": "The Cost of Pretending:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 163,
+    "order": 1505,
+    "score": 0.63
+  },
+  {
+    "text": "A Quiet Decision:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 163,
+    "order": 1509,
+    "score": 0.63
+  },
+  {
+    "text": "The Reckoning",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 164,
+    "order": 1512,
+    "score": 0.43
+  },
+  {
+    "text": "Being Real:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 164,
+    "order": 1516,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 36",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 165,
+    "order": 1522,
+    "score": 0.7
+  },
+  {
+    "text": "THE APARTMENT BARE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 165,
+    "order": 1523,
+    "score": 0.98
+  },
+  {
+    "text": "The Apartment Bare",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 166,
+    "order": 1529,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 167,
+    "order": 1541,
+    "score": 0.43
+  },
+  {
+    "text": "The Apartment Bare",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 168,
+    "order": 1550,
+    "score": 0.43
+  },
+  {
+    "text": "The New Apartment:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 168,
+    "order": 1554,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 169,
+    "order": 1561,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 37",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 170,
+    "order": 1568,
+    "score": 0.7
+  },
+  {
+    "text": "PAUL\u2019S COUNSEL",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 170,
+    "order": 1569,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 171,
+    "order": 1574,
+    "score": 0.43
+  },
+  {
+    "text": "Paul\u2019s Counsel",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 172,
+    "order": 1586,
+    "score": 0.43
+  },
+  {
+    "text": "Dinner:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 172,
+    "order": 1587,
+    "score": 0.63
+  },
+  {
+    "text": "The Deck:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 172,
+    "order": 1592,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 173,
+    "order": 1597,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 38",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 174,
+    "order": 1605,
+    "score": 0.7
+  },
+  {
+    "text": "KELLER\u2019S FINAL NOTES",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 174,
+    "order": 1606,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 175,
+    "order": 1612,
+    "score": 0.43
+  },
+  {
+    "text": "Keller\u2019s Final Notes",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 176,
+    "order": 1623,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 177,
+    "order": 1634,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 39",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 178,
+    "order": 1640,
+    "score": 0.7
+  },
+  {
+    "text": "THE LEDGER BALANCED",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 178,
+    "order": 1641,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 179,
+    "order": 1647,
+    "score": 0.43
+  },
+  {
+    "text": "The Ledger Balanced",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 180,
+    "order": 1656,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 181,
+    "order": 1666,
+    "score": 0.43
+  },
+  {
+    "text": "The Ledger Balanced",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 182,
+    "order": 1676,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 40",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 183,
+    "order": 1685,
+    "score": 0.7
+  },
+  {
+    "text": "THE SECOND DRINK",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 183,
+    "order": 1686,
+    "score": 0.98
+  },
+  {
+    "text": "A Different Math:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 183,
+    "order": 1687,
+    "score": 0.63
+  },
+  {
+    "text": "The Second Drink",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 184,
+    "order": 1692,
+    "score": 0.43
+  },
+  {
+    "text": "clear line break Cost | Worth",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 184,
+    "order": 1695,
+    "score": 0.55
+  },
+  {
+    "text": "Worth:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 184,
+    "order": 1698,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 185,
+    "order": 1701,
+    "score": 0.43
+  },
+  {
+    "text": "The Second Drink",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 186,
+    "order": 1711,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 187,
+    "order": 1724,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 41 The Control Check",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 187,
+    "order": 1728,
+    "score": 0.63
+  },
+  {
+    "text": "The Text:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 187,
+    "order": 1729,
+    "score": 0.63
+  },
+  {
+    "text": "The Neutral Ground:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 187,
+    "order": 1733,
+    "score": 0.63
+  },
+  {
+    "text": "The Second Drink",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 188,
+    "order": 1736,
+    "score": 0.43
+  },
+  {
+    "text": "The Old Grammar:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 188,
+    "order": 1740,
+    "score": 0.63
+  },
+  {
+    "text": "The First Probe:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 188,
+    "order": 1745,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 189,
+    "order": 1748,
+    "score": 0.43
+  },
+  {
+    "text": "The Second Probe:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 189,
+    "order": 1751,
+    "score": 0.63
+  },
+  {
+    "text": "The New Language:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 189,
+    "order": 1756,
+    "score": 0.63
+  },
+  {
+    "text": "The Second Drink",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 190,
+    "order": 1760,
+    "score": 0.43
+  },
+  {
+    "text": "The Tell:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 190,
+    "order": 1763,
+    "score": 0.63
+  },
+  {
+    "text": "The Bill:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 190,
+    "order": 1767,
+    "score": 0.63
+  },
+  {
+    "text": "Leaving:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 190,
+    "order": 1770,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 191,
+    "order": 1774,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 42",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 192,
+    "order": 1783,
+    "score": 0.7
+  },
+  {
+    "text": "UNADDRESSED COLLATERAL DAMAGE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 192,
+    "order": 1784,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 193,
+    "order": 1789,
+    "score": 0.43
+  },
+  {
+    "text": "The Dinner That Didn\u2019t Happen:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 193,
+    "order": 1794,
+    "score": 0.63
+  },
+  {
+    "text": "Unaddressed Collateral Damage",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 194,
+    "order": 1802,
+    "score": 0.43
+  },
+  {
+    "text": "The Face-to-Face:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 194,
+    "order": 1807,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 195,
+    "order": 1815,
+    "score": 0.43
+  },
+  {
+    "text": "The Therapy Debrief:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 195,
+    "order": 1819,
+    "score": 0.63
+  },
+  {
+    "text": "Unaddressed Collateral Damage",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 196,
+    "order": 1826,
+    "score": 0.43
+  },
+  {
+    "text": "The Flashback Ledger:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 196,
+    "order": 1828,
+    "score": 0.63
+  },
+  {
+    "text": "The Realization:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 196,
+    "order": 1832,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 197,
+    "order": 1837,
+    "score": 0.43
+  },
+  {
+    "text": "The Resolution:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 197,
+    "order": 1838,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 43",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 198,
+    "order": 1847,
+    "score": 0.7
+  },
+  {
+    "text": "SHADOWS AND LIGHT",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 198,
+    "order": 1848,
+    "score": 0.98
+  },
+  {
+    "text": "The Downgrade:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 198,
+    "order": 1853,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 199,
+    "order": 1856,
+    "score": 0.43
+  },
+  {
+    "text": "Chloe\u2019s Shadows:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 199,
+    "order": 1860,
+    "score": 0.63
+  },
+  {
+    "text": "Shadows and Light",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 200,
+    "order": 1867,
+    "score": 0.43
+  },
+  {
+    "text": "Tyler\u2019s Shadows:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 200,
+    "order": 1868,
+    "score": 0.63
+  },
+  {
+    "text": "The Blame:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 200,
+    "order": 1873,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 201,
+    "order": 1877,
+    "score": 0.43
+  },
+  {
+    "text": "The Contrast:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 201,
+    "order": 1881,
+    "score": 0.63
+  },
+  {
+    "text": "The School Visit:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 201,
+    "order": 1886,
+    "score": 0.63
+  },
+  {
+    "text": "Shadows and Light",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 202,
+    "order": 1890,
+    "score": 0.43
+  },
+  {
+    "text": "The Weight of Light:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 202,
+    "order": 1894,
+    "score": 0.63
+  },
+  {
+    "text": "A Crack in the Darkness:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 202,
+    "order": 1897,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 203,
+    "order": 1901,
+    "score": 0.43
+  },
+  {
+    "text": "The Balance of Shadows and Light:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 203,
+    "order": 1907,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 44",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 204,
+    "order": 1912,
+    "score": 0.7
+  },
+  {
+    "text": "LESSONS IN THE QUIET",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 204,
+    "order": 1913,
+    "score": 0.98
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 205,
+    "order": 1917,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 207,
+    "order": 1932,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 209,
+    "order": 1945,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 211,
+    "order": 1958,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 213,
+    "order": 1973,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 45",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 215,
+    "order": 1985,
+    "score": 0.7
+  },
+  {
+    "text": "WHAT REMAINS",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 215,
+    "order": 1986,
+    "score": 0.98
+  },
+  {
+    "text": "What the War Took:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 215,
+    "order": 1988,
+    "score": 0.63
+  },
+  {
+    "text": "What Remains",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 216,
+    "order": 1991,
+    "score": 0.43
+  },
+  {
+    "text": "What the War Left:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 216,
+    "order": 1995,
+    "score": 0.63
+  },
+  {
+    "text": "The Remains of Love:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 216,
+    "order": 1998,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 217,
+    "order": 2001,
+    "score": 0.43
+  },
+  {
+    "text": "The Remains of Self:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 217,
+    "order": 2004,
+    "score": 0.63
+  },
+  {
+    "text": "The Apartment as Monument:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 217,
+    "order": 2007,
+    "score": 0.63
+  },
+  {
+    "text": "What Remains",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 218,
+    "order": 2010,
+    "score": 0.43
+  },
+  {
+    "text": "The Remains of Faith:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 218,
+    "order": 2012,
+    "score": 0.63
+  },
+  {
+    "text": "A Visit That Cut Deep:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 218,
+    "order": 2015,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 219,
+    "order": 2020,
+    "score": 0.43
+  },
+  {
+    "text": "What Remains to Be Done:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 219,
+    "order": 2021,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 46",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 220,
+    "order": 2026,
+    "score": 0.7
+  },
+  {
+    "text": "WHAT I WISH I HAD KNOWN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 220,
+    "order": 2027,
+    "score": 0.98
+  },
+  {
+    "text": "I Wish I Had Known That Winning and Losing Are Not Opposites:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 220,
+    "order": 2029,
+    "score": 0.68
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 221,
+    "order": 2032,
+    "score": 0.43
+  },
+  {
+    "text": "I Wish I Had Known That Children Don\u2019t Care About Truth, They Care About Security:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 221,
+    "order": 2037,
+    "score": 0.68
+  },
+  {
+    "text": "I Wish I Had Known That Silence Can Be Love:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 221,
+    "order": 2041,
+    "score": 0.68
+  },
+  {
+    "text": "What I Wish I Had Known",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 222,
+    "order": 2044,
+    "score": 0.43
+  },
+  {
+    "text": "I Wish I Had Known That Status Is Sand:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 222,
+    "order": 2049,
+    "score": 0.68
+  },
+  {
+    "text": "I Wish I Had Known That \u201cPeace Re\u00ad quires Training\u201d:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 222,
+    "order": 2054,
+    "score": 0.68
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 223,
+    "order": 2057,
+    "score": 0.43
+  },
+  {
+    "text": "I Wish I Had Known That Loneliness Is Honest:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 223,
+    "order": 2061,
+    "score": 0.68
+  },
+  {
+    "text": "I Wish I Had Known That Love Is Not a Contract:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 223,
+    "order": 2065,
+    "score": 0.68
+  },
+  {
+    "text": "The Letter He Would Send:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 223,
+    "order": 2068,
+    "score": 0.63
+  },
+  {
+    "text": "What I Wish I Had Known",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 224,
+    "order": 2071,
+    "score": 0.43
+  },
+  {
+    "text": "What He Knows Now:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 224,
+    "order": 2077,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 47",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 225,
+    "order": 2082,
+    "score": 0.7
+  },
+  {
+    "text": "WRITING IT DOWN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 225,
+    "order": 2083,
+    "score": 0.98
+  },
+  {
+    "text": "It Began As A Trick:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 225,
+    "order": 2084,
+    "score": 0.63
+  },
+  {
+    "text": "Writing It Down",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 226,
+    "order": 2089,
+    "score": 0.43
+  },
+  {
+    "text": "The First Notebooks:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 226,
+    "order": 2090,
+    "score": 0.63
+  },
+  {
+    "text": "He wrote things he couldn\u2019t say to the children:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 226,
+    "order": 2094,
+    "score": 0.45
+  },
+  {
+    "text": "He wrote things he couldn\u2019t say to Meredith:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 226,
+    "order": 2096,
+    "score": 0.55
+  },
+  {
+    "text": "He wrote things he couldn\u2019t admit to Keller:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 226,
+    "order": 2098,
+    "score": 0.55
+  },
+  {
+    "text": "A Ritual Emerges:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 226,
+    "order": 2101,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 227,
+    "order": 2104,
+    "score": 0.43
+  },
+  {
+    "text": "Letters That Would Never Be Sent:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 227,
+    "order": 2108,
+    "score": 0.63
+  },
+  {
+    "text": "The Pages as Mirrors:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 227,
+    "order": 2114,
+    "score": 0.63
+  },
+  {
+    "text": "Writing It Down",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 228,
+    "order": 2117,
+    "score": 0.43
+  },
+  {
+    "text": "Fragments of the Children:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 228,
+    "order": 2121,
+    "score": 0.55
+  },
+  {
+    "text": "The Act of Naming:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 228,
+    "order": 2123,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 229,
+    "order": 2126,
+    "score": 0.43
+  },
+  {
+    "text": "A New Kind of Ledger:",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 229,
+    "order": 2129,
+    "score": 0.63
+  },
+  {
+    "text": "The Children and the Notebooks:",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 229,
+    "order": 2132,
+    "score": 0.63
+  },
+  {
+    "text": "Writing It Down",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 230,
+    "order": 2137,
+    "score": 0.43
+  },
+  {
+    "text": "What Writing Gave Back:",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 230,
+    "order": 2138,
+    "score": 0.63
+  },
+  {
+    "text": "Closing the Notebook:",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 230,
+    "order": 2141,
+    "score": 0.63
+  },
+  {
+    "text": "Chapter 48",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 231,
+    "order": 2145,
+    "score": 0.7
+  },
+  {
+    "text": "THE MANUAL THEY",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 231,
+    "order": 2146,
+    "score": 0.98
+  },
+  {
+    "text": "FORGOT TO PRINT",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 231,
+    "order": 2147,
+    "score": 0.98
+  },
+  {
+    "text": "Page One: Paper Lies",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 231,
+    "order": 2150,
+    "score": 0.63
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 232,
+    "order": 2153,
+    "score": 0.43
+  },
+  {
+    "text": "Page Two: Silence as Strategy",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 232,
+    "order": 2158,
+    "score": 0.63
+  },
+  {
+    "text": "Page Three: Love Without Receipts",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 232,
+    "order": 2162,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 233,
+    "order": 2167,
+    "score": 0.43
+  },
+  {
+    "text": "Page Four: Status Is Sand",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 233,
+    "order": 2169,
+    "score": 0.63
+  },
+  {
+    "text": "Page Five: Train for Peace",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 233,
+    "order": 2172,
+    "score": 0.63
+  },
+  {
+    "text": "Page Six: Loneliness as Teacher",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 233,
+    "order": 2176,
+    "score": 0.63
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 234,
+    "order": 2179,
+    "score": 0.43
+  },
+  {
+    "text": "Page Seven: What Remains Is Enough",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 234,
+    "order": 2184,
+    "score": 0.63
+  },
+  {
+    "text": "A Manual for the Children:",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 234,
+    "order": 2189,
+    "score": 0.63
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 235,
+    "order": 2192,
+    "score": 0.43
+  },
+  {
+    "text": "Closing the Cover:",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 235,
+    "order": 2194,
+    "score": 0.63
+  },
+  {
+    "text": "Epilogue",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 236,
+    "order": 2198,
+    "score": 0.78
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 237,
+    "order": 2204,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 238,
+    "order": 2212,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 239,
+    "order": 2221,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 240,
+    "order": 2232,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 241,
+    "order": 2243,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 242,
+    "order": 2253,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 243,
+    "order": 2266,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 244,
+    "order": 2277,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 245,
+    "order": 2288,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 246,
+    "order": 2298,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 247,
+    "order": 2309,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 248,
+    "order": 2316,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 249,
+    "order": 2318,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 250,
+    "order": 2320,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 251,
+    "order": 2322,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 252,
+    "order": 2324,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 253,
+    "order": 2326,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 254,
+    "order": 2328,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 255,
+    "order": 2330,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 256,
+    "order": 2332,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 257,
+    "order": 2334,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 258,
+    "order": 2336,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 259,
+    "order": 2338,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 260,
+    "order": 2340,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 261,
+    "order": 2342,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 262,
+    "order": 2344,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 263,
+    "order": 2346,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 264,
+    "order": 2348,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 265,
+    "order": 2350,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 266,
+    "order": 2352,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 267,
+    "order": 2354,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 268,
+    "order": 2356,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 269,
+    "order": 2358,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 270,
+    "order": 2360,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 271,
+    "order": 2362,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 272,
+    "order": 2364,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 273,
+    "order": 2366,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 274,
+    "order": 2368,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 275,
+    "order": 2370,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 276,
+    "order": 2372,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 277,
+    "order": 2374,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 278,
+    "order": 2376,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 279,
+    "order": 2378,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 280,
+    "order": 2380,
+    "score": 0.43
+  },
+  {
+    "text": "Gary Stern",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 281,
+    "order": 2382,
+    "score": 0.43
+  },
+  {
+    "text": "The Manual They Forgot to Print",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 282,
+    "order": 2384,
+    "score": 0.43
+  }
+]

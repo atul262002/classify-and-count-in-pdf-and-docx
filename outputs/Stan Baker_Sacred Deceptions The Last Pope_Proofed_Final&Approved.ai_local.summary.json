@@ -1,0 +1,16 @@
+{
+  "document": "Stan Baker_Sacred Deceptions The Last Pope_Proofed_Final&Approved.docx",
+  "pipeline": "ai_local",
+  "heading_counts": {
+    "H1": 39,
+    "H2": 4,
+    "H3": 38,
+    "H4+": 0
+  },
+  "role_counts": {
+    "front_matter": 9,
+    "main_spine": 62,
+    "back_matter": 10
+  },
+  "total_headings": 81
+}

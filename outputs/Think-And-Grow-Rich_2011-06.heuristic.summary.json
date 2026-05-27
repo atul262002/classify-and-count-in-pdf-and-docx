@@ -1,0 +1,16 @@
+{
+  "document": "Think-And-Grow-Rich_2011-06.pdf",
+  "pipeline": "heuristic",
+  "heading_counts": {
+    "H1": 1,
+    "H2": 39,
+    "H3": 305,
+    "H4+": 118
+  },
+  "role_counts": {
+    "front_matter": 80,
+    "main_spine": 332,
+    "back_matter": 51
+  },
+  "total_headings": 463
+}

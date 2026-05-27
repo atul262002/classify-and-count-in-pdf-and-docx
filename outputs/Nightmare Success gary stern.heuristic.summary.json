@@ -1,0 +1,16 @@
+{
+  "document": "Nightmare Success gary stern.pdf",
+  "pipeline": "heuristic",
+  "heading_counts": {
+    "H1": 1,
+    "H2": 1,
+    "H3": 51,
+    "H4+": 523
+  },
+  "role_counts": {
+    "front_matter": 57,
+    "main_spine": 442,
+    "back_matter": 77
+  },
+  "total_headings": 576
+}

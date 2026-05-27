@@ -1,0 +1,16 @@
+{
+  "document": "Emma_jane_austen.pdf",
+  "pipeline": "heuristic",
+  "heading_counts": {
+    "H1": 1,
+    "H2": 2,
+    "H3": 1,
+    "H4+": 64
+  },
+  "role_counts": {
+    "front_matter": 12,
+    "main_spine": 47,
+    "back_matter": 9
+  },
+  "total_headings": 68
+}

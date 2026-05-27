@@ -1,0 +1,938 @@
+[
+  {
+    "text": "SURVIVAL OF THE SPECIES",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 0,
+    "score": 0.43
+  },
+  {
+    "text": "ALIEN HORIZON \u2014 CORE BOOK I:",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 1,
+    "score": 0.43
+  },
+  {
+    "text": "Volume I of IV",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 2,
+    "score": 0.43
+  },
+  {
+    "text": "D.J. Martin",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 4,
+    "score": 0.43
+  },
+  {
+    "text": "Copyright \u00a9 2025 D.J. Martin",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 6,
+    "score": 0.43
+  },
+  {
+    "text": "DEDICATION:",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 13,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER ZERO",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 16,
+    "score": 0.43
+  },
+  {
+    "text": "The Stage of the Heavens",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 17,
+    "score": 0.43
+  },
+  {
+    "text": "\u201cThe First Exiles\u201d",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 150,
+    "score": 0.43
+  },
+  {
+    "text": "PART I: THE CALM BEFORE THE STORM",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 160,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER ONE",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 161,
+    "score": 0.43
+  },
+  {
+    "text": "The Vale of Ascension",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 162,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER TWO",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 318,
+    "score": 0.43
+  },
+  {
+    "text": "The Gathering of the Three",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 319,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER THREE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 445,
+    "score": 0.43
+  },
+  {
+    "text": "The Grand Directive",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 446,
+    "score": 0.43
+  },
+  {
+    "text": "(10:11 - Thebes Military Outpost)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 569,
+    "score": 0.43
+  },
+  {
+    "text": "\u224b Pattern Keeper Acknowledged \u224b Correction Pending \u224b",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 626,
+    "score": 0.43
+  },
+  {
+    "text": "Hours Later",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 728,
+    "score": 0.43
+  },
+  {
+    "text": "Elsewhere \u2014 Recovery Ward Omega",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 888,
+    "score": 0.43
+  },
+  {
+    "text": "ULRIK JOHANNES ANKERFELDT",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1168,
+    "score": 0.43
+  },
+  {
+    "text": "\u201cTell Mama I\u2014\u201d",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1342,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER FOUR",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1557,
+    "score": 0.43
+  },
+  {
+    "text": "The Citidel Directive",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1558,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER FIVE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1764,
+    "score": 0.43
+  },
+  {
+    "text": "Silent Summit at Tam S\u01a1n",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1765,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER SIX",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1917,
+    "score": 0.43
+  },
+  {
+    "text": "First Contact, First Doubts",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1918,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER SEVEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2161,
+    "score": 0.43
+  },
+  {
+    "text": "The British Accord",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2162,
+    "score": 0.43
+  },
+  {
+    "text": "PART II: CATAPULT\u2019S FOUNDATIONS",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2353,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER EIGHT",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2354,
+    "score": 0.43
+  },
+  {
+    "text": "The Manhattan Misuse",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2355,
+    "score": 0.43
+  },
+  {
+    "text": "\u201cIn English, Doctor.\u201d",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2586,
+    "score": 0.43
+  },
+  {
+    "text": "1. Mission Objective",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2697,
+    "score": 0.63
+  },
+  {
+    "text": "2. Composition of Flight",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2699,
+    "score": 0.55
+  },
+  {
+    "text": "Squadron: Ghost Wing / Arc Wing One.",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2700,
+    "score": 0.48
+  },
+  {
+    "text": "Aircraft: 10 \u00d7 XF5U-XB (matte blue)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2702,
+    "score": 0.55
+  },
+  {
+    "text": "Flight Lead: Lt. Cmdr. Isaiah \u201cHawk\u201d Merrin, USN.",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2703,
+    "score": 0.48
+  },
+  {
+    "text": "Wing/Section Pilots:",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2704,
+    "score": 0.63
+  },
+  {
+    "text": "Lt. Wallace \u201cPreach\u201d Coltrane",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2705,
+    "score": 0.43
+  },
+  {
+    "text": "Lt. Clive \u201cSticks\u201d Bradley",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2706,
+    "score": 0.43
+  },
+  {
+    "text": "Lt. Nathaniel \u201cPulse\u201d Green",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2707,
+    "score": 0.43
+  },
+  {
+    "text": "Lt. James \u201cVapor\u201d Hines",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2708,
+    "score": 0.43
+  },
+  {
+    "text": "Lt. Robert \u201cRhino\u201d Ward",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2709,
+    "score": 0.43
+  },
+  {
+    "text": "Lt. Franklin \u201cTorch\u201d Ellery",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2710,
+    "score": 0.43
+  },
+  {
+    "text": "Lt. Fable Raines",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2711,
+    "score": 0.43
+  },
+  {
+    "text": "Ens. Daniel \u201cDrift\u201d Coleman",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2712,
+    "score": 0.43
+  },
+  {
+    "text": "Ens. Henry Porter",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2713,
+    "score": 0.43
+  },
+  {
+    "text": "3. Area, Weather, and Timeline",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2714,
+    "score": 0.63
+  },
+  {
+    "text": "4. Summary of Action",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2721,
+    "score": 0.55
+  },
+  {
+    "text": "5. Technical Observations (Operational)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2731,
+    "score": 0.55
+  },
+  {
+    "text": "Gravitic Field / \u201cHalo\u201d",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2732,
+    "score": 0.55
+  },
+  {
+    "text": "Propulsion/Converters",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2735,
+    "score": 0.63
+  },
+  {
+    "text": "Avionics/Comms",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2737,
+    "score": 0.63
+  },
+  {
+    "text": "Weapons Effects",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2739,
+    "score": 0.63
+  },
+  {
+    "text": "Pilot Physiology",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2741,
+    "score": 0.63
+  },
+  {
+    "text": "6. Casualties",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2744,
+    "score": 0.55
+  },
+  {
+    "text": "7. Commanding Officer\u2019s Remarks (Excerpt) \u2014 Capt. Elias Thorne, USN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2745,
+    "score": 0.53
+  },
+  {
+    "text": "8. Conclusions and Directives",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2748,
+    "score": 0.55
+  },
+  {
+    "text": "Filed and sealed, E. THORNE, CDR USN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2752,
+    "score": 0.63
+  },
+  {
+    "text": "Countersigned: W. F. MICHAELS, GEN (Joint Operations Command)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2753,
+    "score": 0.63
+  },
+  {
+    "text": "WARTIME VOCATIONAL NURSING PROGRAM \u2014 LIMITED SEATS.",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2894,
+    "score": 0.48
+  },
+  {
+    "text": "Recommendations:",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3275,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER NINE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3284,
+    "score": 0.43
+  },
+  {
+    "text": "Stalin\u2019s Bargain",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3285,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER TEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3475,
+    "score": 0.43
+  },
+  {
+    "text": "The Eye Emerges",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3476,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER ELEVEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3483,
+    "score": 0.43
+  },
+  {
+    "text": "The Echo of Fire",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3484,
+    "score": 0.43
+  },
+  {
+    "text": "Today\u2019s Experiments",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4524,
+    "score": 0.43
+  },
+  {
+    "text": "Don\u2019t Explode",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4525,
+    "score": 0.43
+  },
+  {
+    "text": "See Above",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4526,
+    "score": 0.43
+  },
+  {
+    "text": "Then:",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4622,
+    "score": 0.43
+  },
+  {
+    "text": "Then\u2014",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4651,
+    "score": 0.43
+  },
+  {
+    "text": "0540 hours; September 21, 1947 \u2014 Council Chamber, T\u2019Kneel Orbital Platform \u2014 Low Earth Orbit",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4676,
+    "score": 0.48
+  },
+  {
+    "text": "CHAPTER TWELVE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4832,
+    "score": 0.43
+  },
+  {
+    "text": "Congo\u2019s Black Gold",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4833,
+    "score": 0.43
+  },
+  {
+    "text": "0038 hours; November 9, 1948 \u2014 Somewhere Between",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5027,
+    "score": 0.5
+  },
+  {
+    "text": "\u201cDayton \u2014 Air Materiel Command.\u201d",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5036,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER THIRTEEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5470,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER FOURTEEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5660,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER FIFTHTEEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5876,
+    "score": 0.43
+  },
+  {
+    "text": "African Faultlines",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5877,
+    "score": 0.43
+  },
+  {
+    "text": "Subject: Shinkolobwe Containment \u2014 Immediate Quarantine Protocol Initiated",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5939,
+    "score": 0.43
+  },
+  {
+    "text": "Message Begins",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5940,
+    "score": 0.43
+  },
+  {
+    "text": "Nakhmet.",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 5987,
+    "score": 0.48
+  },
+  {
+    "text": "Inside Thatcher\u2019s room",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6104,
+    "score": 0.43
+  },
+  {
+    "text": "PART III: THE WEB TIGHTENS",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6169,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER SIXTEEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6170,
+    "score": 0.43
+  },
+  {
+    "text": "Cairo Conspiracies",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6171,
+    "score": 0.43
+  },
+  {
+    "text": "2347 hours; High Atmosphere Ascent",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6244,
+    "score": 0.58
+  },
+  {
+    "text": "0010 hours; Docking Chamber \u2014 T\u2019Neel Orbital Platform",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6254,
+    "score": 0.58
+  },
+  {
+    "text": "0045 hours; Observation Promenade",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6279,
+    "score": 0.5
+  },
+  {
+    "text": "0120 hours; Resonance Chamber \u2014 T\u2019Neel",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6292,
+    "score": 0.5
+  },
+  {
+    "text": "0315 hours; Return to Earth \u2014 Kettering, Ohio",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6300,
+    "score": 0.5
+  },
+  {
+    "text": "\u201cSo did I, Mr. Prescott.\u201d",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6449,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER SEVENTEEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6539,
+    "score": 0.43
+  },
+  {
+    "text": "The Winter Directive",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6540,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER EIGHTEEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6764,
+    "score": 0.43
+  },
+  {
+    "text": "The Humming Earth",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 6765,
+    "score": 0.43
+  },
+  {
+    "text": "(The Present Meeting)",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 7067,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER NINETEEN",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 7118,
+    "score": 0.43
+  },
+  {
+    "text": "The Ice Beyond the Harmony of China",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7119,
+    "score": 0.43
+  },
+  {
+    "text": "The voice: \u201cUnderstood. And Hillenkoetter?\u201d",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7163,
+    "score": 0.43
+  },
+  {
+    "text": "CHINA / NEAR EAST / ATOM.",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7471,
+    "score": 0.48
+  },
+  {
+    "text": "\u201cMarcus Elias Grant.\u201d",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7618,
+    "score": 0.43
+  },
+  {
+    "text": "CHAPTER TWENTY",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7645,
+    "score": 0.43
+  },
+  {
+    "text": "The Echo Chamber",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7646,
+    "score": 0.43
+  },
+  {
+    "text": "\u201cEvelyn Mae Grant. Dependents relocation. Captain Elias Grant.\u201d",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7720,
+    "score": 0.43
+  },
+  {
+    "text": "\u201cDOWN ON THE FLOOR! NOW! HANDS UP! DOWN\u2014\u201d",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7789,
+    "score": 0.43
+  },
+  {
+    "text": "Then\u2014",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7849,
+    "score": 0.43
+  },
+  {
+    "text": "SHRRRIP\u2014",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 7887,
+    "score": 0.43
+  },
+  {
+    "text": "Takeoff",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 8630,
+    "score": 0.63
+  },
+  {
+    "text": "END OF VOLUME I",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 8657,
+    "score": 0.43
+  },
+  {
+    "text": "\u201cBlue Skies\u201d \u2014 Ella Fitzgerald",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 8659,
+    "score": 0.43
+  },
+  {
+    "text": "AND THEN OPEN VOLUME II\u2026",
+    "level": "H3",
+    "role": "back_matter",
+    "page": 0,
+    "order": 8661,
+    "score": 0.43
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "document": "FM partoneSUNSTARSpartone FM.docx",
+  "pipeline": "heuristic",
+  "heading_counts": {
+    "H1": 1,
+    "H2": 4,
+    "H3": 132,
+    "H4+": 2
+  },
+  "role_counts": {
+    "front_matter": 15,
+    "main_spine": 97,
+    "back_matter": 27
+  },
+  "total_headings": 139
+}

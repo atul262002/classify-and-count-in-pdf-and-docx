@@ -1,0 +1,16 @@
+{
+  "document": "AlienHorizon_Manuscript_6x9_VOLUME_I_FINAL_copy_copy.docx",
+  "pipeline": "heuristic",
+  "heading_counts": {
+    "H1": 7,
+    "H2": 0,
+    "H3": 110,
+    "H4+": 0
+  },
+  "role_counts": {
+    "front_matter": 19,
+    "main_spine": 88,
+    "back_matter": 10
+  },
+  "total_headings": 117
+}

@@ -1,0 +1,16 @@
+{
+  "document": "Lititia McCoy_New_Boss Up_RAW (1).docx",
+  "pipeline": "ai_local",
+  "heading_counts": {
+    "H1": 10,
+    "H2": 20,
+    "H3": 3,
+    "H4+": 133
+  },
+  "role_counts": {
+    "front_matter": 17,
+    "main_spine": 129,
+    "back_matter": 20
+  },
+  "total_headings": 166
+}

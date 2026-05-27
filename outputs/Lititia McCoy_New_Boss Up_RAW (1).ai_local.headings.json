@@ -1,0 +1,1330 @@
+[
+  {
+    "text": "BossUp: From Identity to Impact in Leadership",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 0,
+    "score": 0.43
+  },
+  {
+    "text": "Dedication",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 8,
+    "score": 0.98
+  },
+  {
+    "text": "My forever Shero, Lisa Jones",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 10,
+    "score": 0.63
+  },
+  {
+    "text": "My lifetime warrior woman, Gwennette Murphy",
+    "level": "H3",
+    "role": "front_matter",
+    "page": 0,
+    "order": 12,
+    "score": 0.7167
+  },
+  {
+    "text": "Introduction",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 13,
+    "score": 0.98
+  },
+  {
+    "text": "CONTENTS",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 32,
+    "score": 0.98
+  },
+  {
+    "text": "BossUp: From Identity to Impact in Leadership",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 33,
+    "score": 0.43
+  },
+  {
+    "text": "Introduction",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 34,
+    "score": 0.43
+  },
+  {
+    "text": "The Call to Boss Up",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 35,
+    "score": 0.43
+  },
+  {
+    "text": "PART I \u2014 AWAKENING",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 36,
+    "score": 0.43
+  },
+  {
+    "text": "Reclaiming Vision When You\u2019ve Lost Momentum",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 38,
+    "score": 0.43
+  },
+  {
+    "text": "2. The Invisible You",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 39,
+    "score": 0.43
+  },
+  {
+    "text": "Breaking Free From Overlooked and Undervalued",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 40,
+    "score": 0.43
+  },
+  {
+    "text": "PART II \u2014 INNER WORK",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 41,
+    "score": 0.43
+  },
+  {
+    "text": "3. Prioritizing Growth",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 42,
+    "score": 0.43
+  },
+  {
+    "text": "Choosing Development Over Comfort",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 43,
+    "score": 0.43
+  },
+  {
+    "text": "4. Personal Development",
+    "level": "H4+",
+    "role": "front_matter",
+    "page": 0,
+    "order": 44,
+    "score": 0.43
+  },
+  {
+    "text": "The Discipline Behind Transformation",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 45,
+    "score": 0.43
+  },
+  {
+    "text": "5. Reshaping Your Mindset",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 46,
+    "score": 0.43
+  },
+  {
+    "text": "Rewiring the Way You See Yourself",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 47,
+    "score": 0.43
+  },
+  {
+    "text": "PART III \u2014 MOVEMENT",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 48,
+    "score": 0.43
+  },
+  {
+    "text": "Leadership Begins With Ownership",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 50,
+    "score": 0.43
+  },
+  {
+    "text": "7. The Power of Progress",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 51,
+    "score": 0.43
+  },
+  {
+    "text": "Small Wins That Build Real Confidence",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 52,
+    "score": 0.43
+  },
+  {
+    "text": "8. The Right Time",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 53,
+    "score": 0.43
+  },
+  {
+    "text": "Why Waiting Is Costing You",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 54,
+    "score": 0.43
+  },
+  {
+    "text": "PART IV \u2014 IMPACT",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 55,
+    "score": 0.43
+  },
+  {
+    "text": "9. Purposeful Paycheck",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 56,
+    "score": 0.43
+  },
+  {
+    "text": "Aligning Income With Identity",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 57,
+    "score": 0.43
+  },
+  {
+    "text": "Owning Your Authority Without Permission",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 59,
+    "score": 0.43
+  },
+  {
+    "text": "Final Chapter",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 60,
+    "score": 0.43
+  },
+  {
+    "text": "Named for This",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 61,
+    "score": 0.43
+  },
+  {
+    "text": "When Identity and Leadership Finally Align",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 62,
+    "score": 0.43
+  },
+  {
+    "text": "Restorer Hope:",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 63,
+    "score": 0.98
+  },
+  {
+    "text": "Reclaiming Vision When You\u2019ve Lost Momentum",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 64,
+    "score": 0.98
+  },
+  {
+    "text": "What I Did to Feel Hope Again:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 76,
+    "score": 0.43
+  },
+  {
+    "text": "Boss-Up Reflection:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 90,
+    "score": 0.43
+  },
+  {
+    "text": "Recognize",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 103,
+    "score": 0.43
+  },
+  {
+    "text": "Reassess",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 104,
+    "score": 0.43
+  },
+  {
+    "text": "The Day I Almost Gave Up",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 116,
+    "score": 0.43
+  },
+  {
+    "text": "What I Did to Restore Hope",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 120,
+    "score": 0.43
+  },
+  {
+    "text": "Boss-Up Reflection",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 129,
+    "score": 0.43
+  },
+  {
+    "text": "The Invisible You",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 134,
+    "score": 0.98
+  },
+  {
+    "text": "Breaking Free From Overlooked and Undervalued",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 135,
+    "score": 0.98
+  },
+  {
+    "text": "Prioritizing Growth:",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 137,
+    "score": 0.98
+  },
+  {
+    "text": "Choosing Development Over Comfort",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 138,
+    "score": 0.98
+  },
+  {
+    "text": "Leadership Project Progress Chart",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 139,
+    "score": 0.43
+  },
+  {
+    "text": "I Wanted Results, But I Was Still Playing Small",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 144,
+    "score": 0.48
+  },
+  {
+    "text": "What It Means to Prioritize Growth",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 159,
+    "score": 0.43
+  },
+  {
+    "text": "The Cost of Staying Stagnant",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 163,
+    "score": 0.43
+  },
+  {
+    "text": "5 Ways to Boss Up and Prioritize Growth",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 173,
+    "score": 0.58
+  },
+  {
+    "text": "1. Make Learning Non-Negotiable",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 174,
+    "score": 0.43
+  },
+  {
+    "text": "2. Say Yes to Stretching Opportunities",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 180,
+    "score": 0.43
+  },
+  {
+    "text": "3. Ask For Feedback, Not Just Praise",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 185,
+    "score": 0.43
+  },
+  {
+    "text": "4. Reflect Regularly & Honestly",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 193,
+    "score": 0.43
+  },
+  {
+    "text": "5. Set Growth Goals, Not Just Achievement Goals",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 200,
+    "score": 0.43
+  },
+  {
+    "text": "AND",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 203,
+    "score": 0.43
+  },
+  {
+    "text": "Boss-Up Reflection",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 208,
+    "score": 0.43
+  },
+  {
+    "text": "Personal Development",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 223,
+    "score": 0.98
+  },
+  {
+    "text": "Leading with purpose",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 224,
+    "score": 0.9
+  },
+  {
+    "text": "Be The Change",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 226,
+    "score": 0.98
+  },
+  {
+    "text": "Leadership Begins With Ownership",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 227,
+    "score": 0.98
+  },
+  {
+    "text": "Top of the Week Motivation!",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 228,
+    "score": 0.43
+  },
+  {
+    "text": "When I Stopped Waiting for Change\u2026",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 240,
+    "score": 0.43
+  },
+  {
+    "text": "What Does it Mean to BE THE CHANGE?",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 250,
+    "score": 0.43
+  },
+  {
+    "text": "Why Most Leaders Quit Being the Change\u2026",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 255,
+    "score": 0.43
+  },
+  {
+    "text": "5 Ways to BE THE CHANGE:",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 264,
+    "score": 0.58
+  },
+  {
+    "text": "Your Turn:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 285,
+    "score": 0.43
+  },
+  {
+    "text": "-Building Capital Through a Grinder Mentality",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 293,
+    "score": 0.43
+  },
+  {
+    "text": "Have a Purposeful Monday!",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 295,
+    "score": 0.43
+  },
+  {
+    "text": "Mind Transformation",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 296,
+    "score": 0.98
+  },
+  {
+    "text": "Reshaping Your Mindset",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 297,
+    "score": 0.98
+  },
+  {
+    "text": "Rewiring the Way You See Yourself",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 298,
+    "score": 0.98
+  },
+  {
+    "text": "You Can\u2019t Boss Up With A Negative Mindset",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 299,
+    "score": 0.43
+  },
+  {
+    "text": "Because:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 302,
+    "score": 0.43
+  },
+  {
+    "text": "I know what you\u2019re thinking\u2026",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 307,
+    "score": 0.5
+  },
+  {
+    "text": "Why?",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 311,
+    "score": 0.43
+  },
+  {
+    "text": "Why Your Mindset Matters",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 322,
+    "score": 0.43
+  },
+  {
+    "text": "Mindset Roadblocks Leaders Encounter",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 332,
+    "score": 0.43
+  },
+  {
+    "text": "5 Steps to Transform Your Mindset and Boss Up!",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 342,
+    "score": 0.48
+  },
+  {
+    "text": "1. Identify the Lies You\u2019ve Believed about Yourself",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 344,
+    "score": 0.43
+  },
+  {
+    "text": "2. Become More Mindful of Your Triggers",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 351,
+    "score": 0.43
+  },
+  {
+    "text": "3. Train Your Mind With Positive Affirmations",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 358,
+    "score": 0.43
+  },
+  {
+    "text": "4. Purge Your Media Diet",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 363,
+    "score": 0.43
+  },
+  {
+    "text": "5. Take Action Despite Your Feelings",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 371,
+    "score": 0.43
+  },
+  {
+    "text": "Mindset Boss-Up Reflection",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 377,
+    "score": 0.43
+  },
+  {
+    "text": "Final Thought",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 382,
+    "score": 0.43
+  },
+  {
+    "text": "Daily Affirmations to Boss Up Your Leadership Skills",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 414,
+    "score": 0.43
+  },
+  {
+    "text": "The Power of Progress",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 426,
+    "score": 0.98
+  },
+  {
+    "text": "Small Wins That Build Real Confidence",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 427,
+    "score": 0.98
+  },
+  {
+    "text": "What Progress REALLY Looks Like",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 448,
+    "score": 0.43
+  },
+  {
+    "text": "Why Progress Beats Perfection Every Time",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 458,
+    "score": 0.43
+  },
+  {
+    "text": "2. Measure Your Growth",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 477,
+    "score": 0.43
+  },
+  {
+    "text": "3. Embrace Imperfection",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 485,
+    "score": 0.43
+  },
+  {
+    "text": "4. Celebrate Small Victories",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 491,
+    "score": 0.43
+  },
+  {
+    "text": "Final Boss-Up Reflections\u2026",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 506,
+    "score": 0.43
+  },
+  {
+    "text": "Progression",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 511,
+    "score": 0.43
+  },
+  {
+    "text": "Thankful- Breaking commitment",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 525,
+    "score": 0.43
+  },
+  {
+    "text": "Dependent- Trustworthy",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 527,
+    "score": 0.43
+  },
+  {
+    "text": "Identify, Prioritize, Execute, and Maintain",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 540,
+    "score": 0.43
+  },
+  {
+    "text": "Identify- What, When, Where, Who",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 541,
+    "score": 0.43
+  },
+  {
+    "text": "Example:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 542,
+    "score": 0.43
+  },
+  {
+    "text": "Timely, Professional, Direct",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 545,
+    "score": 0.43
+  },
+  {
+    "text": "Specific, Attainable, Realistic",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 547,
+    "score": 0.43
+  },
+  {
+    "text": "Where: Western Region",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 548,
+    "score": 0.43
+  },
+  {
+    "text": "Example:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 553,
+    "score": 0.43
+  },
+  {
+    "text": "Reflection",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 562,
+    "score": 0.43
+  },
+  {
+    "text": "YOU ARE BOSSED UP",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 569,
+    "score": 0.43
+  },
+  {
+    "text": "The Right Time",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 570,
+    "score": 0.98
+  },
+  {
+    "text": "Why Waiting Is Costing You",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 571,
+    "score": 0.98
+  },
+  {
+    "text": "When I thought it Should\u2019ve Happened Already",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 583,
+    "score": 0.43
+  },
+  {
+    "text": "I wish someone told me years ago:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 584,
+    "score": 0.5
+  },
+  {
+    "text": "I just sat there begging:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 591,
+    "score": 0.5
+  },
+  {
+    "text": "Why Timing Is More Important Than Talent",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 599,
+    "score": 0.43
+  },
+  {
+    "text": "Why?",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 603,
+    "score": 0.43
+  },
+  {
+    "text": "When It Comes To Your Season:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 614,
+    "score": 0.43
+  },
+  {
+    "text": "5 Boss-Up Truths To Remember About The Right Timing",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 619,
+    "score": 0.48
+  },
+  {
+    "text": "Timing Doesn\u2019t Determine Your Worth",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 621,
+    "score": 0.43
+  },
+  {
+    "text": "Everything You\u2019re Doing Is Making YOU READY",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 627,
+    "score": 0.43
+  },
+  {
+    "text": "Honor Your Current Season",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 632,
+    "score": 0.43
+  },
+  {
+    "text": "Keep Showing Up",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 643,
+    "score": 0.43
+  },
+  {
+    "text": "KEEP SHOWING UP!",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 645,
+    "score": 0.43
+  },
+  {
+    "text": "Alignment Will ALWAYS Beat \u201cHustling Hard\u201d",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 649,
+    "score": 0.43
+  },
+  {
+    "text": "Boss-Up Reflection:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 659,
+    "score": 0.43
+  },
+  {
+    "text": "Purposeful Paycheck:",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 679,
+    "score": 0.98
+  },
+  {
+    "text": "Aligning Income With Identity",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 680,
+    "score": 0.98
+  },
+  {
+    "text": "Your Gift Will Make Room for You",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 682,
+    "score": 0.43
+  },
+  {
+    "text": "A Seat at The Table",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 685,
+    "score": 0.98
+  },
+  {
+    "text": "Owning Your Authority Without Permission",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 686,
+    "score": 0.98
+  },
+  {
+    "text": "STEPHON JOHNSON",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 688,
+    "score": 0.43
+  },
+  {
+    "text": "Let\u2019s Talk About the Table\u2026",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 689,
+    "score": 0.43
+  },
+  {
+    "text": "3. SPEAK LIFE EVEN WHEN YOU\u2019RE AFRAID",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 754,
+    "score": 0.43
+  },
+  {
+    "text": "4. USE YOUR POSITION FOR PURPOSE",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 760,
+    "score": 0.43
+  },
+  {
+    "text": "5. START YOUR OWN TABLE",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 768,
+    "score": 0.43
+  },
+  {
+    "text": "Boss-Up Exercise:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 776,
+    "score": 0.43
+  },
+  {
+    "text": "Boss Up. Step Up. Lead On",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 788,
+    "score": 0.43
+  },
+  {
+    "text": "THE WORLD NEEDS YOU!",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 810,
+    "score": 0.43
+  },
+  {
+    "text": "Here\u2019s Your Invitation:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 812,
+    "score": 0.43
+  },
+  {
+    "text": "The Boss Never \u201cClocked Out\u201d",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 821,
+    "score": 0.43
+  },
+  {
+    "text": "What Bossing UP REALLY Means:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 841,
+    "score": 0.43
+  },
+  {
+    "text": "LET THIS BE YOUR \u201cLEGACY\u201d MOMENT:",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 846,
+    "score": 0.43
+  },
+  {
+    "text": "Named For This",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 861,
+    "score": 0.98
+  },
+  {
+    "text": "When Identity and Leadership Finally Align",
+    "level": "H2",
+    "role": "main_spine",
+    "page": 0,
+    "order": 862,
+    "score": 0.98
+  },
+  {
+    "text": "The Bridge to Book 2",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 871,
+    "score": 0.43
+  },
+  {
+    "text": "MANIFESTO CTA PAGE",
+    "level": "H3",
+    "role": "main_spine",
+    "page": 0,
+    "order": 875,
+    "score": 0.43
+  },
+  {
+    "text": "The BossUp Declaration",
+    "level": "H4+",
+    "role": "main_spine",
+    "page": 0,
+    "order": 876,
+    "score": 0.43
+  },
+  {
+    "text": "We Believe:",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 890,
+    "score": 0.43
+  },
+  {
+    "text": "The Builder Circle",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 902,
+    "score": 0.43
+  },
+  {
+    "text": "Your Next Step",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 911,
+    "score": 0.43
+  },
+  {
+    "text": "Founder, BossUpLife 365",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 923,
+    "score": 0.43
+  },
+  {
+    "text": "Transparency Leadership Coaching LLC",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 924,
+    "score": 0.43
+  },
+  {
+    "text": "You Finished the Book.",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 927,
+    "score": 0.48
+  },
+  {
+    "text": "Primary Button: Take the Alignment Assessment",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 930,
+    "score": 0.43
+  },
+  {
+    "text": "Secondary Button: Download the Identity Workbook",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 931,
+    "score": 0.43
+  },
+  {
+    "text": "SECTION 1: The Shift",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 932,
+    "score": 0.43
+  },
+  {
+    "text": "SECTION 2: What You Receive",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 940,
+    "score": 0.43
+  },
+  {
+    "text": "The BossUp Identity Alignment Assessment",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 942,
+    "score": 0.43
+  },
+  {
+    "text": "The BossUp Leadership Workbook (Digital Edition)",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 943,
+    "score": 0.43
+  },
+  {
+    "text": "Monthly Builder Strategy Drops",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 944,
+    "score": 0.43
+  },
+  {
+    "text": "Early Access to Book 2: Built to Scale",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 945,
+    "score": 0.43
+  },
+  {
+    "text": "Live Leadership Intensives",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 946,
+    "score": 0.43
+  },
+  {
+    "text": "SECTION 3: Who This Is For",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 950,
+    "score": 0.43
+  },
+  {
+    "text": "SECTION 4: About Lititia",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 959,
+    "score": 0.43
+  },
+  {
+    "text": "FINAL CTA SECTION",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 965,
+    "score": 0.43
+  },
+  {
+    "text": "[ Take the Alignment Assessment]",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 968,
+    "score": 0.43
+  },
+  {
+    "text": "[ Join the Builder Circle]",
+    "level": "H4+",
+    "role": "back_matter",
+    "page": 0,
+    "order": 969,
+    "score": 0.43
+  }
+]

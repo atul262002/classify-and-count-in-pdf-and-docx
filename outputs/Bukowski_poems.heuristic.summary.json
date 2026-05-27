@@ -1,0 +1,16 @@
+{
+  "document": "Bukowski_poems.pdf",
+  "pipeline": "heuristic",
+  "heading_counts": {
+    "H1": 2,
+    "H2": 1,
+    "H3": 4,
+    "H4+": 284
+  },
+  "role_counts": {
+    "front_matter": 42,
+    "main_spine": 205,
+    "back_matter": 44
+  },
+  "total_headings": 291
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "text": "Skin of Light",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 1,
+    "score": 0.43
+  },
+  {
+    "text": "A Novel",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 2,
+    "score": 0.43
+  },
+  {
+    "text": "Leo Cormier",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 4,
+    "score": 0.43
+  },
+  {
+    "text": "Cormier Press, 2026",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 6,
+    "score": 0.43
+  },
+  {
+    "text": "Austin, TX",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 7,
+    "score": 0.43
+  },
+  {
+    "text": "Published by Cormier Press",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 17,
+    "score": 0.43
+  },
+  {
+    "text": "Austin, TX",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 18,
+    "score": 0.43
+  },
+  {
+    "text": "Dedication",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 21,
+    "score": 0.43
+  },
+  {
+    "text": "Epigraph",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 24,
+    "score": 0.43
+  },
+  {
+    "text": "Prologue",
+    "level": "H1",
+    "role": "front_matter",
+    "page": 0,
+    "order": 28,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 1 - The Silent Circle",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 60,
+    "score": 0.43
+  },
+  {
+    "text": "Interlude A - Harvest",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 208,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 2 - The Current",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 265,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 3 - Silo Breach",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 470,
+    "score": 0.43
+  },
+  {
+    "text": "PROJECT NEPHIL",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 495,
+    "score": 0.43
+  },
+  {
+    "text": "Non-Electronic Post-Human Intelligence Lattice",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 496,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 5 - The Riverbend Campus",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 895,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 7 - Dead Air",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1311,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 8 -- Learning Curve",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1358,
+    "score": 0.43
+  },
+  {
+    "text": "Interlude B - Stillness",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1598,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 9 - What We Made",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1613,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 10 - Signal Drift",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 1931,
+    "score": 0.43
+  },
+  {
+    "text": "SUBLEVEL CORE",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2506,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 13 - The Offer",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 2744,
+    "score": 0.43
+  },
+  {
+    "text": "Interlude C - Temperature",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3503,
+    "score": 0.43
+  },
+  {
+    "text": "HALE, J. -- STATUS: RESOLVED",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 3764,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 19 - Residual Heat",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4042,
+    "score": 0.43
+  },
+  {
+    "text": "Chapter 20 - Shepherd's Silence",
+    "level": "H1",
+    "role": "main_spine",
+    "page": 0,
+    "order": 4213,
+    "score": 0.43
+  },
+  {
+    "text": "Epilogue",
+    "level": "H1",
+    "role": "back_matter",
+    "page": 0,
+    "order": 4535,
+    "score": 0.43
+  },
+  {
+    "text": "Acknowledgments",
+    "level": "H1",
+    "role": "back_matter",
+    "page": 0,
+    "order": 4591,
+    "score": 0.43
+  },
+  {
+    "text": "Author's Note",
+    "level": "H1",
+    "role": "back_matter",
+    "page": 0,
+    "order": 4596,
+    "score": 0.43
+  },
+  {
+    "text": "Author's Bio",
+    "level": "H1",
+    "role": "back_matter",
+    "page": 0,
+    "order": 4600,
+    "score": 0.43
+  }
+]

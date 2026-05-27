@@ -1,0 +1,16 @@
+{
+  "document": "Steve SS_Natures Architects - 6th Draft.docx",
+  "pipeline": "ai_local",
+  "heading_counts": {
+    "H1": 1,
+    "H2": 17,
+    "H3": 5,
+    "H4+": 46
+  },
+  "role_counts": {
+    "front_matter": 7,
+    "main_spine": 53,
+    "back_matter": 9
+  },
+  "total_headings": 69
+}
